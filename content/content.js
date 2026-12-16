@@ -336,6 +336,7 @@ window.SITE_CONTENT = {
      字段说明：
        title 名称 / desc 一句话说明 / tags 技术标签
        href  预览地址（留空 = 还在做）
+       cover 预览图（可选，16:10 截图；填了就装进浏览器小窗里，不填用渐变色块）
        code  源码地址（没有就删掉）
        tone  预览块的两个渐变色，随便换
   */
@@ -345,6 +346,7 @@ window.SITE_CONTENT = {
       desc: "危化品运输单据的智能预审原型：AI 识别材料、按规则逐项核验，把冲突项挑出来交给人工确认。",
       tags: ["产品原型", "AI 预审"],
       href: "demos/weihao-yun-preaudit.html",
+      cover: "demos/covers/weihao-yun-preaudit.webp",
       code: "",
       tone: ["#D7E7EF", "#A9CFD7"],
     },

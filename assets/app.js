@@ -161,10 +161,21 @@
       var draft = !d.href;
       var num = ("0" + (i + 1)).slice(-2);
 
+      var hasCover = !draft && d.cover;
+      var fileName = (d.href || "").split("/").pop();
       var stage =
-        '<div class="demo__stage" style="--g:linear-gradient(135deg,' + esc(tone[0]) + " 0%," + esc(tone[1]) + ' 100%)">' +
+        '<div class="demo__stage' + (hasCover ? " demo__stage--cover" : "") + '" style="--g:linear-gradient(135deg,' + esc(tone[0]) + " 0%," + esc(tone[1]) + ' 100%)">' +
           '<span class="demo__badge">' + (draft ? "wip" : "live") + "</span>" +
           '<span class="demo__num" aria-hidden="true">' + num + "</span>" +
+          (hasCover
+            ? '<figure class="demo__shot">' +
+                '<span class="demo__chrome" aria-hidden="true">' +
+                  "<i></i><i></i><i></i>" +
+                  '<span class="demo__url">' + esc(fileName) + "</span>" +
+                "</span>" +
+                '<img class="demo__img" src="' + esc(d.cover) + '" alt="" loading="lazy" decoding="async">' +
+              "</figure>"
+            : "") +
         "</div>";
 
       var body =

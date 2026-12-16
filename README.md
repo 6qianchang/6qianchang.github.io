@@ -15,6 +15,8 @@ articles/cheaper-models-harder-pm.html 带配图的文章示例（图存 article
 articles/img/<文章短名>/   正文配图，按 01、02 顺序命名
 articles/_模板.html        新文章从这里复制
 demos/weihao-yun-preaudit.html  Demo：危好运 · 运输预审工作台
+demos/covers/               Demo 封面截图（16:10 webp，卡片里显示成浏览器小窗，可选）
+demos/play.html             点 Demo 卡片时的加载幕布 + 模糊对焦播放页（通用，不需要改）
 demos/_模板.html           新 Demo 从这里复制
 ```
 
@@ -115,10 +117,13 @@ demos/_模板.html           新 Demo 从这里复制
   desc: "一句话说明它在做什么。",
   tags: ["Canvas", "交互"],
   href: "demos/clock.html",
+  cover: "demos/covers/clock.webp",      // 可选：16:10 截图；不填就显示渐变色块
   code: "",                              // 有源码地址就填，没有就留空
   tone: ["#EBD2AE", "#B0C9D5"],          // 卡片预览块的渐变色
 },
 ```
+
+`cover` 建议用 1280×800 左右截取 Demo 全屏、导出 webp，存到 `demos/covers/<短名>.webp`。有了它，卡片顶部会在渐变底上显示一扇 mini 浏览器小窗；悬停时小窗轻轻上浮、画面微放大。
 
 ### 点击卡片时的入场动画（通用，自动生效）
 
