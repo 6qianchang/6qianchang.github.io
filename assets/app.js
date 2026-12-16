@@ -187,6 +187,36 @@
     // 只有一张卡片时别把它拉满整行，限宽靠左放
     box.classList.toggle("lab-grid--single", cards.length === 1);
 
+    // 点击卡片先进播放页，让 Demo 有个模糊对焦的入场；按着修饰键或新窗口打开仍直达原页面
+    if (!box._playBound) {
+      box._playBound = true;
+      box.addEventListener("click", function (ev) {
+        var a = ev.target && ev.target.closest ? ev.target.closest("a.demo") : null;
+        if (!a) return;
+        if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+        var href = a.getAttribute("href") || "";
+        if (!/^demos\/[^/?#]+\.html?$/i.test(href)) return;
+        ev.preventDefault();
+        var slug = href.replace(/^demos\//, "").replace(/\.html?$/i, "");
+        location.href = "demos/play.html?d=" + encodeURIComponent(slug);
+      });
+      box.addEventListener("pointerover", function (ev) {
+        if (box._prefetched) return;
+        var a = ev.target && ev.target.closest ? ev.target.closest("a.demo") : null;
+        if (!a) return;
+        var href = a.getAttribute("href") || "";
+        if (!/^demos\/[^/?#]+\.html?$/i.test(href)) return;
+        box._prefetched = true;
+        var slug = href.replace(/^demos\//, "").replace(/\.html?$/i, "");
+        ["demos/play.html?d=" + encodeURIComponent(slug), href].forEach(function (u) {
+          var l = document.createElement("link");
+          l.rel = "prefetch";
+          l.href = u;
+          document.head.appendChild(l);
+        });
+      });
+    }
+
     // 网格下面那条虚线带：明确告诉你"这里还能再加一个"
     // 注意要插到滚动区外面，别把它也塞进那个固定高度的小窗口里
     if (C.showAddStrip !== false) {
