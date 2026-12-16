@@ -24,8 +24,9 @@ demos/_模板.html           新 Demo 从这里复制
 
 ## 线上访问（GitHub Pages）
 
-- 线上地址：<https://6qianchang.github.io/>
+- 线上地址：<https://www.yuanliangwen.com/>（`yuanliangwen.com` 与 `6qianchang.github.io` 都会跳到这里，已强制 HTTPS）
 - 源码仓库：<https://github.com/6qianchang/6qianchang.github.io>（公开仓库，`main` 分支根目录即发布源）
+- 域名解析（阿里云云解析 DNS）：`www` 走 CNAME 指向 `6qianchang.github.io`；`@` 的四条 A 记录指向 GitHub Pages IP（185.199.108–111.153）；MX / TXT / mail 等邮箱记录保持不动
 - 更新方式：本地改完（改 `content/content.js`、加文章 / Demo 文件）后，在项目目录执行：
 
   ```bash
