@@ -22,6 +22,22 @@ demos/_模板.html           新 Demo 从这里复制
 
 ---
 
+## 线上访问（GitHub Pages）
+
+- 线上地址：<https://6qianchang.github.io/>
+- 源码仓库：<https://github.com/6qianchang/6qianchang.github.io>（公开仓库，`main` 分支根目录即发布源）
+- 更新方式：本地改完（改 `content/content.js`、加文章 / Demo 文件）后，在项目目录执行：
+
+  ```bash
+  git add -A
+  git commit -m "更新内容"
+  git push
+  ```
+
+  推送后 GitHub Pages 会自动重新发布，通常一两分钟生效；线上地址不变。
+
+---
+
 ## 加一篇文章
 
 1. 复制 `articles/_模板.html`，改名成英文短名，比如 `articles/my-post.html`。
