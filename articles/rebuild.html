@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>为什么我把个人站又重写了一遍 — 袁良文</title>
+<meta name="description" content="第三次推倒重来。这次不再追求看起来像个设计师，只想让它更像一个能长期住下去的房间。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 字体不挡首屏：先当打印样式，加载完再换回 all。Google 字体慢或连不上时页面照样立刻出来，文字先用系统衬线兜底 -->
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/page.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar__inner wrap">
+    <a class="topbar__back" href="index.html" aria-label="返回到文章列表"><span aria-hidden="true">←</span> 返回</a>
+    <span class="topbar__meta">Journal · 2026.12</span>
+  </div>
+</div>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__inner wrap">
+      <div class="post-head__kicker">
+        <span>2026 年 12 月</span>
+        <span>·</span>
+        <span>设计 / 前端</span>
+        <span>·</span>
+        <span>约 6 分钟</span>
+      </div>
+
+      <h1 class="post-head__title">为什么我把个人站又重写了一遍</h1>
+
+      <p class="post-head__lead">
+        第三次推倒重来。这次不再追求「看起来像个设计师」，只想让它更像一个能长期住下去的房间。
+      </p>
+    </div>
+  </header>
+
+  <article class="prose wrap">
+    <p>
+      前两版都很好看，也都死了。第一版死于我每加一个项目就要改一次布局，第二版死于组件太多、样式互相打架——最后我打开编辑器的速度比打开冰箱还慢。
+    </p>
+
+    <p>
+      这一次我给自己定了三条规矩，写在纸上贴在显示器边缘：不要框架，不要超过三个 CSS 文件，任何内容都能在十分钟内加进去。
+    </p>
+
+    <h2>一、把内容从结构里拆出来</h2>
+
+    <p>
+      上一版最大的问题是：内容和结构长在一起。加一篇文章要复制一段 HTML，改一个标签要全局搜索替换。这次所有能变的东西都挪进一个配置文件，页面只负责渲染。
+    </p>
+
+    <pre><code>// 加一篇文章，就是加一个对象
+{
+  date: "2026.12",
+  title: "为什么我把个人站又重写了一遍",
+  tags: ["设计", "前端"],
+  href: "articles/rebuild.html",
+}</code></pre>
+
+    <p>
+      听起来是很普通的做法，但对个人站来说，<strong>摩擦越小，写得越多</strong>。真正劝退我的从来不是写文章，而是"写完还得排版"这件事。
+    </p>
+
+    <h2>二、留白比装饰便宜</h2>
+
+    <p>
+      以前我会给每个区块加阴影、加边框、加渐变。现在整站只有一种米色、一种深墨色、一条极细的分割线，剩下全靠字号和行距拉开层次。
+    </p>
+
+    <blockquote>
+      <p>如果你需要靠装饰才能让人看懂层级，说明你的层级本来就没排清楚。</p>
+    </blockquote>
+
+    <p>
+      这句话是我从一个做书的朋友那儿听来的。他说排书的人不会给每一页画框，他们只是把字号、行距、页边距调对，剩下的读者自己会懂。
+    </p>
+
+    <h2>三、给未来的自己留位置</h2>
+
+    <ul>
+      <li>文章列表里永远有一两条灰掉的「写作中」，提醒我别只收藏想法；</li>
+      <li>Demo 区最后一张是虚线卡片，摆明了还没填满；</li>
+      <li>关于页的头像框先空着，等哪天有张不讨厌的照片再放。</li>
+    </ul>
+
+    <p>
+      这些空位不是没做完，是故意留的。一个看起来"还差一点"的站，比一个看起来"已经完工"的站更让我想回来改它。
+    </p>
+
+    <h2>最后</h2>
+
+    <p>
+      现在这个站有四个文件：一个 HTML、一个 CSS、一个 JS、一个内容配置。打开速度大概是一眨眼，改一行字也不需要重启什么。
+    </p>
+
+    <p>
+      如果你也在反复重写自己的主页，我的建议只有一句：<em>先让它能装东西，再让它好看。</em>
+    </p>
+  </article>
+
+  <div class="post-foot wrap">
+    <p class="post-foot__end">完</p>
+
+    <!-- 上一篇 / 下一篇：有就填链接，没有就让 class 带 is-empty -->
+    <nav class="post-nav" aria-label="文章导航">
+      <a class="is-empty" href="#">
+        <span class="post-nav__label">上一篇</span>
+        <span class="post-nav__title">还没有更早的文章</span>
+      </a>
+      <a href="user-research.html">
+        <span class="post-nav__label">下一篇</span>
+        <span class="post-nav__title">为什么做了用户调研，产品还是做错了？</span>
+      </a>
+    </nav>
+  </div>
+
+  <footer class="footer wrap">
+    <span>© <span id="year">2026</span> 袁良文</span>
+    <a class="footer__top" href="../index.html">回到首页 <span aria-hidden="true">↗</span></a>
+  </footer>
+</main>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

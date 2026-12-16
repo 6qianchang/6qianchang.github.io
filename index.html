@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>袁良文 — 文章与 Demo</title>
+<meta name="description" content="一个人的记录场：长文、短记，以及那些能直接点开玩的 Demo。">
+
+<!-- 分享卡片用，换成你自己的地址 -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="袁良文 — 文章与 Demo">
+<meta property="og:description" content="长文、短记，以及那些能直接点开玩的 Demo。">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%2315171a'/%3E%3Ctext x='20' y='27' font-family='Georgia,serif' font-size='20' fill='%23fff' text-anchor='middle'%3EY%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 字体不挡首屏：先当打印样式，加载完再换回 all。Google 字体慢或连不上时页面照样立刻出来，文字先用系统衬线兜底 -->
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"></noscript>
+
+<link rel="preload" as="image" href="assets/hero-poster.webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">跳到正文</a>
+
+<!-- ========== 导航 ========== -->
+<header class="nav" id="nav">
+  <div class="nav__inner wrap">
+    <a class="logo" href="#top" aria-label="回到顶部">
+      <span class="logo__mark" data-brand-initial>Y</span>
+      <span class="logo__name" data-brand-name>袁良文</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="主导航">
+      <a href="#journal">文章</a>
+      <a href="#lab">Demo</a>
+      <a href="#about">关于</a>
+      <a href="#reach">联系</a>
+    </nav>
+
+    <div class="nav__right">
+      <a class="btn btn--ink" href="#reach" data-cta-primary>写信给我</a>
+      <button class="nav__burger" id="burger" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ========== 首屏 ========== -->
+  <section class="hero" id="top">
+    <!-- 视频放在站内（1.1MB，原外链 13MB 还要跨境握手，开页头两秒会是静态渐变）
+         poster 是视频第一帧：画面先出来，视频就绪后接着动，中间不空、不跳 -->
+    <video
+      class="hero__video"
+      id="heroVideo"
+      autoplay muted loop playsinline preload="auto"
+      poster="assets/hero-poster.webp"
+      disablepictureinpicture
+      aria-hidden="true" tabindex="-1">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero__veil"></div>
+    <div class="hero__glow"></div>
+
+    <div class="hero__inner">
+      <div class="badge animate-fade-rise">
+        <span class="badge__dot"></span>
+        <span data-badge>最近更新 · 12 月</span>
+        <span class="badge__sep"></span>
+        <span class="badge__soft">开放交流</span>
+      </div>
+
+      <h1 class="hero__title animate-fade-rise-delay" data-hero-title>
+        <span>把想清楚的</span><span><span class="em">写下来</span></span>
+      </h1>
+
+      <p class="hero__sub animate-fade-rise-delay-2" data-hero-sub>
+        一个人的记录场：长文、短记，以及那些能直接点开玩的 Demo。
+      </p>
+
+      <div class="hero__cta animate-fade-rise-delay-3">
+        <a class="btn btn--ink btn--lg" href="#journal" data-cta-hero>开始读</a>
+        <a class="btn btn--ghost" href="#about" data-cta-ghost>关于我</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">SCROLL</div>
+
+    <!-- 数据条：数字由 content.js 的 stats 决定 -->
+    <div class="stats animate-fade-rise-delay-3" id="stats" aria-label="站点数据"></div>
+  </section>
+
+  <!-- ========== 01 文章 ========== -->
+  <section class="section" id="journal">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-head__idx">01 — JOURNAL</span>
+          <h2 class="sec-head__title">文章</h2>
+          <p class="sec-head__note">长一点的思考，短一点的记录。</p>
+        </div>
+        <a class="sec-head__more" href="articles/hiring-ai-pm-without-ai.html">
+          先看最新一篇 <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <!-- 列表由 app.js 根据 content.js 的 posts 生成 -->
+      <!-- 外面这层是滚动区：文章再多，区块高度也不变，只在里面滚 -->
+      <div class="scrollwrap scrollwrap--posts">
+        <div class="scrollwrap__box">
+          <ol class="post-list" id="postList"></ol>
+        </div>
+      </div>
+
+      <!-- 窗口外面这一条才是全量入口，不占窗口高度 -->
+      <a class="journal-all" href="articles/index.html">
+        <span class="journal-all__label">全部文章 <span class="journal-all__n"><span data-total-posts>39</span> 篇</span></span>
+        <span class="journal-all__arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== 02 Demo ========== -->
+  <section class="section" id="lab">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-head__idx">02 — LAB</span>
+          <h2 class="sec-head__title">Demo</h2>
+          <p class="sec-head__note">能跑起来的小东西，每个都是独立页面。</p>
+        </div>
+      </div>
+
+      <div class="scrollwrap scrollwrap--demos">
+        <div class="scrollwrap__box">
+          <div class="lab-grid" id="demoGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 03 关于 ========== -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-head__idx">03 — ABOUT</span>
+          <h2 class="sec-head__title">关于</h2>
+        </div>
+      </div>
+
+      <div class="about">
+        <aside class="reveal">
+          <dl class="facts" id="facts"></dl>
+        </aside>
+
+        <div class="about__body reveal" style="--i:1">
+          <h2 data-about-title>关于</h2>
+          <div id="aboutParas"></div>
+          <ul class="links" id="aboutLinks"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 联系 ========== -->
+  <section class="reach" id="reach">
+    <div class="wrap">
+      <h2 class="reach__title reveal" data-reach-title>有想法，或者只是想聊聊？</h2>
+      <a class="reach__mail reveal" href="mailto:evan@yuanliangwen.com" data-reach-mail style="--i:1">evan@yuanliangwen.com</a>
+      <p class="reach__note reveal" data-reach-note style="--i:2">我基本都会回，慢一点，但一定会回。</p>
+    </div>
+  </section>
+
+  <footer class="footer wrap">
+    <span>© <span id="year">2026</span> <span data-brand-name>袁良文</span></span>
+    <a class="footer__top" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+  </footer>
+
+</main>
+
+<!-- 内容文件必须放在 app.js 前面 -->
+<script src="content/content.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

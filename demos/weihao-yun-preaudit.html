@@ -1,0 +1,225 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>危好运 · 运输预审工作台 | 概念原型</title>
+<style>
+*{box-sizing:border-box}body{--ink:#152b42;--sub:#62758a;--line:#dde5ec;--green:#007b70;--wash:#e6f7f3;--red:#bc482e;--pink:#fff1ea;margin:0;background:#f1f5f8;color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}button,input,select,textarea{font:inherit;color:inherit}button,.row{display:inline-flex;align-items:center;justify-content:center;gap:7px}button{cursor:pointer;background:white;border:1px solid #ccd7df;border-radius:7px;padding:8px 14px;font-weight:550;white-space:nowrap;transition:.16s}button:hover{background:#effafa;border-color:#6cb7af;color:var(--green)}button:active{transform:translateY(1px)}button:disabled{opacity:.45;cursor:default}svg{width:17px;height:17px;flex:none;vertical-align:-3px}header,.flex,.between,nav,.bar{display:flex;align-items:center;gap:12px}.between{justify-content:space-between}.bar{justify-content:end}header{height:64px;background:#10273e;color:white;padding:0 2.3%;gap:26px}header b{font-size:19px;letter-spacing:1px}header b svg{color:#56e4c7;width:29px;height:29px;vertical-align:-8px}header span{color:#aac0d3;font-size:13px}nav{height:100%;flex:1}header button{background:none;color:#ccdae6;border:none;padding:8px 10px}nav button{height:100%;border-radius:0;border-bottom:3px solid transparent;padding-top:11px}header button:hover,nav .on{background:#213f56;color:white;border-color:#41d7bb}.avatar{background:#305063;color:#e7fdfc;border-radius:50%;padding:6px 10px}.shell{max-width:1630px;margin:auto;padding:20px 2.3%;display:grid;grid-template-columns:252px minmax(0,1fr);gap:20px}aside,.box,article{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 4px #29496603}aside{padding:16px 12px;align-self:start}h1,h2,h3,p{margin:0}h1{font-size:23px}h2{font-size:17px}h3{font-size:15px}small,.muted{font-size:12px;color:var(--sub);font-weight:400}.muted{font-size:13px}aside h2{margin:0 5px}aside select{margin:14px 0;width:100%;padding:7px 10px}input,textarea,select{background:white;border:1px solid #cfdbe5;border-radius:7px;padding:10px;outline-color:#069886;width:100%}.task{display:block;text-align:left;width:100%;padding:14px 12px;border:1px solid transparent;border-bottom:1px solid #e6ecf2;white-space:normal}.task strong{font-size:16px;display:block;margin:9px 0 4px}.task strong svg{color:#8193a6;margin:0 5px}.task.on{background:#effaf8;border-color:#289a8f;color:var(--ink)}.task+.task{margin-top:5px}.tag{font-size:12px;padding:3px 8px;border-radius:5px;font-weight:500;background:#eaf2ff;color:#2964b2;white-space:nowrap}.good{background:var(--wash);color:var(--green)}.warn{background:var(--pink);color:var(--red)}.dim{background:#edf1f6;color:var(--sub)}.soft{background:#fff6de;color:#9b6800}.main{display:grid;gap:15px;min-width:0;align-content:start}.box{padding:18px 22px}.flat{padding:5px 7px;background:none;border-color:transparent;color:var(--green)}.primary{background:var(--green);border-color:var(--green);color:white}.primary:hover{background:#005e57;color:white}.meta{display:flex;gap:12px;justify-content:space-between;margin-top:16px}.meta strong{display:block;font-size:15px;margin-top:3px}.meta button{padding:1px 6px;font-size:13px;margin-left:6px}.summary{display:flex;gap:11px;align-items:center;border-radius:9px;padding:13px 18px}.summary>svg{width:24px;height:24px}.summary p{overflow-wrap:anywhere;font-size:13px;margin-top:2px}.summary b{font-size:16px}.columns{display:grid;grid-template-columns: minmax(0, .94fr) minmax(0,1.16fr);gap:15px}article{overflow:hidden}.cap{padding:14px 17px;border-bottom:1px solid var(--line);height:55px}.stage{background-color:#edf2f6;background-image:radial-gradient(#d9e2ec 1px, transparent 1px);background-size:11px 11px;padding:20px;display:grid;place-items:center;min-height:263px}.paper{background:#fff;border:1px solid #d0dbe4;border-radius:3px;box-shadow:0 5px 12px #284b6b14;width:100%;max-width:409px;padding:17px;position:relative;color:#273e55}.paper h3{text-align:center;font-family:Songti SC,serif;font-size:18px;letter-spacing:2px;margin-bottom:12px}.paper .field{display:grid;grid-template-columns:34% 1fr;border-top:1px solid #dce3ea;padding:7px;font-size:13px}.paper .lit{outline:1.5px solid currentColor;outline-offset:-1px}.paper .lit strong{font-size:15px}.paper footer{text-align:right;color:#8193a6;font-size:11px;margin-top:11px;letter-spacing:1px}.blur{filter:blur(4px);user-select:none}.docfoot{padding:12px 17px}.matrix{display:grid;grid-template-columns:1.1fr 1.05fr 1.02fr .86fr 14px;align-items:center;gap:4px;width:100%;padding:0 15px;min-height:57px;text-align:left;font-weight:500;border:0;border-bottom:1px solid #eaf0f4;border-radius:0;font-size:13px}.matrix span{justify-self:start}.matrix label{cursor:pointer}.matrix small{font-size:11px;display:block}.matrix.on{box-shadow:inset 3px 0 var(--green);background:#f1fbf9}.matrix.bad.on{box-shadow:inset 3px 0 #df6949;background:#fff6f1}.matrix.bad strong{color:var(--red)}.thead{min-height:36px;background:#f7f9fc;color:var(--sub);font-size:12px}.hint{padding:13px 15px;font-size:13px;line-height:1.7}.actions{padding:16px 19px;position:sticky;bottom:8px;z-index:1;box-shadow:0 4px 16px #1338540c}.box .bar{flex-wrap:wrap}.full{grid-column:1/-1}.log{padding:15px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.log p{margin-top:5px;color:var(--sub);font-size:13px}dialog{border:0;border-radius:15px;padding:24px;width:min(490px,94vw);color:var(--ink);box-shadow:0 20px 70px #10293b25}dialog::backdrop{background:#10263b6b;backdrop-filter:blur(3px)}dialog .bar,dialog p,dialog input,dialog select,dialog textarea{margin-top:15px}dialog .stage{margin-top:16px}dialog .field{font-size:16px!important}dialog textarea{min-height:88px;resize:vertical}dialog ol{padding-left:20px}dialog li{margin:11px 0}.tip{padding:13px;background:#f1f6fa;border-radius:7px;color:#4a6176}#toast{position:fixed;top:70px;left:50%;transform:translateX(-50%);padding:10px 22px;background:#142e45;color:white;border-radius:10px;z-index:4}#toast:empty{display:none}.btm{text-align:center;color:var(--sub);font-size:12px}.breathe{height:5px;background:#e6eeef;overflow:hidden;border-radius:6px;margin:20px 0}.breathe:after{content:'';display:block;height:100%;background:#029484;animation:run 1s linear forwards}@keyframes run{from{width:0}to{width:100%}}
+@media(max-height:830px),(max-width:1220px){header{height:56px;gap:15px}.shell{padding:12px 1.5%;gap:12px;grid-template-columns:220px minmax(0,1fr)}.main,.columns{gap:10px}.box{padding:12px 16px}.meta{margin-top:10px}.cap{height:45px}.summary{padding:9px 14px}.task{padding:11px 8px}.stage{padding:13px;min-height:230px}.matrix{min-height:50px;padding:0 10px;font-size:12px}.thead{min-height:32px}.hint,.docfoot{padding:9px 12px}.paper{padding:12px}.tag{padding:3px 6px}.meta strong{font-size:14px}.actions{bottom:3px}.bar{gap:5px}.actions button{padding:8px 10px}}
+@media(max-width:1080px){header span,.extra{display:none}.columns{grid-template-columns: .88fr 1.12fr}.shell{grid-template-columns:194px minmax(0,1fr)}.meta{flex-wrap:wrap}.main .between{flex-wrap:wrap}.matrix{grid-template-columns:1fr 1fr 1fr .85fr 10px}.task .between{gap:3px}.task b{font-size:12px}}
+@media(max-width:930px){.shell{display:block}aside{display:flex;gap:6px;overflow:auto;align-items:center;margin-bottom:12px;padding:9px}aside h2,aside select,aside .muted,aside .tip{display:none}.task{min-width:155px;padding:6px}.task strong{font-size:13px;margin:5px 0}.task+.task{margin:0}header{gap:4px;overflow-x:auto}nav{gap:0}header b{white-space:nowrap;font-size:16px}.actions{position:static}}
+@media(max-width:710px){.columns{display:block}.columns article{margin-bottom:10px}.meta>div{min-width:44%}.bar{flex-wrap:wrap}.shell{padding:9px}.box{padding:11px}.flex{gap:7px}.summary{align-items:start}header button{padding:6px;font-size:13px}header b svg{display:none}.matrix{padding:0 7px;grid-template-columns:1fr 1.1fr 1.1fr .8fr 10px;gap:2px}.matrix .tag{font-size:11px;padding:2px}.task .muted{display:block}h1{font-size:20px}.actions .bar{width:100%;justify-content:start}.log .between{flex-wrap:wrap}.main .cap{height:auto;padding:9px 12px}}
+@media(max-width:930px){aside h2.between{display:none}header{height:auto;flex-wrap:wrap;justify-content:space-between;padding:8px 12px 0;gap:2px}nav{order:3;flex-basis:100%;height:42px;justify-content:space-around}header b{margin-right:auto}.task{min-width:161px}.task .between{gap:4px}#toast{width:max-content;max-width:90vw;top:96px}}
+.asideAI{margin-left:auto;border:0;background:#133d52;color:white;padding:9px 15px}.asideAI:hover{background:#20556b;color:white}.summary{flex-wrap:wrap}.summary>div{flex:1;min-width:200px}.summary>div p{overflow-wrap:anywhere}.sourceLine{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:#536c81;font-size:13px;margin-top:10px;border-top:1px solid #e8eef1;padding-top:9px}.sourceLine button{padding:0px 5px}.sourceLine button:last-child{margin-left:auto}.sources{display:grid;gap:10px;margin:10px 0}.sources details,.entry{border:1px solid #dce5ed;border-radius:9px;background:white;padding:13px}.sources summary{cursor:pointer;font-weight:600}.sources summary small{display:block;margin:3px 0 0 15px}.sources p{margin:8px 0;line-height:1.75}.sources a{color:#08756c}.sources .tag{margin-right:6px}.evidence{text-align:left;display:block;color:#28586e;border-left:3px solid #208c84;background:#edf8f6;padding:12px 14px;margin:9px 0;line-height:1.8}.rail{margin:0 0 0 auto;max-width:100%;height:100%;max-height:100%;width:540px;border-radius:0;padding:0;background:#f5f8fa;overflow:auto}.rail .head{background:#102b40;color:#fff;padding:18px 22px}.rail .head small{color:#c4d6e4}.rail .head button{color:#fff}.rail .head button:hover{background:#214a60}.rail .tabs{display:flex;gap:3px;position:sticky;top:0;background:white;z-index:2;border-bottom:1px solid var(--line);padding:0 11px}.tabs button{padding:13px 12px;border:0;border-bottom:3px solid transparent;border-radius:0}.tabs button.active{color:#00786f;border-color:#00786f}.rail main{padding:18px 21px 30px}.rail h3{margin:15px 0 8px}.rail .entry h3{margin:2px 0 6px}.rail p{margin:8px 0}.rail .foot{display:flex;gap:8px;position:sticky;bottom:0;justify-content:flex-end;border-top:1px solid var(--line);background:white;padding:12px 19px}.flags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.flags button{font-size:13px;font-weight:450;padding:6px 9px}.flags button.chosen{color:#026963;border-color:#52ab9e;background:#ecfbf7}.answer{background:#fff;padding:15px;border:1px solid #d6e5ec;border-radius:9px;line-height:1.8}.answer b{color:#08786d}.rail .muted{line-height:1.75}.rail .entry .facts{display:flex;justify-content:space-between;gap:8px;font-size:13px}.facts strong{display:block;font-size:20px;color:#00776a}.hist{margin:13px 0}.hist summary{cursor:pointer}.hist div{padding:8px 0;border-bottom:1px solid #e5ebef;font-size:13px}.shelf{max-width:1040px;width:100%;margin:auto}.shelf .sources{grid-template-columns:1fr 1fr;align-items:start}.shelf .flex input{max-width:450px}.shelf select{max-width:200px}.shelf .flex{flex-wrap:wrap;margin-top:12px}.shelf .tip{margin-top:15px}.shelf .sources button{font-size:12px;padding:5px 9px}.disabled{opacity:.75} #toast{pointer-events:none}header nav{gap:3px}
+@media(max-width:1250px){header{gap:9px}header .extra{display:none}.sourceLine{margin-top:6px;padding-top:6px}}
+@media(max-width:1000px){header{flex-wrap:wrap;height:auto;padding:7px 12px 0}header nav{flex-basis:100%;order:4;justify-content:space-around;height:40px}header b{margin-right:auto}header nav button{padding:6px 2px;font-size:13px}header nav button svg{display:none}}
+@media(max-width:700px){.summary>div{min-width:74%}.summary .asideAI{width:100%}.shelf .sources{grid-template-columns:1fr}.rail main{padding:10px}.tabs button{padding:10px 9px;font-size:13px}.sourceLine{gap:6px}.sourceLine button:last-child{margin:0}.actions{position:static}.rail .head{padding:12px}.rail .head .flat{font-size:12px}.rail .entry{padding:10px}}
+@media(min-width:1000px) and (max-height:760px){.box{padding:9px 14px}.meta{margin-top:6px}.sourceLine{margin-top:5px;padding-top:4px}.main{gap:8px}.summary{padding:8px 14px}.actions{bottom:0}.task{padding:9px 8px}}
+.verdict[data-state="error"]{--tone:#b41b26;--edge:#e03944;--base:#fff4f4;--stroke:#f6bdc1;--tint:#ffe4e6;--detail:#842029}
+.verdict[data-state="clear"]{--tone:#0e713f;--edge:#1e9855;--base:#f0fbf4;--stroke:#a4deba;--tint:#daf4e4;--detail:#155534}
+.verdict[data-state="pending"]{--tone:#895008;--edge:#cd8509;--base:#fffaec;--stroke:#f1d493;--tint:#ffefc8;--detail:#754506}
+.rail .verdict{background:var(--base);border-color:var(--stroke);border-left:4px solid var(--edge);color:var(--detail)}
+.verdict-title{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.verdict-title strong{display:inline-flex;align-items:center;gap:5px;font-size:13px;background:var(--tint);border-radius:6px;padding:2px 9px}
+.verdict-title b,.verdict-title strong,.verdict .flat,.verdict p{color:var(--tone)}
+.verdict p{font-weight:600}
+.verdict .evidence{color:var(--detail);border-color:var(--edge);background:var(--tint)}
+.verdict .flat:hover{background:var(--tint)}
+</style><body><div id="root"></div><dialog id="pop"></dialog><div id="toast" role="status"></div><script>
+const icons={"BookOpen":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/></svg>","Link2":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg>","Sparkles":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"/><path d=\"M20 2v4\"/><path d=\"M22 4h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/></svg>","ScanLine":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/><path d=\"M7 12h10\"/></svg>","Files":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8\"/><path d=\"M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z\"/><path d=\"M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1\"/></svg>","History":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 7v5l4 2\"/></svg>","Repeat2":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m2 9 3-3 3 3\"/><path d=\"M13 18H7a2 2 0 0 1-2-2V6\"/><path d=\"m22 15-3 3-3-3\"/><path d=\"M11 6h6a2 2 0 0 1 2 2v10\"/></svg>","TriangleAlert":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/></svg>","CircleCheck":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/></svg>","ZoomIn":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><line x1=\"21\" x2=\"16.65\" y1=\"21\" y2=\"16.65\"/><line x1=\"11\" x2=\"11\" y1=\"8\" y2=\"14\"/><line x1=\"8\" x2=\"14\" y1=\"11\" y2=\"11\"/></svg>","ChevronRight":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m9 18 6-6-6-6\"/></svg>","ChevronLeft":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m15 18-6-6 6-6\"/></svg>","UserRound":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/></svg>","Check":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 6 9 17l-5-5\"/></svg>","ArrowRight":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg>","ArrowLeft":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m12 19-7-7 7-7\"/><path d=\"M19 12H5\"/></svg>","PanelsTopLeft":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M9 21V9\"/></svg>","SlidersHorizontal":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 5H3\"/><path d=\"M12 19H3\"/><path d=\"M14 3v4\"/><path d=\"M16 17v4\"/><path d=\"M21 12h-9\"/><path d=\"M21 19h-5\"/><path d=\"M21 5h-7\"/><path d=\"M8 10v4\"/><path d=\"M8 12H3\"/></svg>","CircleHelp":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><path d=\"M12 17h.01\"/></svg>","RotateCcw":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/></svg>","ShieldCheck":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/></svg>","X":"<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg>"}, I=n=>icons[n], $=id=>document.getElementById(id),pop=$('pop'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const seed=[
+['乌海','包头','蒙C·82716','蒙C·82716','2027-05-20','周*川','孟*','北辰物流','临时换车'],
+['鄂尔多斯','银川','蒙K·37015','蒙K·37015','2026-12-09','林*云','徐*','朔风运输','证件到期'],
+['石嘴山','乌海','宁B·63209','宁B·63290','2027-08-16','陈*军','贾*','宁北物流','车牌冲突'],
+['包头','榆林','蒙B·19536','蒙B·19536','2027-04-11','张*平','韩*','青川物流','影像模糊']]
+const names=['车辆号牌','驾驶人','资质有效期','押运员'],docs=['车辆行驶证','驾驶人从业资格证','驾驶人从业资格证','押运员从业资格证'],rules=['比对派车记录与行驶证号牌，忽略空格、分隔点与字母大小写。','驾驶人姓名须与任务一致。脱敏姓名仅供展示，生产中需核对唯一标识。','本例按计划装货日做初筛，到期日当天计入有效期。实际作业时仍须核验。','押运员信息须与任务一致。无法辨认时，禁止猜测或自动填入。']
+const base='2026-12-15', norm=s=>s.toUpperCase().replace(/[·\s.]/g,'')
+let tasks,cur,focusRow,filter,view,logs,toastTimer,busy=false
+function task(){return tasks[cur]}
+function add(title,desc,who='预审服务'){logs.unshift({id:cur,v:task().v,title,desc,who,time:new Date().toLocaleTimeString('zh-CN',{hour12:false})})}
+function checks(t){return t.src.map((s,i)=>!s?2:(i==2?s<base:norm(t.ref[i])!==norm(s))?1:0)}
+function first(t){return Math.max(0,checks(t).findIndex(v=>v))}
+function issue(t,i){return checks(t)[i]===2?'影像模糊':i===2?'装货前已过期':names[i]+'不一致'}
+function reasons(t){return checks(t).map((v,i)=>v?issue(t,i):'').filter(Boolean).join('、')}
+function status(t){return t.done|| (checks(t).includes(1)?'有冲突':checks(t).includes(2)?'待辨认':'待确认')}
+function tag(s){return '<span class="tag '+({'有冲突':'warn','待辨认':'soft','已记录':'good','待补件':'soft','待复核':'dim','一致':'good','覆盖':'good','冲突':'warn','过期':'warn','存疑':'soft'}[s]||'')+'">'+s+'</span>'}
+function key(i){return 'WHY-120'+(8-i)}
+function reset(){off.clear();clearTimeout(toastTimer);$("toast").textContent="";tasks=seed.map(([a,b,c,d,e,f,g,h],i)=>({a,b,h,changes:['V1　首次派车　'+c],ref:[c,f,base,g],src:[d,f,e,i===3?'':g],v:1,done:'',note:''}));cur=0;focusRow=0;filter='全部任务';view=0;logs=[];tasks.forEach((t,i)=>{cur=i;add('完成首次预审',report(t))});cur=0;render()}
+function report(t){return (reasons(t)||'4 项未见异常')+' ｜ 派车 '+t.ref[0]+'，行驶证 '+t.src[0]+'，驾驶人资质至 '+t.src[2]+'，押运员 '+(t.src[3]||'无法辨认')}
+function btn(label,fn,cls='',icon=''){return '<button class="'+cls+'" onclick="'+esc(fn)+'">'+(icon?I(icon):'')+label+'</button>'}
+function notify(s){clearTimeout(toastTimer);$('toast').textContent=s;toastTimer=setTimeout(()=>$('toast').textContent='',2600)}
+function dialog(title,body,ok='',cb=null){pop.innerHTML='<div class="between"><h2>'+title+'</h2>'+btn('关闭','pop.close()','flat','X')+'</div>'+body+(ok?'<div class="bar">'+btn('取消','pop.close()')+'<button class="primary" id="yes">'+ok+'</button></div>':'');if(cb)$('yes').onclick=cb;if(!pop.open)pop.showModal()}
+function run(cb){pop.close();busy=true;pop.innerHTML='<h2>正在重新预审</h2><p>读取预设识别字段，执行 4 条本地规则…</p><div class="breathe"></div>';pop.showModal();setTimeout(()=>{busy=false;pop.close();cb();focusRow=first(task());filter='全部任务';render()},1000)}
+pop.oncancel=e=>{if(busy)e.preventDefault()}
+function select(i){cur=i;focusRow=first(task());view=0;render()}
+function paper(t,i){let fields=i===0?[['所有人',t.h],['车辆号牌',t.src[0]],['材料编号','DEMO-V0'+(cur+1)+'-'+t.src[0].slice(-3)]]:i===3?[['从业类别','押运人员'],['押运员',t.src[3]],['材料编号','DEMO-E0'+(cur+1)]]:[['驾驶人',t.src[1]],['从业类别','危险货物运输驾驶员'],['资质有效期',t.src[2]]]
+return '<div class="stage"><div class="paper"><h3>'+docs[i]+'</h3>'+fields.map(([k,v])=>'<div class="field '+(k===names[i]?'lit '+(checks(t)[i]?'warn':'good'):'')+'"><span>'+k+'</span><strong class="'+(!v?'blur':'')+'">'+esc(v||'示例姓名')+'</strong></div>').join('')+'<footer>模拟材料摘录　仅供演示</footer></div></div>'}
+function evidence(){dialog('材料对照 · '+names[focusRow],paper(task(),focusRow)+'<p>'+rules[focusRow]+'</p><p class="tip">任务参考值　'+task().ref[focusRow]+'<br>材料识别值　'+(task().src[focusRow]||'无法辨认')+'</p>')}
+function logList(all=false){return logs.filter(l=>all||l.id===cur).map(l=>'<div class="log"><div class="between"><b>'+l.title+' · V'+l.v+'</b>'+btn(key(l.id),'pop.close();filter=\'全部任务\';select('+l.id+')','flat')+'</div><p>'+esc(l.desc)+'</p><small>'+l.time+'　'+l.who+'　规则 1.0</small></div>').join('')}
+function historyBox(){dialog('本票记录 · '+key(cur),logList())}
+function change(){dialog('模拟调度换车','<p>原派车辆　<b>'+task().ref[0]+'</b></p><p>新派车辆</p><input id="plate" maxlength=10 value="'+(task().ref[0]==='蒙C·82719'?'蒙C·82716':'蒙C·82719')+'"><p class="tip">本次只改派车记录，保留旧车材料。变更后原预审意见失效，系统将按新版本重新核验。</p><p id="err" style="color:#bd462c"></p>','换车并重验',()=>{let car=norm($('plate').value),t=task();if(!/^[\u4e00-\u9fa5][A-Z][A-Z0-9]{5,6}$/.test(car)||car===norm(t.ref[0])){$('err').textContent='请输入不同的新车牌，如蒙C·82719';return}let old=t.ref[0];run(()=>{t.ref[0]=car.slice(0,2)+'·'+car.slice(2);t.v++;t.prev=old;t.swapped=true;t.changes.push('V'+t.v+'　调度改派　'+old+' → '+t.ref[0]);t.done='';t.note='';add('变更派车，旧结果失效',old+' → '+t.ref[0],'调度员（模拟）');add('换车后重新预审',report(t));notify('已按新派车信息重新核验')})})}
+function handle(kind){let t=task(),msg=reasons(t),s=kind===1?'待补件':kind===2?'待复核':'已记录',title=['确认预审记录','退回补件','转人工复核'][kind];if(!kind&&msg)return
+dialog(title,'<p>'+key(cur)+'　V'+t.v+'　'+(msg||'四项未见异常')+'</p><p>处理意见</p><textarea id="op" maxlength="200">'+(kind===0?'已对照本票材料，转交后续人工查验。':(msg||'请复核原始材料')+'。'+(kind===1?'请承运商补交与当前任务相符的清晰有效材料。':'请资质专员核对最新任务和原始证件。'))+'</textarea><p class="tip">将模拟写入 TMS 预审状态「'+s+'」。不改变运输放行状态。</p>','确认提交',()=>{let val=$('op').value.trim();if(!val){$('op').placeholder='请填写处理意见';$('op').focus();return}t.done=s;t.note=val;add(title,val,'审核员 · 林晓');add('模拟回写成功','TMS 预审状态更新为「'+s+'」，未触发放行。','TMS 模拟接口');pop.close();filter='全部任务';render();notify('处理意见已记录，可查看本票记录')})}
+function replaceDoc(){let t=task();dialog('模拟收到新材料','<p>承运商补交了以下材料，旧版结果保留在本票记录中。</p><p class="tip">'+checks(t).map((v,i)=>v?docs[i]+'　'+(i===2?'2028-02-18':t.ref[i]):'').filter(Boolean).join('<br>')+'</p><p>新材料将重新核验，仍需人工确认。</p>','接收并重验',()=>run(()=>{checks(t).forEach((v,i)=>{if(v)t.src[i]=i===2?'2028-02-18':t.ref[i]});t.done='';t.note='';t.v++;t.changes.push('V'+t.v+'　补件重验　'+t.ref[0]);add('收到新版材料',report(t),'承运商（模拟）');add('补件后重新预审',report(t));notify('已更新材料，等待人工确认')}))}
+
+function guide(){dialog('演示指引 · 约 90 秒','<ol><li>选第一票 <b>WHY-1208</b>，查看当前四项结果。</li><li>点「模拟换车」，保留默认新车牌或自行改号，点「换车并重验」。</li><li>点「AI 审核助手」，查看两车历史。展开制度第 3.2 条，点「以前怎么处理？」查看同类案例。</li><li>点「转人工复核」并确认提交，打开「本票记录」查看模拟回写。</li><li>点「模拟补件」重新核验，再「确认预审记录」。</li><li>切到最后一票，展示无法识别时如何处理。</li></ol><p class="tip">订单、内部制度及案例均为虚构。AI 识别为预设值，查档、检索和规则在本地执行。刷新或重置可恢复初始状态。</p>')}
+function askReset(){dialog('恢复演示初始状态？','<p>清除本轮操作和日志，恢复知识库与四张示例任务。</p>','重置演示',()=>{pop.close();reset()})}
+function detail(t){let c=checks(t),msg=reasons(t),i=focusRow,done=t.done
+return `<div class="box"><div class="between"><div class="flex"><h1>${key(cur)}</h1>${tag(status(t))}<small>V${t.v}</small></div>${btn('本票记录','historyBox()','flat','History')}</div>
+<div class="meta">${[['运输线路',t.a+' → '+t.b],['承运商',t.h],['计划装货日',base],['派车号牌',t.ref[0]+btn('模拟换车','change()','flat','Repeat2')]].map(([k,v])=>'<div><small>'+k+'</small><strong>'+v+'</strong></div>').join('')}</div>${sourceBar(t)}</div>
+<div class="summary ${msg?'warn':'good'}">${I(msg?'TriangleAlert':'CircleCheck')}<div><b>${msg?'发现 '+c.filter(Boolean).length+' 项待核实信息 · '+msg:'4 项预审未见异常'}</b><p>${done?'模拟回写 TMS · '+done+'　'+esc(t.note):msg?(c.includes(1)?'请对照标记字段，转交人工核实或通知承运商补件。':'识别结果不可靠，已停止该字段比对。请补交清晰材料。'):'当前材料与派车信息相符，请人工核对后记录预审意见。'}</p></div>${btn('AI 审核助手','assistant()','asideAI','Sparkles')}</div>
+<div class="columns"><article><div class="cap between"><h3>${I('Files')}　材料原文</h3>${btn('放大','evidence()','flat','ZoomIn')}</div>${paper(t,i)}
+<div class="docfoot between"><span class="muted">来源 · 承运商提交</span><div class="flex">${btn('','focusRow=[3,0,0,1][focusRow];render()','flat','ChevronLeft')}<small>${[1,2,2,3][i]} / 3</small>${btn('','focusRow=[1,3,3,0][focusRow];render()','flat','ChevronRight')}</div></div></article>
+<article><div class="cap between"><h3>${I('ScanLine')}　逐项核验</h3><small>点击行定位原文</small></div><div class="matrix thead"><span>核验项</span><span>任务参考</span><span>识别值¹</span><span>结果</span></div>
+${c.map((v,j)=>`<button class="matrix ${i===j?'on':''} ${v?'bad':''}" onclick="focusRow=${j};render()"><label>${j===2?'资质到期日':names[j]}<small>${j===2?'对比装货日':j===0?'行驶证':'从业资格证'}</small></label><span>${t.ref[j]}</span><strong>${t.src[j]||'无法辨认'}</strong>${tag(v===2?'存疑':v?j===2?'过期':'冲突':j===2?'覆盖':'一致')}${I('ChevronRight')}</button>`).join('')}
+<div class="hint"><b>R0${i+1}　</b>${rules[i]}</div></article></div>
+<div class="box between actions"><div><h3>${done?'已提交 · '+done:'人工处理'}</h3><small>仅记录预审意见，不触发放行</small></div><div class="bar">${!done?(msg?btn('退回补件','handle(1)'):'')+btn('转人工复核','handle(2)',msg?'primary':'','UserRound')+(!msg?btn('确认预审记录','handle(0)','primary','Check'):''):(done!=='已记录'&&msg?btn('模拟补件','replaceDoc()','primary','Files'):'')+btn('查看记录','historyBox()','', 'History')+btn('下一票','filter="全部任务";select((cur+1)%4)','flat','ArrowRight')}</div></div>
+<p class="btm">¹ AI 识别为预设样例，规则在本地执行。证件真伪、适装性及完整合规性须另行查验。</p>`}
+function render(){let t=task(),list=tasks.map((t,i)=>filter==='全部任务'||status(t)===filter?`<button class="task ${cur===i?'on':''}" onclick="select(${i})"><div class="between"><b>${key(i)}</b>${tag(status(t))}</div><strong>${t.a}${I('ArrowRight')}${t.b}</strong><span class="muted">${t.ref[0]}　${t.h}</span></button>`:'').join('')
+$('root').innerHTML=`<header><b>${I('ScanLine')} 危好运</b><span class="extra">运输预审工作台</span><nav>${['单据核验','处理记录','核验规则','知识库'].map((s,i)=>btn(s,'view='+i+';render()',view===i?'on':'',['PanelsTopLeft','History','SlidersHorizontal','BookOpen'][i])).join('')}</nav>${btn('演示指引','guide()','','CircleHelp')}${btn('重置','askReset()','','RotateCcw')}<span class="avatar">林</span></header>
+<div class="shell">${view===3?library():view===0?`<aside><h2 class="between">运输任务 <small>共 4 票</small></h2><select aria-label="筛选任务" onchange="filter=this.value;select(tasks.findIndex(t=>filter==='全部任务'||status(t)===filter))">${['全部任务',...new Set(tasks.map(status))].map(s=>'<option '+(filter===s?'selected':'')+'>'+s+'</option>').join('')}</select>${list}<p class="tip muted" style="margin-top:16px">${I('ShieldCheck')}　离线演示环境<br>业务数据为模拟样本</p></aside><main class="main">${detail(t)}</main>`:`<section class="full box"><div class="between"><h1>${view===1?'处理记录':'核验规则 · 版本 1.0'}</h1>${btn('返回工作台','view=0;render()','flat','ArrowLeft')}</div><p class="tip">离线模拟 · ${view===1?'仅保留本轮操作，时间为本机操作时刻。点击任务编号回到详情。':'示例规则只读。生产版本须经业务与合规审批，保留历史版本。'}</p>${view===1?logList(true):rules.map((r,i)=>'<div class="log"><b>R0'+(i+1)+'　'+names[i]+'　/　'+docs[i]+'</b><p>'+r+'</p></div>').join('')+'<div class="log"><b>人工接管条件</b><p>任何冲突、过期或证据不足，均不可确认无异常。即使四项未见异常，也需人工查验。系统不鉴真、不判定适装、不作放行决定。</p></div>'}</section>`}</div>`;if(view===3)libRender()}
+// 所有业务数据均为小型演示样本。订单和运单按 ID 关联，不依赖模型猜测。
+const carriers=['北辰物流','朔风运输','宁北物流','青川物流']
+const jobs=seed.map((s,i)=>({tid:key(i),oid:'HM-241'+(8-i),cid:'CY-0'+(i+1)}))
+const orders=jobs.map((j,i)=>({oid:j.oid,contract:'HT-260'+(4-i),client:['西港化工','星河新材','青源实业','云川新材'][i],route:seed[i][0]+' → '+seed[i][1]}))
+const fleet=[
+['蒙C·82716',0,126,'2026-11-20'],['蒙C·82719',0,42,'2026-12-05'],['蒙K·37015',1,53,'2026-10-12'],['宁B·63209',2,36,'2026-09-19'],['宁B·63290',2,21,'2026-08-03'],['蒙B·19536',3,63,'2026-11-17']
+].map(([plate,i,n,updated],k)=>({plate,cid:jobs[i].cid,n,updated,id:'VEH-0'+(k+1)}))
+const historyRows=fleet.flatMap((v,i)=>Array.from({length:v.n},(_,j)=>{
+let day=new Date(Date.UTC(2026,11,9-i-j*2)).toISOString().slice(0,10),idx=(i+1)*1000+j
+return {day,id:'YD-'+idx,oid:'HM-'+(40000+idx),cid:v.cid,vid:v.id,plate:v.plate,reason:j===3?'换车补件':j===16?'影像补件':j===55?'人工核实':'无异常'}
+}))
+const catalog=[
+['S32','模拟制度','换车与号牌冲突','第 3.2 条 · v2.0','2026-10-01',['plate'],'车辆改派或材料号牌与任务不一致时，保留原记录并重新核验。不得直接沿用旧意见。请调度确认最新派车，必要时由承运商补交匹配的行驶证。'],
+['S41','模拟制度','驾驶人资质到期','第 4.1 条 · v1.1','2026-09-10',['date'],'到期日早于计划装货日时，转资质专员核实并取得更新的有效材料。日期变更后重新预审。'],
+['S42','模拟制度','押运员影像模糊','第 4.2 条 · v1.0','2026-08-01',['blur'],'材料无法辨认时，标为未知，要求补交清晰影像或核对原件。不得从任务档案反填。'],
+['S21','模拟制度','预审意见与查验分工','第 2.1 条 · v1.0','2026-08-01',['ok'],'四项比对未见异常时，审核员记录预审意见，交后续责任岗位继续查验。不得将预审意见作为放行指令。'],
+['F28','公开法规','危险货物道路运输安全管理办法','第二十八条 · 要点摘述','2020-01-01',['plate','date','blur','ok'],'装货人在充装或装载前应查验车辆、人员资质及其他规定事项，不符合要求不得充装或装载。本条仅作职责背景。任务版本、车牌比对和补件流程是原型设计。'],
+['C01','模拟案例','换车后仍附原车行驶证','WHY-20260918','2026-09-18',['plate','change'],'改派后，审核员对照了派车变更记录，发现附件对应原车辆。调度确认新车后，承运商补交新车行驶证，专员重新核对并留痕。'],
+['C02','模拟案例','同一承运商的两车附件错配','WHY-20261023','2026-10-23',['plate','mix'],'任务号牌与附件不符，调度确认未换车。承运商核实材料挂错任务，重新关联原始行驶证并提交复核。'],
+['C03','模拟案例','装货时资质将过期','WHY-20261112','2026-11-12',['date'],'计划装货日期晚于资质到期日。专员核实新证后，重新核对人员和日期，保留原异常。'],
+['C04','模拟案例','押运员姓名受反光遮挡','WHY-20261127','2026-11-27',['blur'],'照片反光，审核员未填入历史姓名。承运商重拍，资质专员对照原件后重验。'],
+['S32A','模拟制度','换车审核旧版','第 3.2 条 · v1.0','2026-02-01',['plate'],'旧版只作历史追溯，2026-10-01 起由 v2.0 取代。']
+].map(([id,type,title,ver,date,labels,body])=>({id,type,title,ver,date,labels,body,retired:id==='S32A'}))
+let off=new Set(),asked=0,drawerTab=0
+const rail=document.createElement('dialog');rail.className='rail';document.body.append(rail)
+rail.addEventListener('click',e=>{if(e.clientX<rail.getBoundingClientRect().left)rail.close()})
+const legal='https://xxgk.mot.gov.cn/2020/gz/202112/t20211223_3632681.html'
+function vehicle(plate,t=task()){return fleet.find(v=>norm(v.plate)===norm(plate)&&v.cid===jobs[cur].cid)}
+function past(plate){let v=vehicle(plate);return v?historyRows.filter(r=>r.vid===v.id&&r.cid===v.cid):[]}
+function contexts(t){
+let c=checks(t),labels=[]
+if(c[0])labels.push('plate',t.swapped?'change':'mix')
+if(c[2])labels.push('date')
+if(c[3])labels.push('blur')
+return labels.length?labels:['ok']}
+function live(d){return !d.retired&&!off.has(d.id)&&d.date<='2026-12-13'}
+function hits(t){
+let keys=contexts(t),items=catalog.filter(d=>live(d)&&d.labels.some(x=>keys.includes(x)))
+let cases=items.filter(d=>d.type==='模拟案例').filter(d=>d.labels.every(x=>keys.includes(x)))
+return {rules:items.filter(d=>d.type==='模拟制度'),law:items.filter(d=>d.type==='公开法规'),cases}}
+function citation(d,manage=false){
+let disabled=!live(d),source=d.type==='公开法规'?'交通运输部等六部门 · 生效日':d.type==='模拟案例'?'经复核的虚构案例 · 结案日':'演示用《运输预审操作规范》 · 生效日'
+return `<details class="${disabled?'disabled':''}"><summary><span class="tag ${disabled?'dim':d.type==='模拟制度'?'good':''}">${d.type}</span>${d.title}<small>${d.ver}　${d.retired?'已归档':disabled?'已停用':manage?'可检索':'查看出处'}</small></summary><p>${d.body}</p><small>${source} ${d.date}</small>${d.id==='F28'?'<p><a target="_blank" rel="noopener" href="'+legal+'">交通运输部原文（联网）↗</a></p>':''}${manage&&!d.retired&&d.id!=='F28'?'<p>'+btn(disabled?'恢复检索':'暂停检索', "toggleKB('"+d.id+"')")+'</p>':''}</details>`}
+function toggleKB(id){if(off.has(id))off.delete(id);else off.add(id);libRender();notify('模拟检索范围已更新')}
+function library(){return `<section class="full box shelf"><div class="between"><h1>审核知识库</h1>${btn('返回工作台','view=0;render()','flat','ArrowLeft')}</div>
+<p class="tip">离线样本 · 仅启用中的条目会参与检索。展开模拟制度或案例可暂停检索，核验规则仍然生效。归档版本仅供查阅，重置后恢复。生产环境需单独授权管理。</p>
+<div class="flex"><input type="search" id="kw" placeholder="搜索标题、编号或正文，如换车" oninput="libRender()"><select aria-label="知识类型" id="kt" onchange="libRender()"><option>全部类型</option><option>模拟制度</option><option>公开法规</option><option>模拟案例</option></select><small id="total"></small></div><div class="sources" id="books"></div></section>`}
+function libRender(){let k=$('kw').value.trim().toLowerCase(),type=$('kt').value,a=catalog.filter(d=>(type==='全部类型'||d.type===type)&&[d.id,d.title,d.body,d.ver].join(' ').toLowerCase().includes(k));$('total').textContent=a.filter(live).length+' / '+a.length+' 条可检索';$('books').innerHTML=a.map(d=>citation(d,true)).join('')||'<p>未找到匹配条目，请换个关键词。</p>'}
+function cardFor(plate,label){
+let a=past(plate),v=vehicle(plate)
+return `<div class="entry"><h3>${label}　${plate}</h3>${!v?'<p>当前承运商下未匹配车辆档案，无法确认历史。请核实车辆归属，不能据此认定无异常。</p>':`<small>${v.id}　档案更新于 ${v.updated}</small><div class="facts"><p>历史完单<strong>${a.length} 票</strong></p><p>出现异常<strong>${a.filter(r=>r.reason!=='无异常').length} 次</strong></p><p>其中补件<strong>${a.filter(r=>r.reason.includes('补件')).length} 次</strong></p></div>${rowList(a,'历史运单与对应交易单')}`}</div>`}
+function rowList(a,label){return `<details class="hist"><summary>${label}（${a.length}）</summary><div style="max-height:220px;overflow:auto">${a.map(r=>'<div>'+r.day+'　'+r.id+'　'+r.oid+'<br><small>'+r.plate+'　'+r.reason+'</small></div>').join('')}</div></details>`}
+function records(t){
+let j=jobs.find(j=>j.tid===key(cur)),o=orders.find(o=>o.oid===j.oid),a=historyRows.filter(r=>r.cid===j.cid).sort((a,b)=>b.day.localeCompare(a.day))
+return `<p class="muted">交易订单按订单号关联任务，运单按承运商和车辆档案编号查询。以下仅统计演示样本，未计入本票。</p>
+<div class="sources"><div class="entry"><h3>化盟网订单　${o.oid}</h3><p>${o.client}　合同 ${o.contract}</p><p>关联任务　${j.tid}　${o.route}</p><div class="evidence">${t.changes.map(v=>v).join('<br>')}</div></div>
+${cardFor(t.ref[0],'当前派车')}${t.ref[0]!==t.src[0]?cardFor(t.src[0],'行驶证车辆'):''}
+<div class="entry"><h3>承运商　${t.h}　${j.cid}</h3><p>历史合作 ${a.length} 票，涉及 ${new Set(a.map(x=>x.vid)).size} 辆车，${a.filter(r=>r.reason!=='无异常').length} 票有异常记录。</p>${rowList(a,'承运商历史合作记录')}</div></div>`}
+function insight(t){
+let c=checks(t),desc=[]
+if(c[0])desc.push('当前派车为 '+t.ref[0]+'，行驶证为 '+t.src[0]+'。'+(t.prev===t.src[0]?'该证对应改派前的车辆。':'需先核实派车和附件是否匹配。'))
+if(c[2])desc.push('驾驶人资质于 '+t.src[2]+' 到期，早于计划装货日 '+base+'。')
+if(c[3])desc.push('押运员姓名无法辨认。不能用任务中的姓名补齐。')
+return desc.join('')||'本版四项未见异常。'+(t.v>1?'旧版记录保留在本票记录中。':'')+'请继续履行人工查验。'}
+function summaryStats(t){
+let a=past(t.ref[0]),b=past(t.src[0])
+return (a.length?'当前车在该承运商名下有 '+a.length+' 票历史完单，其中 '+a.filter(r=>r.reason!=='无异常').length+' 票有异常记录。':'当前承运商下查不到这辆车的档案，请人工核实。')+(t.src[0]!==t.ref[0]?(b.length?'行驶证车辆有 '+b.length+' 票历史完单。':'行驶证车辆也需要核实。'):'')+'历史记录仅供参考。'}
+function verdictCard(t,title,answer){
+ const state=checks(t)
+ const conflict=state.includes(1)
+ const uncertain=state.includes(2)||!vehicle(t.ref[0])
+ const tone=conflict?'error':uncertain?'pending':'clear'
+ const result=conflict?'发现异常':uncertain?'待核实':'预审未见异常'
+ const icon=I(tone==='clear'?'CircleCheck':'TriangleAlert')
+ return `<div class="answer verdict" data-state="${tone}" role="status">
+ <div class="verdict-title"><b>${title}</b><strong>${icon}${result}</strong></div>
+ <p>${answer}</p><div class="evidence">${summaryStats(t)}</div>
+ ${btn('查看关联档案','assistant(1)','flat','ArrowRight')}</div>`
+}
+function askPanel(t){
+let h=hits(t),q=['本票怎么判断？','车辆历史如何？','依据在哪里？','以前怎么处理？','要补什么？']
+let answer=[insight(t),summaryStats(t),h.rules.length?'以下为匹配的模拟制度，点击条目可查看条文。法规仅说明查验职责。':'未检索到匹配的有效内部制度，请交专员核实。',h.cases.length?h.cases.map(x=>'【'+x.ver+'】'+x.body).join(''):'没有匹配的已复核案例，不能套用其他情形。',h.rules.length?h.rules.map(d=>d.body).join(''):'未找到适用的内部制度，请转人工核实。'][asked]
+let show=asked===1?[]:asked===3?h.cases:asked===2?[...h.rules,...h.law]:[...h.rules,...h.cases,...h.law]
+let card=asked===0?verdictCard(t,q[asked],answer):`<div class="answer"><b>${q[asked]}</b><p>${answer}</p>${asked===1?btn('查看关联档案','assistant(1)','flat','ArrowRight'):''}</div>`
+return `${card}
+<div class="flags">${q.map((s,i)=>btn(s,'assistant(0,'+i+')',i===asked?'chosen':'')).join('')}</div>
+${asked===1?'':`<div class="between"><h3>检索来源</h3><small>按本票异常类型匹配</small></div>${!h.rules.length&&asked!==3?'<p class="warn tip">当前缺少适用的内部制度，请转人工核实。</p>':''}<div class="sources">${show.map(d=>citation(d)).join('')||'暂无可引用条目'}</div>`}
+<p class="muted">RAG 流程模拟 · 离线查档、标签检索和模板回答。未接大模型。历史案例不作为处理授权。</p>`}
+function assistant(tab=0,q=0){
+let t=task(),h=hits(t);drawerTab=tab;asked=q
+let trace=tab===1?'查询订单及车辆档案 '+jobs[cur].oid:tab===2?'查看检索依据':(['查看核验分析','查询车辆历史','检索审核依据','检索历史案例','查询补件要求'][q])
+let items=tab===1||tab===0&&q===1?[]:tab===0&&q===3?h.cases:tab===0&&q===2?[...h.rules,...h.law]:[...h.rules,...h.cases,...h.law]
+let audit=items.length?'检索返回 '+items.map(d=>d.id+' '+d.ver).join('、'):tab===1||q===1?summaryStats(t):'无匹配依据'
+if(logs[0]?.title!==trace||logs[0]?.desc!==audit||logs[0]?.id!==cur)add(trace,audit,'审核助手 · 本地')
+rail.innerHTML=`<div class="head"><div class="between"><h2>${I('Sparkles')}　AI 审核助手</h2>${btn('关闭','rail.close()','flat','X')}</div><small>${key(cur)}　V${t.v}　/　${t.a} → ${t.b}　/　离线模拟</small></div>
+<div class="tabs">${['本票问答','关联档案','知识来源'].map((s,i)=>btn(s,'assistant('+i+')',i===tab?'active':'')).join('')}</div><main>
+${tab===0?askPanel(t):tab===1?records(t):`<h3>本次检索条件</h3><div class="evidence">${reasons(t)||'四项未见异常'}　/　演示基准日 2026-12-13<br>仅使用已启用、未归档的适用条款及同类已复核案例。</div><div class="sources">${[...h.rules,...h.cases,...h.law].map(d=>citation(d)).join('')}</div>${btn('管理知识库','rail.close();view=3;render()','flat','BookOpen')}`}
+</main><div class="foot">${btn('返回核验','rail.close()')}${!t.done&&reasons(t)?btn('转人工复核','rail.close();handle(2)','primary','UserRound'):btn('本票记录','rail.close();historyBox()','primary','History')}</div>`
+if(!rail.open)rail.showModal();rail.scrollTop=0}
+function sourceBar(t){
+let h=hits(t);return `<div class="sourceLine">${btn(jobs[cur].oid,'assistant(1)','flat','Link2')}<span>${vehicle(t.ref[0])?'当前车历史 '+past(t.ref[0]).length+' 票':'当前车档案待核实'}</span>${btn('关联档案','assistant(1)','flat','ChevronRight')}${btn('知识来源 · '+(h.rules.length+h.cases.length+h.law.length)+' 条','assistant(2)','flat','BookOpen')}</div>`}
+
+
+reset()
+</script></body></html>
+<!--ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->

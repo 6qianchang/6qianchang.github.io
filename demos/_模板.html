@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- ============================================================
+     Demo 页模板
+     用法：
+       1. 复制到 demos/你的名字.html
+       2. 改标题、说明
+       3. 内容放在 <div class="demo-stage-full"> 里（画布 / iframe / 任何 DOM）
+       4. 打开 content/content.js，在 demos 里加一条，href 填这个文件名
+     已引入 style.css 和 page.css，可以直接用 .chip / .demo-panel 这些样式
+     ============================================================ -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo 名称 — 袁良文</title>
+<meta name="description" content="一句话说明这个 Demo 在做什么。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 字体不挡首屏：先当打印样式，加载完再换回 all。Google 字体慢或连不上时页面照样立刻出来，文字先用系统衬线兜底 -->
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/page.css">
+<style>
+  /* 只属于这一页的样式写在这里 */
+  .stage-area {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #f0e4d3 0%, #cbd9de 100%);
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-page">
+
+  <div class="topbar">
+    <div class="topbar__inner wrap">
+      <a class="topbar__back" href="../index.html#lab" aria-label="返回到 Demo 列表"><span aria-hidden="true">←</span> 返回</a>
+      <span class="topbar__meta">Demo · 2026.12</span>
+    </div>
+  </div>
+
+  <!-- ↓↓↓ 演示区：铺满，随便放 canvas / svg / iframe / DOM ↓↓↓ -->
+  <div class="demo-stage-full">
+
+    <div class="stage-area">
+      <p style="font-family: var(--serif); font-size: 26px; color: #15171a; opacity: .5;">
+        把你的 canvas 或交互放这里
+      </p>
+    </div>
+
+    <!-- 左上角浮层：想删就删 -->
+    <div class="demo-panel">
+      <h1>Demo 名称</h1>
+      <p>一句话说明。三秒内要让人看懂它在干什么。</p>
+
+      <div class="chips">
+        <button class="chip is-on" type="button">选项一</button>
+        <button class="chip" type="button">选项二</button>
+        <button class="chip" type="button">选项三</button>
+      </div>
+
+      <div class="demo-panel__hint">操作提示写在这里</div>
+    </div>
+
+  </div>
+  <!-- ↑↑↑ 演示区结束 ↑↑↑ -->
+
+  <section class="demo-note">
+    <div class="wrap demo-note__inner">
+      <h2>它是怎么做的</h2>
+      <div>
+        <p>两三段说明，讲讲思路、用了什么、踩了什么坑。读者通常只看这一段。</p>
+        <p>技术栈：原生 JS / Canvas / 无依赖。</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+  // 你的脚本写这里
+</script>
+</body>
+</html>

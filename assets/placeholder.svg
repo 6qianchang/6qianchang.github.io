@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="图片占位">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe9dd"/>
+      <stop offset="1" stop-color="#dde3e2"/>
+    </linearGradient>
+    <pattern id="stripes" width="16" height="16" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#15171a" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g)"/>
+  <rect width="1200" height="675" fill="url(#stripes)"/>
+  <rect x="1" y="1" width="1198" height="673" fill="none" stroke="#15171a" stroke-opacity="0.16" stroke-dasharray="10 8"/>
+  <g fill="#15171a" fill-opacity="0.34" font-family="Georgia, 'Songti SC', serif" text-anchor="middle">
+    <text x="600" y="342" font-size="34" letter-spacing="6">图片位置</text>
+    <text x="600" y="386" font-size="16" letter-spacing="4" fill-opacity="0.6">16 : 9</text>
+  </g>
+</svg>

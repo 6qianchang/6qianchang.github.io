@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全部文章 — 袁良文</title>
+<meta name="description" content="2025 年 5 月到 2026 年 10 月的全部文章，按时间倒序，可按判断、交付、算账、组织四条主线与年份筛选。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 字体不挡首屏：先当打印样式，加载完再换回 all。Google 字体慢或连不上时页面照样立刻出来，文字先用系统衬线兜底 -->
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/page.css">
+<link rel="stylesheet" href="../assets/archive.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar__inner wrap">
+    <a class="topbar__back" href="../index.html#journal" aria-label="返回首页文章区"><span aria-hidden="true">←</span> 返回</a>
+    <span class="topbar__meta">Archive · <span data-arc-total>39</span> 篇</span>
+  </div>
+</div>
+
+<main>
+  <header class="arc-head wrap animate-fade-rise">
+    <div class="arc-head__copy">
+      <span class="arc-head__idx">01 — Archive</span>
+      <h1 class="arc-head__title">全部文章</h1>
+      <p class="arc-head__lead">
+        <span data-arc-range>2025.05 — 2026.10</span>，共 <span data-arc-total>39</span> 篇。
+        按时间倒序；可按判断、交付、算账、组织四条线或年份筛选。
+      </p>
+    </div>
+
+    <dl class="arc-head__stats">
+      <div>
+        <dt>篇目</dt>
+        <dd><span data-arc-total>39</span></dd>
+      </div>
+      <div>
+        <dt>跨度</dt>
+        <dd data-arc-span>18 个月</dd>
+      </div>
+      <div>
+        <dt>最近更新</dt>
+        <dd data-arc-latest>2026.10</dd>
+      </div>
+    </dl>
+  </header>
+
+  <!-- 筛选用两排：主线 + 年份。计数随另一个维度的选择变化 -->
+  <div class="arc-filter">
+    <div class="arc-filter__inner wrap">
+      <div class="arc-filter__group" role="group" aria-label="按主线筛选">
+        <button class="arc-chip is-on" type="button" data-cat="all" aria-pressed="true">全部 <span class="arc-chip__n" data-chip-n>39</span></button>
+        <button class="arc-chip" type="button" data-cat="judge" aria-pressed="false">判断 <span class="arc-chip__n" data-chip-n>12</span></button>
+        <button class="arc-chip" type="button" data-cat="build" aria-pressed="false">交付 <span class="arc-chip__n" data-chip-n>14</span></button>
+        <button class="arc-chip" type="button" data-cat="cost" aria-pressed="false">算账 <span class="arc-chip__n" data-chip-n>6</span></button>
+        <button class="arc-chip" type="button" data-cat="org" aria-pressed="false">组织 <span class="arc-chip__n" data-chip-n>7</span></button>
+      </div>
+
+      <div class="arc-filter__group" role="group" aria-label="按年份筛选">
+        <button class="arc-chip is-on" type="button" data-year="all" aria-pressed="true">全部年份 <span class="arc-chip__n" data-chip-n>39</span></button>
+        <button class="arc-chip" type="button" data-year="2026" aria-pressed="false">2026 <span class="arc-chip__n" data-chip-n>26</span></button>
+        <button class="arc-chip" type="button" data-year="2025" aria-pressed="false">2025 <span class="arc-chip__n" data-chip-n>13</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="arc-list wrap" id="arcList"></div>
+  <p class="arc-empty" id="arcEmpty" hidden>这一类还没有文章，换个筛选看看。</p>
+
+  <footer class="footer wrap">
+    <span>© <span id="year">2026</span> 袁良文</span>
+    <a class="footer__top" href="../index.html">回到首页 <span aria-hidden="true">↗</span></a>
+  </footer>
+</main>
+
+<script src="../content/content.js"></script>
+<script src="../assets/archive.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

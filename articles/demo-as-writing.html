@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把 Demo 当成一种写作方式 — 袁良文</title>
+<meta name="description" content="一段能跑起来的代码，比一千字的解释更能说明我在想什么。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 字体不挡首屏：先当打印样式，加载完再换回 all。Google 字体慢或连不上时页面照样立刻出来，文字先用系统衬线兜底 -->
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/page.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar__inner wrap">
+    <a class="topbar__back" href="index.html" aria-label="返回到文章列表"><span aria-hidden="true">←</span> 返回</a>
+    <span class="topbar__meta">Journal · 2026.11</span>
+  </div>
+</div>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__inner wrap">
+      <div class="post-head__kicker">
+        <span>2026 年 11 月</span><span>·</span><span>随笔</span><span>·</span><span>约 3 分钟</span>
+      </div>
+      <h1 class="post-head__title">把 Demo 当成一种写作方式</h1>
+      <p class="post-head__lead">
+        一段能跑起来的代码，比一千字的解释更能说明我在想什么。
+      </p>
+    </div>
+  </header>
+
+  <article class="prose wrap">
+    <p>
+      我写东西很慢。一句话要改五遍，改到最后连原本想说什么都忘了。但做 Demo 很快：想法、代码、跑起来，二十分钟。
+    </p>
+
+    <p>
+      后来我发现，这两种慢和快其实是一回事。写文章是在删，做 Demo 是在试。删到只剩一句能站得住的话，试到只剩一个能看得懂的动作。
+    </p>
+
+    <h2>Demo 不需要完整</h2>
+
+    <p>
+      我放在这里的 Demo 大多不完整，没有登录、没有保存、没有移动端适配。它们只回答一个问题：这个交互，感觉对不对？
+    </p>
+
+    <blockquote>
+      <p>一个只做对了一件事的 Demo，比一个什么都做了一半的产品更有用。</p>
+    </blockquote>
+
+    <p>
+      所以我把每个 Demo 都做成独立页面，不塞进首页的某个角落。点开就是全屏，看完就关掉。像翻一本只有一页的书。
+    </p>
+
+    <h2>三个标准</h2>
+
+    <ul>
+      <li>打开就能玩，不需要看说明；</li>
+      <li>三秒内能看出它在做什么；</li>
+      <li>代码不超过三百行。</li>
+    </ul>
+
+    <p>
+      第三条最有用。超过三百行，我就知道自己在做产品，而不是在写一个想法。
+    </p>
+  </article>
+
+  <div class="post-foot wrap">
+    <p class="post-foot__end">完</p>
+    <nav class="post-nav" aria-label="文章导航">
+      <a href="user-research.html">
+        <span class="post-nav__label">上一篇</span>
+        <span class="post-nav__title">为什么做了用户调研，产品还是做错了？</span>
+      </a>
+      <a href="slow-down.html">
+        <span class="post-nav__label">下一篇</span>
+        <span class="post-nav__title">慢下来的三件小事</span>
+      </a>
+    </nav>
+  </div>
+
+  <footer class="footer wrap">
+    <span>© <span id="year">2026</span> 袁良文</span>
+    <a class="footer__top" href="../index.html">回到首页 <span aria-hidden="true">↗</span></a>
+  </footer>
+</main>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

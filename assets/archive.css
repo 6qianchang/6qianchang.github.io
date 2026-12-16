@@ -1,0 +1,291 @@
+/* ============================================================
+   archive.css — 全部文章（articles/index.html）
+   和 style.css / page.css 一起引入：变量、.wrap、.tag、.footer、.topbar 都复用
+   ============================================================ */
+
+/* ---------- 页头 ---------- */
+/* 压缩成一横条：左边标题 + 一句说明，右边三个数字并排，最多两行高。
+   padding 只写上下：写成简写会把 .wrap 的左右内边距一起清零，手机上文字会贴边 */
+.arc-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  padding-block: clamp(18px, 2.2vw, 30px) clamp(12px, 1.6vw, 18px);
+}
+
+.arc-head__copy { min-width: 0; }
+
+.arc-head__idx {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.arc-head__title {
+  margin: 4px 0 0;
+  font-family: var(--serif);
+  font-size: clamp(30px, 3.4vw, 44px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+.arc-head__lead {
+  max-width: 64ch;
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+
+/* 三个数字并排放在标题右侧，基线对齐：篇目 39 ｜ 跨度 18 个月 ｜ 最近更新 2026.10 */
+.arc-head__stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px clamp(14px, 1.8vw, 24px);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.arc-head__stats div { margin: 0; display: inline-flex; align-items: baseline; gap: 6px; }
+.arc-head__stats div + div {
+  padding-left: clamp(14px, 1.8vw, 24px);
+  border-left: 1px solid var(--line-soft);
+}
+
+.arc-head__stats dt {
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.arc-head__stats dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* ---------- 筛选条（跟着滚） ---------- */
+.arc-filter {
+  position: sticky;
+  /* 正好接在 66px 高的返回条下面，差 1px 会漏一条缝 */
+  top: 66px;
+  z-index: 30;
+  background: var(--paper);
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.arc-filter__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 22px;
+  flex-wrap: wrap;
+  padding-block: 12px;
+}
+
+.arc-filter__group {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.arc-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 12.5px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.arc-chip:hover { border-color: rgba(21, 23, 26, 0.3); background: #fff; }
+
+.arc-chip__n {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.arc-chip.is-on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+.arc-chip.is-on .arc-chip__n { color: rgba(255, 255, 255, 0.58); }
+
+/* ---------- 年份分段 ---------- */
+.arc-list { padding-bottom: 30px; }
+
+.arc-year { margin-top: clamp(34px, 5vw, 52px); }
+.arc-year:first-child { margin-top: clamp(22px, 3vw, 30px); }
+.arc-year[hidden] { display: none; }
+
+.arc-year__head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 4px;
+  font-weight: 400;
+}
+
+.arc-year__num {
+  font-family: var(--serif);
+  font-size: clamp(26px, 3.4vw, 34px);
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+.arc-year__line {
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.arc-year__n {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+/* ---------- 目录行 ---------- */
+.arc-row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) max-content 22px;
+  gap: clamp(12px, 2vw, 24px);
+  align-items: center;
+  padding: 15px 10px 15px 6px;
+  border-bottom: 1px solid var(--line-soft);
+  color: inherit;
+  transition: background 0.35s, padding-left 0.4s var(--ease);
+}
+
+.arc-row[hidden] { display: none; }
+
+.arc-row:hover {
+  background: rgba(255, 255, 255, 0.66);
+  padding-left: 16px;
+}
+
+.arc-row__date {
+  align-self: start;
+  margin-top: 5px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.arc-row__body { min-width: 0; }
+
+.arc-row__title {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(17px, 1.7vw, 20px);
+  line-height: 1.42;
+  transition: color 0.3s;
+}
+.arc-row:hover .arc-row__title { color: var(--accent); }
+
+.arc-row__excerpt {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 3px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.arc-row__tag {
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.arc-row__arrow {
+  font-size: 14px;
+  color: var(--muted);
+  transition: transform 0.4s var(--ease), color 0.3s;
+}
+.arc-row:hover .arc-row__arrow { transform: translateX(4px); color: var(--accent); }
+
+/* ---------- 空状态 ---------- */
+.arc-empty {
+  padding: 60px 0 90px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+.arc-empty[hidden] { display: none; }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 720px) {
+  .arc-head__stats { gap: 6px 18px; }
+  .arc-head__stats div + div { padding-left: 18px; }
+
+  .arc-filter { top: 65px; }
+
+  /* 手机上分两排、各自换行，别横着滚（横滚的按钮没人发现） */
+  .arc-filter__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    padding-block: 9px;
+  }
+  .arc-filter__group { flex-wrap: wrap; gap: 5px; }
+
+  /* 收紧一点，让五个主线按钮刚好排成一行 */
+  .arc-chip { padding: 6px 10px; font-size: 12px; gap: 5px; }
+  .arc-chip__n { font-size: 9.5px; }
+
+  .arc-row {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    gap: 4px 12px;
+    padding: 16px 6px;
+  }
+  .arc-row:hover { padding-left: 6px; }
+
+  .arc-row__date {
+    grid-column: 1 / -1;
+    margin-bottom: 2px;
+    font-size: 10.5px;
+  }
+  .arc-row__body { grid-column: 1 / 2; }
+  .arc-row__tag { grid-column: 2 / 3; align-self: start; margin-top: 2px; }
+  .arc-row__arrow { display: none; }
+
+  .arc-row__title { font-size: 16.5px; }
+  .arc-row__excerpt { -webkit-line-clamp: 2; }
+}

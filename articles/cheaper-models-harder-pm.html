@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模型越来越便宜，AI 产品经理为什么反而更难了 — 袁良文</title>
+<meta name="description" content="省下六成调用费，可能只是把成本挪到了用户的返工时间里。模型账单变小，不等于业务成本变低。一套五题三档的最小质量基线。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 字体不挡首屏：先当打印样式，加载完再换回 all。Google 字体慢或连不上时页面照样立刻出来，文字先用系统衬线兜底 -->
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/page.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar__inner wrap">
+    <a class="topbar__back" href="index.html" aria-label="返回到文章列表"><span aria-hidden="true">←</span> 返回</a>
+    <span class="topbar__meta">Journal · 2026.08</span>
+  </div>
+</div>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__inner wrap">
+      <div class="post-head__kicker">
+        <span>2026 年 8 月</span>
+        <span>·</span>
+        <span>AI 产品 / 成本与质量</span>
+        <span>·</span>
+        <span>约 8 分钟</span>
+      </div>
+
+      <h1 class="post-head__title">模型越来越便宜，AI 产品经理为什么反而更难了</h1>
+
+      <p class="post-head__lead">
+        省下六成的调用费，可能只是把成本挪到了用户的返工时间里。模型账单变小，不等于整个业务的成本变低。
+      </p>
+    </div>
+  </header>
+
+  <article class="prose wrap">
+    <figure>
+      <img src="img/cheaper-models-harder-pm/01.webp" width="1080" height="608"
+           alt="天平的一端是下沉的成本与芯片，另一端是堆高的文档、核查清单与评分，产品经理站在中间权衡。" loading="lazy" decoding="async">
+    </figure>
+
+    <p>
+      模型价格在下降，可选模型也越来越多。对企业来说这是直接的利好：同样的业务任务，有机会用更低的成本完成。
+    </p>
+
+    <p>
+      但省下模型调用费，不代表产品的整体成本一定下降。假设一款内部工具原本帮运营撰写商品文案，用的模型比较贵，生成的标题、卖点和商品描述基本可以直接使用。后来公司为了节省六成成本，换成了一个更便宜的模型。
+    </p>
+
+    <p>
+      一周过去，没有人投诉，留存数据也没有明显变化。只是有运营人员开始在工作群里说：
+    </p>
+
+    <div class="dialogue dialogue--bad">
+      <div class="dialogue__label">换模型之后的第一周</div>
+      <div class="dialogue__line">
+        <div class="dialogue__who">运营</div>
+        <p>这条我自己改改。</p>
+      </div>
+      <div class="dialogue__line">
+        <div class="dialogue__who">运营</div>
+        <p>卖点它老是漏第二个，我再补一句。</p>
+      </div>
+      <div class="dialogue__line">
+        <div class="dialogue__who">产品</div>
+        <p>（看板一切正常，没有报错，没有工单。）</p>
+      </div>
+    </div>
+
+    <p>
+      这是一个用于说明问题的假设场景，并非真实企业案例。它提醒的是同一件事：AI 产品要关注的，不只是能不能生成内容，还包括生成的内容是否仍然值得用户使用。
+    </p>
+
+    <p>
+      这也是模型成本下降之后，产品经理需要重新回答的问题——当模型变了，产品交付给用户的结果，还能不能保持原来的水准？
+    </p>
+
+    <h2>模型越来越像基础设施，但它还不是标准品</h2>
+
+    <p>
+      可以把模型理解成电，把产品理解成开关。用户交电费时，通常不会追问电来自哪座发电厂；使用一款 AI 产品时，也不会先研究它接了哪个模型、调了多少次接口。用户更在意的是：按下开关，灯能不能亮。
+    </p>
+
+    <p>
+      从这个角度看，用户购买的不是模型本身，而是模型通过产品交付出来的结果。但电和模型并不完全一样：电力的交付相对标准化，而不同模型处理同一项任务时，输出质量可能存在明显差异。
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>维度</th>
+          <th>电</th>
+          <th>模型</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>交付形态</td>
+          <td>标准化，一度电就是一度电</td>
+          <td>同一道题，两个模型的答案可以有明显差距</td>
+        </tr>
+        <tr>
+          <td>用户能否感知来源</td>
+          <td>基本感知不到，也不需要</td>
+          <td>感知不到品牌，但能判断哪个结果更好</td>
+        </tr>
+        <tr>
+          <td>换供应商的代价</td>
+          <td>几乎为零</td>
+          <td>要重新验证，质量可能整体下滑</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      用户未必知道两个结果分别来自哪个模型，却能判断哪个结果更好。模型品牌对用户可能是隐形的，结果质量却不是。
+    </p>
+
+    <blockquote>
+      <p>不认识模型，不代表感受不到模型之间的差异。</p>
+    </blockquote>
+
+    <p>
+      所以，模型可以逐渐成为更容易获得的基础资源，但不能因此被当成随时可以互换、效果完全一致的标准品。这个区别，就是产品经理存在的理由之一。
+    </p>
+
+    <figure>
+      <img src="img/cheaper-models-harder-pm/02.webp" width="1080" height="608"
+           alt="一个开关接着灯泡，右侧分出多条线路通向不同芯片；用户在灯下，产品经理对着开关思考。" loading="lazy" decoding="async">
+    </figure>
+
+    <h2>降本为什么会把责任推给产品经理</h2>
+
+    <p>
+      企业和用户关注的并不是同一件事。企业关注采购成本、调用费用和资源利用率；用户关注的是产品能不能解决自己的问题。
+    </p>
+
+    <p>
+      当企业更换模型时，用户通常不会知道供应商或版本发生了变化，他只会根据使用体验判断产品好不好用。以前生成的文案可以直接发布，现在却需要反复修改。用户不会把问题归因到模型供应商身上，只会觉得这个工具不如以前好用了。
+    </p>
+
+    <p>
+      这意味着，模型供应端省下来的成本，可能把一部分质量风险转移到了产品端。这笔账如果只算一半，结论就会反掉：
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>账面上</th>
+          <th>实际发生的</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>调用费下降六成</td>
+          <td>运营每条文案多花三五分钟修</td>
+        </tr>
+        <tr>
+          <td>接口没有报错</td>
+          <td>答案的可用率在悄悄下降</td>
+        </tr>
+        <tr>
+          <td>没有人投诉</td>
+          <td>有人开始自己动手，然后少用它</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      还要算上容易被忽略的人工成本：如果便宜模型让运营花更多时间修改答案，账面上省下的调用费，未必能抵消额外的返工时间。模型账单变小，不等于整个业务的成本一定变低。
+    </p>
+
+    <p>
+      更要紧的是，模型可以更换，但用户不会因为你换了模型，就降低对产品的期待。所以产品经理不能只看模型采购价格，也要持续确认模型输出是否仍然满足真实业务要求。
+    </p>
+
+    <h2>质量下降的时候，用户不一定会告诉你</h2>
+
+    <figure>
+      <img src="img/cheaper-models-harder-pm/03.webp" width="1080" height="608"
+           alt="总览图上的曲线一路下滑；下方同一位用户依次从顺利使用、抓头修改，到最后背起背包离开。" loading="lazy" decoding="async">
+    </figure>
+
+    <p>
+      传统软件出故障，用户通常能直接看到：页面打不开、按钮点不动、支付失败。AI 产品的质量问题却可能更隐蔽——系统没有报错，也能生成内容，只是答案越来越难以直接使用。
+    </p>
+
+    <p>
+      用户的行为往往是这样退化的：先频繁追问「再改一下」「这个不太对」，接着开始自己调整结构、修改卖点，最后发现自己动手更快，于是逐渐减少使用，甚至不再打开产品。
+    </p>
+
+    <p>
+      产品经理可以先观察三个信号：
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>信号</th>
+          <th>具体看什么</th>
+          <th>为什么值得警惕</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>固定题库</td>
+          <td>把真实业务里的常见任务整理成固定题目，定期让模型做一遍。完整些的做法从 20 个真实任务开始，刚起步先挑 5 个高频任务也可以</td>
+          <td>题目和评分口径不变，前后才有可比性</td>
+        </tr>
+        <tr>
+          <td>追问情况</td>
+          <td>用户是否越来越频繁地要求重写、补充或纠正</td>
+          <td>原本一次能完成的活，现在要反复沟通</td>
+        </tr>
+        <tr>
+          <td>手动改写比例</td>
+          <td>用户拿到答案后，还需要多少人工修改</td>
+          <td>答案经常不能直接用，说明没达到原来的使用标准</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      但这三个都偏事后。等指标明显变化时，可能已经有用户失去耐心。所以要更早地看过程变化：用户的追问变短了（从「把第二段换个说法」变成「算了」），修改从格式问题变成内容问题，或者同一件事开始重复询问。
+    </p>
+
+    <p>
+      这些细节未必出现在常规数据看板上，却可能藏在用户与产品的日常对话里。投诉有时能留下工单，沉默离开却未必留下明确原因。
+    </p>
+
+    <h2>一套最小可行的质量评估：五题三档</h2>
+
+    <figure>
+      <img src="img/cheaper-models-harder-pm/04.webp" width="1080" height="608"
+           alt="屏幕左侧是五个带星级的任务，中间是三档判定（勾、重试、叉），右侧按任务难度分流到两个不同芯片。" loading="lazy" decoding="async">
+    </figure>
+
+    <p>
+      知道要观察什么之后，还需要一套能重复执行的办法。对没有专门评测团队的产品经理来说，不必一开始就建复杂平台，先从「五题三档」做起就够。
+    </p>
+
+    <h3>第一步：挑 5 个真实任务</h3>
+
+    <p>
+      从用户每天真正在做的工作里，挑 5 个高频任务。不要为了凑题目，去找与实际业务无关的测试题。以商品文案工具为例：
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>题号</th>
+          <th>任务</th>
+          <th>判定要点</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Q1</td>
+          <td>给一款新品写商品标题</td>
+          <td>是否含核心卖点，字数是否符合平台限制</td>
+        </tr>
+        <tr>
+          <td>Q2</td>
+          <td>改写一段已有的卖点描述</td>
+          <td>原意是否保留，有没有编造参数</td>
+        </tr>
+        <tr>
+          <td>Q3</td>
+          <td>生成一张商品对比表</td>
+          <td>维度是否齐全，数值有没有串行</td>
+        </tr>
+        <tr>
+          <td>Q4</td>
+          <td>起草活动名称</td>
+          <td>是否合规，是否踩到平台禁用词</td>
+        </tr>
+        <tr>
+          <td>Q5</td>
+          <td>调整文案语气</td>
+          <td>语气是否到位，有没有过度承诺</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>第二步：统一评分标准</h3>
+
+    <p>
+      5 道题，每题最高 2 分，满分 10 分。三档要提前写清楚，不能每天根据答案临时调整。
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>分数</th>
+          <th>含义</th>
+          <th>怎么处理</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>0 分</td>
+          <td>不能用</td>
+          <td>结果不符合要求，需要重新生成</td>
+        </tr>
+        <tr>
+          <td>1 分</td>
+          <td>需要修改</td>
+          <td>有一定参考价值，但不能直接使用</td>
+        </tr>
+        <tr>
+          <td>2 分</td>
+          <td>直接能用</td>
+          <td>符合业务要求，可以直接进入下一步</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>第三步：每天固定跑一遍并记录</h3>
+
+    <p>
+      尽量保持任务输入、提示词和评分口径一致，每天跑一遍，记录总分。连续记录两周，先建立一条属于自己产品的质量基线。基线不用好看，只需要稳定。
+    </p>
+
+    <h3>第四步：设一个预警阈值</h3>
+
+    <p>
+      可以先把总分较稳定那段时期的表现作为参考。当总分相对基线下降约 20% 时，触发一次质量检查。这个比例只是便于启动的示例阈值，不是适用于所有 AI 产品的行业标准；实际用时应当结合任务重要程度和正常波动调整。
+    </p>
+
+    <h3>第五步：让评分尽量客观</h3>
+
+    <p>
+      打分的人不宜永远只有一个。如果评分者同时也是工具的主要使用者，可能会不自觉地放宽标准——毕竟没人愿意承认自己选的模型变差了。可以安排交叉打分，保留每次生成的原始答案，定期抽查复核。
+    </p>
+
+    <p class="prose-note">
+      这套方法不追求一开始就绝对精确。它的价值在于让质量变化可以被重复观察、相互比较，并且能追溯到具体时间——换模型的那一周到底掉了多少分，是可以查的，而不是凭感觉。
+    </p>
+
+    <p>
+      边界也要说清楚：五题三档更适合文案、标题、客服回复、代码片段这类结果能较快判断的任务。对于效果要经过数周甚至数月才体现的长周期任务，不能只靠当天打分判断好坏。
+    </p>
+
+    <h2>便宜模型不是不能用，而是不能单独用</h2>
+
+    <p>
+      既然模型之间存在能力差异，是不是就该一直用最贵的？当然不是。产品经理真正要做的，是根据任务难度和质量要求安排模型，而不是简单地按价格选模型。
+    </p>
+
+    <p>
+      简单、常见的任务先交给成本更低的模型；遇到复杂、少见，或者当前模型反复处理不好的任务，再升级到能力更强的模型。这有点像医院的分诊：先看全科，再按情况安排专科。
+    </p>
+
+    <p>
+      Anthropic 在《Building effective agents》里介绍过 Routing（路由）这一工作模式，举的例子就是这个意思：把简单、常见的问题交给成本较低的模型，把困难或少见的问题交给能力更强的模型。
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>任务特征</th>
+          <th>建议</th>
+          <th>要盯的指标</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>高频、格式固定、判断标准清楚</td>
+          <td>用小模型，把省下的钱花在别处</td>
+          <td>题库得分是否稳定</td>
+        </tr>
+        <tr>
+          <td>低频、涉及多步推理或长上下文</td>
+          <td>直接上强模型，别在这里省</td>
+          <td>返工率、人工改写比例</td>
+        </tr>
+        <tr>
+          <td>小模型反复处理不好</td>
+          <td>触发升级，而不是反复重试</td>
+          <td>升级次数占比</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      但分层有一个前提：产品团队必须先定义什么情况算「卡住」。比如关键业务信息缺失、输出不符合规定格式、或者用户纠正一次之后仍然完不成任务，都可以作为进一步检查或升级的条件。具体条件要按产品场景定，不能照抄。
+    </p>
+
+    <p>
+      这套思路也有边界。便宜模型并不必然质量差，贵模型也不保证每次都正确。模型选择最终要回到真实任务的测试结果，而不是只看价格或通用排行榜。
+    </p>
+
+    <h2>模型可以更换，但用户的期待不会降低</h2>
+
+    <p>
+      模型成本下降，确实让企业有机会用更低的费用尝试更多 AI 应用。但成本变化不会自动保证产品质量，模型更换之后，产品仍然要对交付结果负责。
+    </p>
+
+    <p>
+      如果你正在负责一款 AI 产品，可以先做三件事：
+    </p>
+
+    <p class="deliverable">
+      本周内 · 选出 5 个最常用的真实任务，写清楚输入要求和 0 / 1 / 2 分的判定标准。
+    </p>
+
+    <p class="deliverable">
+      接下来两周 · 每天固定测试并记录结果，建立自己的质量基线。
+    </p>
+
+    <p class="deliverable">
+      一个月内 · 根据基线设置预警阈值，明确质量下降后由谁复核、怎么排查模型和提示词的变化。
+    </p>
+
+    <p>
+      长期来看，还要定期轮换评分者，避免同一个人长期打分，让标准一点点放宽。
+    </p>
+
+    <blockquote>
+      <p>模型可以越来越便宜，但用户不会因为你省了成本，就降低对产品的期待。</p>
+    </blockquote>
+
+    <p class="prose-note">
+      说明：文中内部工具与运营反馈的情境用于说明问题，并非真实企业案例；20% 预警阈值是一个便于启动的示例，不是行业标准。执行时请结合自身任务的重要程度与正常波动重新设定。
+    </p>
+
+    <h2>参考资料</h2>
+
+    <ol>
+      <li>
+        Google Cloud，《The Prompt: The platform priority》。讨论生成式 AI 的评估方式、任务专属标准、测试集设计。
+      </li>
+      <li>
+        Anthropic，《Demystifying evals for AI agents》。讨论 AI 系统的评估、任务集、评分方式与持续评估。
+        <a href="https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents" target="_blank" rel="noopener">anthropic.com</a>
+      </li>
+      <li>
+        Anthropic，《Building effective agents》。介绍包括 Routing 在内的 Agent 工作模式，讨论简单任务与复杂任务的分流。
+        <a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener">anthropic.com</a>
+      </li>
+    </ol>
+  </article>
+
+  <div class="post-foot wrap">
+    <p class="post-foot__end">完</p>
+  </div>
+
+  <footer class="footer wrap">
+    <span>© <span id="year">2026</span> 袁良文</span>
+    <a class="footer__top" href="../index.html">回到首页 <span aria-hidden="true">↗</span></a>
+  </footer>
+</main>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

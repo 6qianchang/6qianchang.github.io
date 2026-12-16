@@ -1,0 +1,104 @@
+<!doctype html>
+<!-- ============================================================
+     文章模板
+     用法：
+       1. 复制这个文件，重命名为英文短名，例如 articles/my-post.html
+       2. 改 <title>、kicker、<h1>、导语
+       3. 正文写在 <article class="prose"> 里面，用下面的标签就行
+       4. 打开 content/content.js，在 posts 里加一条，href 填这个文件名
+     ============================================================ -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文章标题 — 袁良文</title>
+<meta name="description" content="一句话摘要，会出现在搜索结果和分享卡片里。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 字体不挡首屏：先当打印样式，加载完再换回 all。Google 字体慢或连不上时页面照样立刻出来，文字先用系统衬线兜底 -->
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/page.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar__inner wrap">
+    <a class="topbar__back" href="index.html" aria-label="返回到文章列表"><span aria-hidden="true">←</span> 返回</a>
+    <span class="topbar__meta">Journal · 2026.12</span>
+  </div>
+</div>
+
+<main>
+  <header class="post-head">
+    <div class="post-head__inner wrap">
+      <div class="post-head__kicker">
+        <span>2026 年 12 月</span><span>·</span><span>标签</span><span>·</span><span>约 5 分钟</span>
+      </div>
+      <h1 class="post-head__title">文章标题</h1>
+      <p class="post-head__lead">导语：一两句话说清这篇想讲什么，读者常只看这一段。</p>
+    </div>
+  </header>
+
+  <article class="prose wrap">
+    <!-- ↓↓↓ 正文从这一行开始 ↓↓↓ -->
+
+    <p>第一段。会自动变成稍大一点的字号，当作开篇。</p>
+
+    <p>普通段落。行高 2，适合长时间阅读。</p>
+
+    <h2>小标题</h2>
+    <p>正文……</p>
+
+    <h3>更小的标题</h3>
+    <p>正文……</p>
+
+    <ul>
+      <li>列表项一</li>
+      <li>列表项二</li>
+    </ul>
+
+    <blockquote>
+      <p>想强调的一句话放在引用里，会用衬线字体排出来。</p>
+    </blockquote>
+
+    <p>行内代码长这样：<code>const x = 1</code>，行内强调用 <em>高亮</em>。</p>
+
+    <pre><code>// 代码块
+function hello() {
+  console.log("hi");
+}</code></pre>
+
+    <!-- 图片：把图放进 assets/ 里，改成自己的文件名 -->
+    <figure>
+      <img src="../assets/placeholder.svg" alt="图片说明">
+      <figcaption>图注写在 figcaption 里</figcaption>
+    </figure>
+
+    <!-- ↑↑↑ 正文到这里结束 ↑↑↑ -->
+  </article>
+
+  <div class="post-foot wrap">
+    <p class="post-foot__end">完</p>
+    <nav class="post-nav" aria-label="文章导航">
+      <a href="rebuild.html">
+        <span class="post-nav__label">上一篇</span>
+        <span class="post-nav__title">上一篇的标题</span>
+      </a>
+      <a class="is-empty" href="#">
+        <span class="post-nav__label">下一篇</span>
+        <span class="post-nav__title">还没有更新的文章</span>
+      </a>
+    </nav>
+  </div>
+
+  <footer class="footer wrap">
+    <span>© <span id="year">2026</span> 袁良文</span>
+    <a class="footer__top" href="../index.html">回到首页 <span aria-hidden="true">↗</span></a>
+  </footer>
+</main>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
