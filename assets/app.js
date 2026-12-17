@@ -22,7 +22,7 @@
     var b = C.brand || {};
     $$("[data-brand-name]").forEach(function (el) { el.textContent = b.name || "袁良文"; });
     $$("[data-brand-initial]").forEach(function (el) { el.textContent = b.initial || (b.name || "Y").charAt(0); });
-    if (b.name) document.title = b.name + " — 文章与 Demo";
+    if (b.name) document.title = b.name + "的个人网站";
   }
 
   function fillHero() {
