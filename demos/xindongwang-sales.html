@@ -297,6 +297,279 @@ dialog.crm .title .timestamp{font-size:11px}
 }
 
 @media(max-height:780px) and (min-width:901px){dialog.crm .inside{padding-bottom:10px}}
+.top{gap:4.5%}.tools{gap:11px}.tools .roleMode{color:var(--g);padding:7px 12px;border:1px solid #cae4da;background:#f4fbf7;border-radius:8px;font-weight:550}.tools .roleMode:hover{background:#e2f4eb}.sourceMini{width:26px;height:23px;color:#76918b;margin-left:auto;flex-shrink:0;border-radius:6px}.fact{border-radius:6px;cursor:pointer}.fact:hover{background:#f5faf7}.mobileRank{display:none}.planBlank{padding:72px 16px;text-align:center}.planBlank>svg{color:var(--g);margin-bottom:10px}.planBlank .primary{margin-top:25px}.planRow{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:12px;padding:17px 0}.planRow+.planRow{border-top:1px solid var(--line)}.planRow small{display:block;margin-top:6px}
+dialog.proof{width:min(880px,96vw)}.proofBody{padding:20px 27px 22px}.proofBody p{font-size:15px;line-height:1.6;color:#3e5654;margin:5px 0 0}.rankToolbar,.flowBar,.subhead,.proofName{display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}.rankToolbar>div:first-child div{font-size:13px;color:#647877;margin-top:3px}.comparePicks{display:flex;align-items:center;gap:7px;font-size:13px;color:#68807c}.comparePicks select{min-width:0;max-width:185px;font:inherit;font-size:14px;color:#24403d;padding:8px 26px 8px 9px;border:1px solid #dae5e1;border-radius:8px}.rankGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0 12px}.rankCard{padding:16px 19px;border:1px solid #e0e9e5;border-radius:12px;background:#fff}.rankCard.focus{background:#f7fcf9;border-color:#9adbc1}.rankCard em{display:inline-grid;place-items:center;width:28px;height:28px;font-size:14px;background:#edf2f1;color:#546865;margin-right:8px;border-radius:8px}.rankCard.focus em{color:white;background:#049964}.figures{display:flex;margin:14px 0 12px;gap:20%;font-size:13px;color:#58716e}.figures strong{font-size:22px;display:block;letter-spacing:-.5px;color:#143732}.whyShort{font-size:14px;color:#47625c;border-top:1px solid var(--line);padding-top:10px}.conclude,.ruleView,.kbResult{border-radius:11px;background:linear-gradient(110deg,#e6f9ee,#f1fbf7);padding:14px 17px;color:#076646}.conclude{display:flex;gap:9px;align-items:baseline}.conclude svg{align-self:flex-start;margin-top:3px}.flowBar{margin:18px 0 10px}.switchers,.proofTabs{display:flex;gap:8px;flex-wrap:wrap}dialog.proof .switchers button,dialog.proof .cite{font-size:14px;height:auto;padding:6px 12px;border-radius:7px;font-weight:500}dialog.proof .switchers button.on{background:#e7f8ee;color:#007952;border-color:#93daba}.switchers{margin-bottom:10px}.traceRow{display:grid;grid-template-columns:22px 103px 114px 1fr;gap:9px;align-items:center;min-height:42px;padding:9px 0;font-size:14px;border-bottom:1px solid var(--line)}.traceRow>svg{color:#00a76c}.traceRow div{color:#395453}.traceRow small{font-size:13px}.alertRow div,.alertRow svg{color:#a85600}.simHint,.traceHint{font-size:13px;color:#607876}.simHint{display:flex;gap:7px;align-items:center}.traceHint{margin-top:12px}.proofName h2{display:flex;align-items:center;gap:12px}.proofName>span{font-size:14px;color:#58716e}.proofDone{margin-top:12px;font-size:14px;background:#fff6e3;color:#7c530b;padding:10px;border-radius:7px}.proofTabs{margin:16px 0 20px;border-bottom:1px solid var(--line);gap:24px}
+dialog.proof .proofTabs button{font-size:15px;color:#526965;padding:6px 0 12px;height:auto;gap:6px;border:0;border-bottom:3px solid transparent;border-radius:0;font-weight:500}dialog.proof .proofTabs button.activeTab{border-color:#009961;color:var(--g);font-weight:650}
+.subhead{margin:12px 0}.subhead small{font-size:13px}.ruleView{margin:12px 0}.sourceRow{display:grid;grid-template-columns:168px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid var(--line);align-items:baseline;font-size:14px}.sourceRow p{margin:0;overflow-wrap:anywhere}.sourceRow p+p{grid-column:2}.kbResult{margin:14px 0 18px}.cited{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;margin-top:12px}dialog.proof .cite{font-size:13px;padding:5px 8px;border:1px solid #cce7da;color:#006f4b;background:#ffffffbd}.terms{font-size:13px;margin-bottom:10px;color:#59716c}.terms span{display:inline-block;border-radius:5px;background:#f0f5f4;margin-right:6px;padding:3px 7px}.doc{border:1px solid var(--line);border-radius:10px;margin-top:9px;scroll-margin-block:90px}.doc summary{display:flex;gap:9px;padding:13px 15px;cursor:pointer;align-items:center;font-size:15px;list-style:none}.doc summary::-webkit-details-marker{display:none}.doc summary small{margin-left:auto;font-size:13px}.doc[open] svg{transform:rotate(180deg)}.docBody{padding:0 15px 14px}.docBody p{margin:0}.docBody div{margin-top:9px;color:#21634d;font-size:14px}.doc.citedDoc{border-color:#58c699}.proof table{font-size:15px}.proof table td,.proof table th{padding:12px 7px}.proof tr td:first-child{color:#417c6c;font-weight:550}
+@media(max-width:1110px){.top{gap:3%}.tools{gap:5px}.rankToolbar>div:first-child{width:100%}}
+@media(max-width:900px){.brand span{display:none}.tools .roleMode{padding:6px 9px}.proofBody{padding:16px}.traceRow{grid-template-columns:18px 96px 96px 1fr}.proof .bottom .simHint{width:51%}}
+@media(max-width:800px){.mobileRank{display:inline-flex}.explore{display:flex;gap:0}.explore .text{font-size:13px;padding:5px 4px}.explore .text svg{display:none}.tools .sample{display:none}.tools .guideBtn span{display:none}.tools .guideBtn svg{display:block}.tools .light{padding:6px}.tools .roleMode svg{width:15px}.fact{gap:6px}.fact .sourceMini{width:20px}.planRow{grid-template-columns:1fr auto}.planRow>div:nth-child(2){grid-column:1/-1;grid-row:2}.planRow h3{flex-wrap:wrap}.planRow b{font-size:15px}.planRow button{padding:6px 9px}.planRow button svg{display:none}.planRow h3{font-size:16px}}
+@media(max-width:740px){dialog.proof{width:100%}.proof[open]{display:flex;flex-direction:column}.proof .title,.proof .bottom{flex-shrink:0}.proofBody{padding:15px 14px}.proof .bottom .simHint{width:100%;font-size:12px}.proof .bottom button{padding:8px;height:40px}.proof .bottom .row{width:100%}.rankGrid{gap:8px;margin:11px 0}.rankCard{padding:11px 10px}.rankCard .between{align-items:start;flex-direction:column;gap:6px}.rankCard b{font-size:14px}.rankCard em{width:21px;height:21px;font-size:12px;margin-right:4px}.figures{display:grid;gap:5px;margin:9px 0}.figures div{display:flex;align-items:center;justify-content:space-between;font-size:12px;flex-wrap:wrap;gap:4px}.figures strong{font-size:15px}.whyShort{font-size:13px;padding-top:7px}.comparePicks{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);width:100%;gap:5px}.comparePicks select{font-size:13px;padding:7px 17px 7px 5px;max-width:none;width:100%;background-position:right 2px center}.conclude,.ruleView,.kbResult{padding:11px 12px;font-size:15px}.proofBody p{font-size:14px}.traceRow{grid-template-columns:18px auto 1fr;gap:4px 8px}.traceRow div{grid-column:2/-1}.traceRow small{justify-self:end}.flowBar{margin:15px 0 10px}.flowBar .mut{font-size:13px}.switchers{gap:5px}dialog.proof .switchers button{font-size:13px;padding:6px 9px}.proofTabs{gap:5px;justify-content:space-between;flex-wrap:nowrap;margin:12px 0}.proofTabs svg{display:none}dialog.proof .proofTabs button{font-size:13px;padding:6px 0;white-space:normal}.proof table,.proof table td,.proof table th{font-size:13px;padding:9px 2px}.sourceRow{display:block;padding:12px 0}.sourceRow p{margin-top:6px}.doc summary{font-size:14px;padding:12px 10px;gap:3px}.doc summary small{font-size:12px}.terms{line-height:2.2}.terms span{padding:0 6px}.cited{gap:6px}.cited .cite{max-width:100%;white-space:normal}.proof .bottom .primary{flex:1.45}.proofName h2{font-size:19px}}
+@media(max-width:370px){.tools{gap:1px}.tools .roleMode{font-size:13px}.explore .text{font-size:12px}.reason h3{font-size:15px}.proof .timestamp{display:none}.rankCard em{display:none}.rankCard{padding:9px 7px}.rankCard b{font-size:13px}.proof table td,.proof table th{font-size:12px;padding-inline:1px}.proof .bottom button svg{display:none}.proof .bottom button{font-size:14px}.proofBody{padding-inline:11px}.planRow h3{font-size:14px}}
+.useFact{margin-top:5px;font-size:14px;color:#2b6e55}.proofBody .traceHint .link{font-size:13px;padding:0 2px}.rankCard .tag{padding-inline:7px}.proof .simHint{flex:1 1 auto}.proof .bottom .row{margin-left:auto}.proof .timestamp{font-size:13px}
+@media(max-width:740px){dialog.proof .timestamp{font-size:12px}.proof .bottom .simHint{width:100%}.proof .bottom .row{flex-basis:100%}.rankCard b{display:flex;align-items:center}.rankCard em{flex-shrink:0}.rankCard .between{align-items:flex-start}.tools .sample{display:inline-block}.brand span{display:none}}
+@media(max-width:355px){.tools .sample{display:none}.top{gap:3px}.proofTabs{gap:2px}}
+/* Views and decision tools */
+.rolePicker,.row4,.act4,.blockTitle,.metricLabel,.a4 h2,.planTop,.dbBadge,.filter4,.lookup4,.range4,.planBtns,#planMatches,#states4,.hdr4,.seg4,.caseNote,.decision4,.lineStore,.moneyField,.moneyField>div,.result4{display:flex;align-items:center;gap:9px}
+.rolePicker{padding:3px;gap:2px;background:#eef3f2;border-radius:10px}
+.tools .rolePicker button{font-size:14px;padding:6px 12px;border-radius:8px;color:#4c6362;font-weight:550}
+.tools .rolePicker .chosenMode{background:#00885c;color:white;box-shadow:0 1px 4px #164a3426}
+.a4{font-size:14px;line-height:1.5;--edge:#dfe8e6;--pill:#e4f7ef;--p:21px;display:grid;grid-template-columns:minmax(0,1fr);gap:17px;margin:23px auto}
+.a4 [hidden]{display:none!important}
+.a4 h1,.a4 h2,.a4 p{margin:0}
+.a4 h1{font-size:26px;margin-bottom:3px;color:var(--ink);letter-spacing:.02em}
+.a4 h2{font-size:17px;gap:7px;color:inherit}
+.a4 h2 svg,.metricLabel svg,.decision4 svg,.caseNote svg{color:var(--g);flex:none}
+.hdr4,.blockTitle,.planTop,#planMatches,.moneyField,.lineStore{justify-content:space-between}
+.hdr4,.a4 small,.class4,.foot4,.a4 summary,.a4 details p{color:#607675}
+.a4 small{font-size:13px;display:block}
+.a4 button:disabled{opacity:.42;cursor:default}
+.a4 .outline{background:white}
+.a4 .outline:hover{background:#f4fffa}
+.a4 .text{font-size:14px}
+.box4,.metric4,.decision4,.profit4{background:white;border:1px solid var(--edge);border-radius:15px;padding:var(--p);box-shadow:0 2px 4px #0c292603;min-width:0}
+.metrics4,.roiStats,.split4,.budget4,.roiReport,.sensitivityGrid{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.metric4{padding:17px var(--p)}
+.metric4 strong{display:block;font-size:27px;font-weight:650;letter-spacing:-.015em;margin:4px 0 2px;line-height:1.32;overflow-wrap:anywhere}
+.metric4:first-child strong,.manager4 .metrics4 .metric4:last-child strong{color:var(--g)}
+.metricLabel{gap:7px;color:#465f5d;font-weight:550}
+.orange4 strong,.orange4 svg{color:#bb541b}
+.slate4 svg{color:#647a84}
+.blockTitle{margin-bottom:14px}
+.a4 select,.a4 input,.lookup4{font:inherit;min-width:0;background:#fff;color:var(--ink);border:1px solid #d4e1de;padding:0 10px;height:38px;border-radius:8px;outline:none}
+.a4 select{cursor:pointer;padding-right:6px}
+.a4 input:focus,.a4 select:focus,.lookup4:focus-within,.moneyField>div:focus-within{border-color:#009966;box-shadow:0 0 0 3px #04a36514}
+.foot4{text-align:center;font-size:13px}
+.empty4{text-align:center;padding:50px 10px;color:var(--mut)}
+.empty4 h3{margin:10px auto}
+.plans{padding-top:0;padding-bottom:6px}
+.planTop{border-bottom:1px solid var(--line);gap:4px}
+#states4{gap:23px}
+#states4 button{padding:17px 0 14px;border-bottom:3px solid transparent;color:#506463}
+#states4 .sel4{font-weight:600;color:var(--g);border-color:#06a370}
+.dbBadge{color:#526e68;font-size:12px;gap:5px;background:#f3f7f6;padding:5px 10px;border-radius:7px;white-space:nowrap}
+.filter4{margin:18px 0 11px;gap:12px}
+.lookup4{flex:1;gap:6px;color:#728780;background:#fbfcfc}
+.a4 .lookup4 input,.a4 .moneyField input{background:none;flex:1;border:0;padding:0;height:34px;box-shadow:none;width:100%}
+.lookup4 svg{flex:none}
+.range4{gap:6px;color:var(--mut)}
+.range4 input{width:145px}
+#planMatches{color:var(--mut);font-size:13px;margin-bottom:10px}
+#planMatches button{font-size:13px}
+.planCols{display:grid;grid-template-columns:1.2fr 1.45fr 2fr .88fr .96fr 154px;align-items:center;gap:10px;font-size:14px;padding:14px 12px}
+.headerRow,.rowHead4{background:#f4f7f7;color:#536b69;font-size:13px;padding-block:10px;border-radius:7px}
+.planItem+.planItem,.lineStore+.lineStore,.mgGrid4:not(.rowHead4)+.mgGrid4{border-top:1px solid #e9efed}
+.planItem:hover,.lineStore:hover,.mgGrid4:not(.rowHead4):hover{background:#f8fbfa}
+.planItem small{margin:5px 0 0}
+.planItem b{font-weight:550}
+.planItem .name4,.mgGrid4 b,.lineStore b{font-weight:600;font-size:15px}
+.name4{white-space:normal;text-align:left}
+.orderId4{color:#267268;font-weight:550}
+.orderId4 svg{width:15px}
+.soft4,.seg4 .sel4{color:#00764e;background:var(--pill);border-radius:7px;padding:7px 11px;font-weight:550}
+.soft4:hover,.seg4 .sel4:hover{background:#d1f3e5}
+.planBtns{justify-content:space-between}
+.flag4,.planItem .statePill,.class4{display:inline-flex;align-items:center;font-style:normal;font-size:12px;background:#eff3f4;color:#536866;padding:3px 8px;border-radius:6px;font-weight:500}
+.planItem .over,.flag4.warn{background:#fff1e6;color:#ac470c}
+.planItem .today,.flag4.positive,.class4.positive{background:var(--pill);color:#00784d}
+.planItem .future{color:#265eae;background:#eaf2ff}
+.planItem .tag{font-size:12px;padding:2px 5px;margin-right:3px}
+.dataLine4{border-bottom:1px solid #e5efeb;padding:11px 0}
+.dataLine4 p{margin:3px 0 0;color:#546e6b;overflow-wrap:anywhere}
+.modelControls{padding-block:16px}
+.row4{flex-wrap:wrap;gap:14px}
+.params4,.caseNote button{margin-left:auto}
+.params4 select{margin-left:5px}
+.seg4{gap:4px;flex-wrap:wrap}
+.seg4 button{padding:7px 12px;border-radius:7px;color:#425b59;background:#f4f7f7}
+.seg4 button:hover{color:var(--g);background:#edf9f5}
+.seg4 button.sel4{background:#00865b;color:white}
+.caseNote{border-top:1px solid var(--line);padding-top:13px;margin-top:13px;color:#526a68}
+.decision4{background:linear-gradient(110deg,#e0f8ec,#f2fcf8);border:1px solid #bde9d5;align-items:flex-start;color:#005e40;padding-block:15px}
+.decision4 b{font-size:16px}
+.decision4 p{margin-top:4px;color:#365e51}
+.split4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.roster4{padding-bottom:8px}
+.selected4{border-color:#b7dfd0}
+.lineStore{padding-block:11px}
+.lineStore>div:last-child{text-align:right}
+.lineStore small{margin-top:3px}
+.lineStore.new4>div:last-child *{color:#008456}
+.risky b{color:#815441}
+.roster4 .blockTitle{border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:0}
+.mgGrid4{display:grid;align-items:center;grid-template-columns:1.3fr .8fr 1.2fr 1.35fr;gap:10px;padding:12px}
+.budget4{grid-template-columns:31% minmax(0,1fr)}
+.moneyField{margin-top:13px}
+.moneyField>div{border:1px solid #d5e1de;border-radius:8px;width:50%;padding:2px 11px;color:#5f7771;gap:3px}
+.moneyField input{text-align:right;font-weight:600!important}
+.mainField{font-weight:600;color:var(--g)}
+.mainField>div{border:1px solid #6dcfa9;background:#f3fcf8}
+.quick4{margin:18px 0 14px;padding-top:16px;border-top:1px solid var(--line)}
+.quick4 .seg4{margin-top:9px}
+.quick4 button{flex:1;padding:8px 4px;font-size:13px}
+.roiReport{grid-template-columns:minmax(0,1fr)}
+.profit4{background:#065943;border-color:transparent;color:white;display:grid;align-content:center;gap:8px}
+.profit4.loss4{background:linear-gradient(113deg,#fff7e6,#fffbf5);border-color:#f1ddbc;color:#793913}
+.profit4 .blockTitle{margin:0}
+.profit4 .flag4{background:#ffffff25;color:white;font-size:13px}
+.loss4 .flag4{background:#ffe7ce;color:#a64308}
+.result4{gap:20px;flex-wrap:wrap;line-height:1.25}
+.result4 strong{font-size:37px;letter-spacing:-.02em;overflow-wrap:anywhere}
+.profit4 p{opacity:.93}
+.roiStats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.roiStats .metric4 strong{font-size:24px;color:var(--ink)}
+.coverage4 b{color:var(--g)}
+.bar4{display:grid;align-items:center;grid-template-columns:95px 1fr minmax(85px,auto);gap:12px;margin:11px 0}
+.bar4 b{color:var(--ink);text-align:right}
+.bar4>div,.bar4 i,.miniBar,.miniBar i{display:block;height:11px;background:#edf3f1;border-radius:5px}
+.coverage4 small{margin-top:17px}
+.sensitivityGrid{grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:9px}
+.sensitivityGrid button{background:#f8faf9;padding:11px;border:1px solid #e6edeb;border-radius:10px;display:grid;grid-template-columns:100%;gap:8px;color:#465957}
+.sensitivityGrid button.useRate,.sensitivityGrid button:hover{border-color:#00a16a;background:#f1fbf7}
+.sensitivityGrid button b{color:var(--g);font-size:17px;white-space:normal;overflow-wrap:anywhere}
+.sensitivityGrid button.negative b{color:#b04a16}
+.miniBar{position:relative;height:8px;background:#e3ece9}
+.miniBar:after{content:'';position:absolute;left:50%;width:1px;top:-3px;bottom:-3px;background:#9aadaa}
+.miniBar i{position:absolute;left:50%;height:100%;background:#0bab75}
+.negative .miniBar i{right:50%;left:auto;background:#dd7b41}
+.a4 summary{cursor:pointer;display:list-item;font-size:13px;margin-top:14px}
+.a4 details p{font-size:13px;margin-top:8px}
+@media(max-width:1150px){
+ .tools .sample,.tools .guideBtn span,.dbBadge{display:none}
+ .tools .guideBtn svg{display:block}
+ .a4{--p:16px;gap:13px}
+ .metrics4,.split4,.budget4,.roiReport,.roiStats{gap:11px}
+ .planCols{grid-template-columns:1.12fr 1.34fr 1.55fr .78fr .82fr 86px;padding-inline:4px}
+ .planBtns{flex-direction:column;gap:3px}
+ .planBtns button{padding:4px 7px;font-size:13px}
+ .params4{margin-left:0}
+ .row4{gap:10px}
+ .seg4 button{padding:6px 8px}
+ .quick4 button{padding:7px 3px}
+ .range4 input{width:137px}
+ .filter4{gap:8px}
+ .budget4{grid-template-columns:33% minmax(0,1fr)}
+}
+@media(max-width:960px){
+ .filter4{display:grid;grid-template-columns:1fr 1fr auto auto}
+ .lookup4{grid-column:1/-1}
+ .planCols{grid-template-columns:1.12fr 1.4fr 1.45fr .65fr .75fr 80px;font-size:13px;gap:5px}
+ .planItem .name4{font-size:14px}
+ .planItem small{font-size:12px}
+ .metric4 strong,.roiStats .metric4 strong{font-size:21px}
+ .budget4{grid-template-columns:300px minmax(0,1fr)}
+ .roiStats .metric4{padding:12px}
+ .roiStats svg{display:none}
+ #states4{gap:13px}
+}
+@media(max-width:800px){
+ .tools .rolePicker button{padding:5px 9px;font-size:13px}
+ .a4{margin:15px auto;gap:12px;--p:14px}
+ .hdr4{flex-wrap:wrap;font-size:13px}
+ .a4 h1{font-size:22px}
+ .a4 h2{font-size:16px}
+ .metrics4{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .metric4{padding:13px}
+ .metricLabel{font-size:13px;gap:5px}
+ .a4 small{font-size:12px}
+ .metric4 strong{font-size:22px}
+ .act4 button{font-size:13px;padding:7px 10px}
+ .planTop{padding:9px 0}
+ #states4{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;width:100%}
+ #states4 button{border:0;padding:6px 2px;font-size:13px;border-radius:6px}
+ #states4 .sel4{background:var(--pill)}
+ .filter4{margin:12px 0}
+ .planCols{grid-template-columns:1.3fr 1fr;gap:10px 4px;padding:15px 0;font-size:14px}
+ .planItem>div:nth-child(2){order:-2}
+ .planItem>div:first-child{order:-1;text-align:right}
+ .planItem>div:nth-child(4){text-align:right}
+ .planItem>div:nth-child(5){display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+ .planItem>div:nth-child(5) small{margin:0}
+ .planBtns{flex-direction:row;gap:4px;justify-content:flex-end}
+ .planItem .name4{font-size:16px}
+ #planTable .headerRow{display:none}
+ .plans{padding-bottom:0}
+ .planItem{border-top:1px solid var(--edge)}
+ .budget4{grid-template-columns:minmax(0,1fr)}
+ .moneyField{margin-top:9px}
+ .quick4{margin:12px 0}
+ .split4{grid-template-columns:minmax(0,1fr)}
+ .sensitivityGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .caseNote{font-size:13px}
+ .row4{gap:8px}
+ .a4 .text{font-size:13px}
+ .mgGrid4{grid-template-columns:1.2fr .65fr 1fr 1fr;font-size:13px;padding:10px 3px}
+}
+@media(max-width:610px){
+ .filter4{grid-template-columns:1fr 1fr auto}
+ .range4{grid-column:1/-1;grid-row:3}
+ .range4 input{width:0;flex:1;padding:0 5px;font-size:13px}
+ .a4 select{padding-left:5px;font-size:13px}
+ .planItem>div:nth-child(5){display:grid;justify-items:start;gap:1px}
+ .planCols{grid-template-columns:minmax(0,1fr) 137px}
+ .planBtns button{font-size:12px}
+ .planItem .tag{padding:1px 3px}
+ #planMatches{font-size:12px}
+ .seg4{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}
+ .seg4 button{font-size:13px;padding:8px 3px}
+ .params4{width:100%;justify-content:space-between}
+ .params4 label{font-size:13px}
+ .caseNote{align-items:flex-start;flex-wrap:wrap;gap:4px}
+ .caseNote span{flex:1}
+ .caseNote button svg{display:none}
+ .caseNote button{padding:0}
+ .mgGrid4{grid-template-columns:1fr 1fr;gap:5px}
+ .mgGrid4>span:nth-child(even){text-align:right}
+ .mgGrid4.rowHead4{display:none}
+ .lineStore b,.mgGrid4 b{font-size:14px}
+ .decision4{gap:5px}
+ .decision4 p{font-size:13px}
+ .decision4 b{font-size:15px}
+ .result4{gap:8px 15px}
+ .result4 strong{font-size:30px}
+ .roiStats{gap:5px}
+ .roiStats .metric4{padding:10px 6px}
+ .roiStats .metricLabel{font-size:12px}
+ .roiStats .metric4 strong{font-size:17px}
+ .roiStats small{font-size:11px}
+ .bar4{font-size:13px;grid-template-columns:80px 1fr minmax(56px,auto);gap:6px}
+ .sensitivity4 .blockTitle{align-items:flex-start;flex-direction:column;gap:4px}
+ .sensitivityGrid{gap:6px}
+ .sensitivityGrid button{padding:9px 5px;font-size:12px}
+ .sensitivityGrid button b{font-size:15px}
+ .foot4{font-size:12px}
+}
+@media(max-width:410px){
+ .tools .rolePicker button{padding:5px 6px;font-size:12px}
+ .tools .light{padding:4px}
+ .top{gap:4px}
+ .brand{font-size:18px}
+ .a4{--p:11px}
+ .planCols{grid-template-columns:minmax(0,1fr) 125px}
+ .planBtns button{padding:5px 4px}
+ .planItem>div:first-child b{font-size:13px}
+ .planItem .name4{font-size:15px}
+ .filter4{gap:5px}
+ #states4 button{font-size:12px}
+ .params4 label{flex:1}
+ .params4 select{display:block;width:100%;margin:4px 0 0}
+ .a4 h2{font-size:15px}
+ .metric4{padding:11px 9px}
+ .metric4 strong{font-size:20px}
+ .metricLabel svg{width:15px}
+}
+@media(max-width:355px){.tools .light{padding:2px}.tools .rolePicker button{padding:5px 4px}.brand img{width:25px;height:25px;margin-right:3px}.a4 .text svg,.roiStats small{display:none}.metric4 small{font-size:11px}.roiStats .metric4 strong{font-size:15px}.roiStats .metricLabel{font-size:11px}}
+.planItem>div:first-child{display:flex;flex-direction:column;align-items:flex-start}
+.range4 label{position:relative;display:flex;align-items:center;min-width:0}
+.range4 label span{display:none;position:absolute;left:10px;pointer-events:none;color:#697c79;font-size:13px}
+.range4 .blank4:not(:focus){color:transparent}
+.range4 .blank4:not(:focus)+span{display:block}
+.range4 input::-webkit-calendar-picker-indicator{opacity:.65;cursor:pointer}
+.ruleView{overflow-wrap:anywhere}
+@media(max-width:800px){.planItem>div:first-child{align-items:flex-end}}
+@media(max-width:610px){.range4 label{flex:1}}
+.proof .matched4{background:#e2f8ed;color:#00704a}
+@media(max-width:800px){.budget4 .roiReport{display:contents}.budget4 .profit4,.budget4 .out4{order:-1}}
 </style><body><header></header><main></main><footer>非官方概念原型　·　全部业务数据及 AI 输出均为模拟　·　仅在本次页面内有效</footer><dialog></dialog><div id="toast" role="status"></div><template><svg preserveAspectRatio="xMaxYMax meet" viewBox="0 0 540 180" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
 <defs>
 <linearGradient id="side" x2="0.35" y2="1"><stop stop-color="#feffff"/><stop offset="1" stop-color="#b2e5d7"/></linearGradient>
@@ -330,18 +603,18 @@ dialog.crm .title .timestamp{font-size:11px}
 <path fill="#ecfff5" d="M176 142l56 10v10l-56-10Z"/><path fill="#173c3d" d="M188 130l31 6-4 11-24-4z"/><path fill="#fff9bc" d="M177 132l8 2 2 8-10-2zm45 7 9 2v8l-10-2z"/>
 <path stroke="#94b9ae" d="M191 134l24 5m-23-2 22 5"/>
 </g></svg>
-</template><script>const data=[{"name": "老街坊火锅店", "kind": "火锅餐饮", "area": "牡丹区", "item": "精选肥牛卷", "spec": "2.5 kg × 4 袋", "old": 480, "p": 460, "q": 6, "stock": 38, "cycle": 7, "gap": 10, "tag": "周期补货", "event": "昨晚 20:15 两次查看常购规格", "time": "10:30", "surname": "张", "line": "您常拿的四袋装肥牛卷，今天每箱比上次低 20 元。店里还够周末用吗？需要的话我先帮您核一下今天的车。", "alt": "这周肥牛卷用量跟平常差不多吗？今天常拿的规格有货，我可以先按上次的 6 箱给您算个价。", "cid": "C01", "sku": "S01", "dates": ["2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06"], "qty": [7, 6, 6, 6]}, {"name": "鑫源冻品批发部", "kind": "冻品批发", "area": "定陶区", "item": "单冻鸡翅中", "spec": "1 kg × 10 袋", "old": 320, "p": 298, "q": 12, "stock": 62, "cycle": 12, "gap": 8, "tag": "行情机会", "event": "昨天询价，记录为「低于 300 再联系」", "time": "10:45", "surname": "陈", "line": "上回您说翅中每箱低于 300 元可以再聊，今天同规格 298 元。这批您想先看货，还是按上次的量核个总价？", "alt": "您上回关注的十袋装翅中今天价格下来了，您近期还在备这款吗？", "cid": "C02", "sku": "S02", "dates": ["2026-11-02", "2026-11-14", "2026-11-26", "2026-12-08"], "qty": [13, 12, 12, 12]}, {"name": "禾味生鲜超市", "kind": "社区零售", "area": "开发区", "item": "手工牛肉丸", "spec": "500 g × 20 袋", "old": 360, "p": 360, "q": 5, "stock": 25, "cycle": 9, "gap": 7, "tag": "加购跟进", "event": "今早 08:12 加购 5 箱，尚未提交订单", "time": "11:00", "surname": "刘", "line": "上次的每袋一斤装牛肉丸，这周还要补吗？我可以先跟您确认一下到店时间。", "alt": "上次这款牛肉丸卖得怎么样？这次还是需要每袋一斤的规格吗？", "cid": "C03", "sku": "S03", "dates": ["2026-11-12", "2026-11-21", "2026-11-30", "2026-12-09"], "qty": [6, 5, 5, 5]}, {"name": "炭火记烧烤", "kind": "烧烤餐饮", "area": "曹县", "item": "草原羊肉卷", "spec": "2 kg × 5 袋", "old": 520, "p": 520, "q": 4, "stock": 20, "cycle": 7, "gap": 19, "tag": "流失预警", "event": "近两单从 8 箱减到 4 箱，原因待确认", "time": "13:00", "surname": "郭", "line": "最近店里羊肉的用量有变化吗？上次那批的肥瘦和出成率合适吗？", "alt": "这阵子菜单有调整吗？如果上次羊肉卷规格不合适，我先记下您想要的。", "cid": "C04", "sku": "S04", "dates": ["2026-11-06", "2026-11-13", "2026-11-20", "2026-11-27"], "qty": [5, 4, 8, 4]}, {"name": "福满楼家常菜", "kind": "中式餐饮", "area": "郓城", "item": "南美白虾", "spec": "1 kg × 8 盒", "old": 410, "p": 405, "q": 5, "stock": 15, "cycle": 6, "gap": 8, "tag": "周期补货", "event": "昨天 16:20 查看常购的盒装规格", "time": "13:20", "surname": "王", "line": "上次那批盒装白虾用得怎么样？今天每箱 405 元，要不要一起看看这两天的备货量？", "alt": "这两天宴席多吗？常用的白虾今天有货，想先跟您确认下规格。", "cid": "C05", "sku": "S05", "dates": ["2026-11-20", "2026-11-26", "2026-12-02", "2026-12-08"], "qty": [6, 5, 5, 5]}, {"name": "佳乐便利超市", "kind": "社区零售", "area": "鄄城", "item": "玉米猪肉水饺", "spec": "1 kg × 10 袋", "old": 156, "p": 150, "q": 10, "stock": 35, "cycle": 14, "gap": 11, "tag": "加购跟进", "event": "昨日加购 10 箱，尚未提交订单", "time": "14:00", "surname": "杨", "line": "您上回拿的玉米水饺，现在一箱 150 元。这周冰柜还有位置吗？", "alt": "这周还要补一公斤装水饺吗？如果量有变化，我先帮您核一下。", "cid": "C06", "sku": "S06", "dates": ["2026-10-24", "2026-11-07", "2026-11-21", "2026-12-05"], "qty": [11, 10, 10, 10]}, {"name": "齐鲁鲜汇商行", "kind": "冻品批发", "area": "单县", "item": "原切鸡腿肉", "spec": "2 kg × 5 袋", "old": 198, "p": 185, "q": 15, "stock": 68, "cycle": 10, "gap": 6, "tag": "行情机会", "event": "上次跟进备注「鸡腿肉降价再问」", "time": "14:30", "surname": "孙", "line": "上次聊的鸡腿肉今天每箱降了 13 元，这个价格符合您的计划吗？", "alt": "您现在还在看五袋装鸡腿肉吗？今天这款是 185 元一箱。", "cid": "C07", "sku": "S07", "dates": ["2026-11-10", "2026-11-20", "2026-11-30", "2026-12-10"], "qty": [16, 15, 15, 15]}, {"name": "一品鲜麻辣烫", "kind": "快餐小吃", "area": "巨野", "item": "芝心鱼豆腐", "spec": "2.5 kg × 4 袋", "old": 192, "p": 192, "q": 3, "stock": 18, "cycle": 5, "gap": 6, "tag": "周期补货", "event": "今早搜索鱼豆腐，优先核对夹心口味", "time": "15:00", "surname": "李", "line": "上次那款芝心鱼豆腐还够用吗？这周口味和规格还是按原来的吗？", "alt": "这两天有没有补火锅料的计划？您常用的芝心鱼豆腐目前有货。", "cid": "C08", "sku": "S08", "dates": ["2026-11-25", "2026-11-30", "2026-12-05", "2026-12-10"], "qty": [4, 3, 3, 3]}],icons={"LayoutDashboard":"<rect width=\"7\" height=\"9\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"9\" x=\"14\" y=\"12\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/>","GitCompare":"<circle cx=\"18\" cy=\"18\" r=\"3\"/><circle cx=\"6\" cy=\"6\" r=\"3\"/><path d=\"M13 6h3a2 2 0 0 1 2 2v7\"/><path d=\"M11 18H8a2 2 0 0 1-2-2V9\"/>","Calculator":"<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\"/><line x1=\"8\" x2=\"16\" y1=\"6\" y2=\"6\"/><line x1=\"16\" x2=\"16\" y1=\"14\" y2=\"18\"/><path d=\"M16 10h.01\"/><path d=\"M12 10h.01\"/><path d=\"M8 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M8 14h.01\"/><path d=\"M12 18h.01\"/><path d=\"M8 18h.01\"/>","RotateCcw":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","CircleHelp":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><path d=\"M12 17h.01\"/>","CalendarDays":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"M8 14h.01\"/><path d=\"M12 14h.01\"/><path d=\"M16 14h.01\"/><path d=\"M8 18h.01\"/><path d=\"M12 18h.01\"/><path d=\"M16 18h.01\"/>","MapPin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","Clock3":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6h4\"/>","Users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>","Timer":"<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\"/><line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\"/><circle cx=\"12\" cy=\"14\" r=\"8\"/>","CircleCheck":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","Search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","ChevronRight":"<path d=\"m9 18 6-6-6-6\"/>","ChevronLeft":"<path d=\"m15 18-6-6 6-6\"/>","ChevronDown":"<path d=\"m6 9 6 6 6-6\"/>","Sparkles":"<path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"/><path d=\"M20 2v4\"/><path d=\"M22 4h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/>","History":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 7v5l4 2\"/>","ShoppingCart":"<circle cx=\"8\" cy=\"21\" r=\"1\"/><circle cx=\"19\" cy=\"21\" r=\"1\"/><path d=\"M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12\"/>","Truck":"<path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"/><path d=\"M15 18H9\"/><path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/>","Package":"<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"/><path d=\"M12 22V12\"/><polyline points=\"3.29 7 12 12 20.71 7\"/><path d=\"m7.5 4.27 9 5.15\"/>","Store":"<path d=\"M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5\"/><path d=\"M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244\"/><path d=\"M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05\"/>","Copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>","RefreshCw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","PhoneCall":"<path d=\"M13 2a9 9 0 0 1 9 9\"/><path d=\"M13 6a5 5 0 0 1 5 5\"/><path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","ListFilter":"<path d=\"M2 5h20\"/><path d=\"M6 12h12\"/><path d=\"M9 19h6\"/>","X":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","Check":"<path d=\"M20 6 9 17l-5-5\"/>","ShieldCheck":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","ClipboardList":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"M12 11h4\"/><path d=\"M12 16h4\"/><path d=\"M8 11h.01\"/><path d=\"M8 16h.01\"/>","Warehouse":"<path d=\"M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11\"/><path d=\"M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z\"/><path d=\"M6 13h12\"/><path d=\"M6 17h12\"/>","Info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","CircleAlert":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"/><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"/>","CalendarClock":"<path d=\"M16 14v2.2l1.6 1\"/><path d=\"M16 2v4\"/><path d=\"M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5\"/><path d=\"M3 10h5\"/><path d=\"M8 2v4\"/><circle cx=\"16\" cy=\"16\" r=\"6\"/>","BadgeCheck":"<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"/><path d=\"m9 12 2 2 4-4\"/>","TrendingUp":"<path d=\"M16 7h6v6\"/><path d=\"m22 7-8.5 8.5-5-5L2 17\"/>","Boxes":"<path d=\"M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z\"/><path d=\"m7 16.5-4.74-2.85\"/><path d=\"m7 16.5 5-3\"/><path d=\"M7 16.5v5.17\"/><path d=\"M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z\"/><path d=\"m17 16.5-5-3\"/><path d=\"m17 16.5 4.74-2.85\"/><path d=\"M17 16.5v5.17\"/><path d=\"M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z\"/><path d=\"M12 8 7.26 5.15\"/><path d=\"m12 8 4.74-2.85\"/><path d=\"M12 13.5V8\"/>","ShoppingBasket":"<path d=\"m15 11-1 9\"/><path d=\"m19 11-4-7\"/><path d=\"M2 11h20\"/><path d=\"m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4\"/><path d=\"M4.5 15.5h15\"/><path d=\"m5 11 4-7\"/><path d=\"m9 11 1 9\"/>","BookOpen":"<path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/>","MessageSquareQuote":"<path d=\"M14 14a2 2 0 0 0 2-2V8h-2\"/><path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\"/><path d=\"M8 14a2 2 0 0 0 2-2V8H8\"/>","CircleDollarSign":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"/><path d=\"M12 18V6\"/>","ArrowUpRight":"<path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/>","Snowflake":"<path d=\"m10 20-1.25-2.5L6 18\"/><path d=\"M10 4 8.75 6.5 6 6\"/><path d=\"m14 20 1.25-2.5L18 18\"/><path d=\"m14 4 1.25 2.5L18 6\"/><path d=\"m17 21-3-6h-4\"/><path d=\"m17 3-3 6 1.5 3\"/><path d=\"M2 12h6.5L10 9\"/><path d=\"m20 10-1.5 2 1.5 2\"/><path d=\"M22 12h-6.5L14 15\"/><path d=\"m4 10 1.5 2L4 14\"/><path d=\"m7 21 3-6-1.5-3\"/><path d=\"m7 3 3 6h4\"/>","SlidersHorizontal":"<path d=\"M10 5H3\"/><path d=\"M12 19H3\"/><path d=\"M14 3v4\"/><path d=\"M16 17v4\"/><path d=\"M21 12h-9\"/><path d=\"M21 19h-5\"/><path d=\"M21 5h-7\"/><path d=\"M8 10v4\"/><path d=\"M8 12H3\"/>","ChartNoAxesCombined":"<path d=\"M12 16v5\"/><path d=\"M16 14v7\"/><path d=\"M20 10v11\"/><path d=\"m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15\"/><path d=\"M4 18v3\"/><path d=\"M8 14v7\"/>","ListChecks":"<path d=\"M13 5h8\"/><path d=\"M13 12h8\"/><path d=\"M13 19h8\"/><path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/>","PhoneOff":"<path d=\"M10.1 13.9a14 14 0 0 0 3.732 2.668 1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2 18 18 0 0 1-12.728-5.272\"/><path d=\"M22 2 2 22\"/><path d=\"M4.76 13.582A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 .244.473\"/>","ContactRound":"<path d=\"M16 2v2\"/><path d=\"M17.915 22a6 6 0 0 0-12 0\"/><path d=\"M8 2v2\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/>","UserRound":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","Phone":"<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","Utensils":"<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7\"/>","ChartColumn":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","PackageOpen":"<path d=\"M12 22v-9\"/><path d=\"M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z\"/><path d=\"M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13\"/><path d=\"M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z\"/>","MousePointerClick":"<path d=\"M14 4.1 12 6\"/><path d=\"m5.1 8-2.9-.8\"/><path d=\"m6 12-1.9 2\"/><path d=\"M7.2 2.2 8 5.1\"/><path d=\"M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z\"/>","PackageCheck":"<path d=\"M12 22V12\"/><path d=\"m16 17 2 2 4-4\"/><path d=\"M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753\"/><path d=\"M3.29 7 12 12l8.71-5\"/><path d=\"m7.5 4.27 8.997 5.148\"/>","ClipboardPenLine":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\"/><path d=\"M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5\"/><path d=\"M16 4h2a2 2 0 0 1 1.73 1\"/><path d=\"M8 18h1\"/><path d=\"M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\"/>","MessageCircle":"<path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"/>","Mic":"<path d=\"M12 19v3\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><rect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/>","Bell":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\"/><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\"/>"},logo="data:image/jpeg;base64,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";
-const $=s=>document.querySelector(s),I=(n,w=18)=>'<svg width="'+w+'" height="'+w+'" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true">'+icons[n]+'</svg>', money=x=>'¥'+Math.round(x).toLocaleString('en-US'), D=$('dialog'), titles=['今日推荐','策略推演','收益测算'],signs=['LayoutDashboard','GitCompare','Calculator'],status=['待跟进','已跟进','全部'],tags=['周期补货','行情机会','加购跟进','流失预警'],results=['有采购意向','暂不补货','已自行下单','价格不合适','未接通','不再联系'];
-let page=0,sel=0,filter=0,q='',done={},variant=0,mobile=false,scene=0,timer,inputs=[500,20,23,1400,8,2200];
+</template><script>const data=[{"name": "老街坊火锅店", "kind": "火锅餐饮", "area": "牡丹区", "item": "精选肥牛卷", "spec": "2.5 kg × 4 袋", "old": 480, "p": 460, "q": 6, "stock": 38, "cycle": 7, "gap": 10, "tag": "周期补货", "event": "昨晚 20:15 两次查看常购规格", "time": "10:30", "surname": "张", "line": "您常拿的四袋装肥牛卷，今天每箱比上次低 20 元。店里还够周末用吗？需要的话我先帮您核一下今天的车。", "alt": "这周肥牛卷用量跟平常差不多吗？今天常拿的规格有货，我可以先按上次的 6 箱给您算个价。", "cid": "C01", "sku": "S01", "dates": ["2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06"], "qty": [7, 6, 6, 6]}, {"name": "鑫源冻品批发部", "kind": "冻品批发", "area": "定陶区", "item": "单冻鸡翅中", "spec": "1 kg × 10 袋", "old": 320, "p": 298, "q": 12, "stock": 62, "cycle": 12, "gap": 8, "tag": "行情机会", "event": "昨天询价，记录为「低于 300 再联系」", "time": "10:45", "surname": "陈", "line": "上回您说翅中每箱低于 300 元可以再聊，今天同规格 298 元。这批您想先看货，还是按上次的量核个总价？", "alt": "您上回关注的十袋装翅中今天价格下来了，您近期还在备这款吗？", "cid": "C02", "sku": "S02", "dates": ["2026-11-02", "2026-11-14", "2026-11-26", "2026-12-08"], "qty": [13, 12, 12, 12]}, {"name": "禾味生鲜超市", "kind": "社区零售", "area": "开发区", "item": "手工牛肉丸", "spec": "500 g × 20 袋", "old": 360, "p": 360, "q": 5, "stock": 25, "cycle": 9, "gap": 7, "tag": "加购跟进", "event": "今早 08:12 加购 5 箱，尚未提交订单", "time": "11:00", "surname": "刘", "line": "上次的每袋一斤装牛肉丸，这周还要补吗？我可以先跟您确认一下到店时间。", "alt": "上次这款牛肉丸卖得怎么样？这次还是需要每袋一斤的规格吗？", "cid": "C03", "sku": "S03", "dates": ["2026-11-12", "2026-11-21", "2026-11-30", "2026-12-09"], "qty": [6, 5, 5, 5]}, {"name": "炭火记烧烤", "kind": "烧烤餐饮", "area": "曹县", "item": "草原羊肉卷", "spec": "2 kg × 5 袋", "old": 520, "p": 520, "q": 4, "stock": 20, "cycle": 7, "gap": 19, "tag": "流失预警", "event": "近两单从 8 箱减到 4 箱，原因待确认", "time": "13:00", "surname": "郭", "line": "最近店里羊肉的用量有变化吗？上次那批的肥瘦和出成率合适吗？", "alt": "这阵子菜单有调整吗？如果上次羊肉卷规格不合适，我先记下您想要的。", "cid": "C04", "sku": "S04", "dates": ["2026-11-06", "2026-11-13", "2026-11-20", "2026-11-27"], "qty": [5, 4, 8, 4]}, {"name": "福满楼家常菜", "kind": "中式餐饮", "area": "郓城", "item": "南美白虾", "spec": "1 kg × 8 盒", "old": 410, "p": 405, "q": 5, "stock": 15, "cycle": 6, "gap": 8, "tag": "周期补货", "event": "昨天 16:20 查看常购的盒装规格", "time": "13:20", "surname": "王", "line": "上次那批盒装白虾用得怎么样？今天每箱 405 元，要不要一起看看这两天的备货量？", "alt": "这两天宴席多吗？常用的白虾今天有货，想先跟您确认下规格。", "cid": "C05", "sku": "S05", "dates": ["2026-11-20", "2026-11-26", "2026-12-02", "2026-12-08"], "qty": [6, 5, 5, 5]}, {"name": "佳乐便利超市", "kind": "社区零售", "area": "鄄城", "item": "玉米猪肉水饺", "spec": "1 kg × 10 袋", "old": 156, "p": 150, "q": 10, "stock": 35, "cycle": 14, "gap": 11, "tag": "加购跟进", "event": "昨日加购 10 箱，尚未提交订单", "time": "14:00", "surname": "杨", "line": "您上回拿的玉米水饺，现在一箱 150 元。这周冰柜还有位置吗？", "alt": "这周还要补一公斤装水饺吗？如果量有变化，我先帮您核一下。", "cid": "C06", "sku": "S06", "dates": ["2026-10-24", "2026-11-07", "2026-11-21", "2026-12-05"], "qty": [11, 10, 10, 10]}, {"name": "齐鲁鲜汇商行", "kind": "冻品批发", "area": "单县", "item": "原切鸡腿肉", "spec": "2 kg × 5 袋", "old": 198, "p": 185, "q": 15, "stock": 68, "cycle": 10, "gap": 6, "tag": "行情机会", "event": "上次跟进备注「鸡腿肉降价再问」", "time": "14:30", "surname": "孙", "line": "上次聊的鸡腿肉今天每箱降了 13 元，这个价格符合您的计划吗？", "alt": "您现在还在看五袋装鸡腿肉吗？今天这款是 185 元一箱。", "cid": "C07", "sku": "S07", "dates": ["2026-11-10", "2026-11-20", "2026-11-30", "2026-12-10"], "qty": [16, 15, 15, 15]}, {"name": "一品鲜麻辣烫", "kind": "快餐小吃", "area": "巨野", "item": "芝心鱼豆腐", "spec": "2.5 kg × 4 袋", "old": 192, "p": 192, "q": 3, "stock": 18, "cycle": 5, "gap": 6, "tag": "周期补货", "event": "今早搜索鱼豆腐，优先核对夹心口味", "time": "15:00", "surname": "李", "line": "上次那款芝心鱼豆腐还够用吗？这周口味和规格还是按原来的吗？", "alt": "这两天有没有补火锅料的计划？您常用的芝心鱼豆腐目前有货。", "cid": "C08", "sku": "S08", "dates": ["2026-11-25", "2026-11-30", "2026-12-05", "2026-12-10"], "qty": [4, 3, 3, 3]}],icons={"Database":"<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>","Download":"<path d=\"M12 15V3\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/>","ArrowDownUp":"<path d=\"m3 16 4 4 4-4\"/><path d=\"M7 20V4\"/><path d=\"m21 8-4-4-4 4\"/><path d=\"M17 4v16\"/>","LayoutDashboard":"<rect width=\"7\" height=\"9\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"9\" x=\"14\" y=\"12\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/>","GitCompare":"<circle cx=\"18\" cy=\"18\" r=\"3\"/><circle cx=\"6\" cy=\"6\" r=\"3\"/><path d=\"M13 6h3a2 2 0 0 1 2 2v7\"/><path d=\"M11 18H8a2 2 0 0 1-2-2V9\"/>","Calculator":"<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\"/><line x1=\"8\" x2=\"16\" y1=\"6\" y2=\"6\"/><line x1=\"16\" x2=\"16\" y1=\"14\" y2=\"18\"/><path d=\"M16 10h.01\"/><path d=\"M12 10h.01\"/><path d=\"M8 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M8 14h.01\"/><path d=\"M12 18h.01\"/><path d=\"M8 18h.01\"/>","RotateCcw":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","CircleHelp":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><path d=\"M12 17h.01\"/>","CalendarDays":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"M8 14h.01\"/><path d=\"M12 14h.01\"/><path d=\"M16 14h.01\"/><path d=\"M8 18h.01\"/><path d=\"M12 18h.01\"/><path d=\"M16 18h.01\"/>","MapPin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","Clock3":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6h4\"/>","Users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>","Timer":"<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\"/><line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\"/><circle cx=\"12\" cy=\"14\" r=\"8\"/>","CircleCheck":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","Search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","ChevronRight":"<path d=\"m9 18 6-6-6-6\"/>","ChevronLeft":"<path d=\"m15 18-6-6 6-6\"/>","ChevronDown":"<path d=\"m6 9 6 6 6-6\"/>","Sparkles":"<path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"/><path d=\"M20 2v4\"/><path d=\"M22 4h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/>","History":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 7v5l4 2\"/>","ShoppingCart":"<circle cx=\"8\" cy=\"21\" r=\"1\"/><circle cx=\"19\" cy=\"21\" r=\"1\"/><path d=\"M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12\"/>","Truck":"<path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"/><path d=\"M15 18H9\"/><path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/>","Package":"<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"/><path d=\"M12 22V12\"/><polyline points=\"3.29 7 12 12 20.71 7\"/><path d=\"m7.5 4.27 9 5.15\"/>","Store":"<path d=\"M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5\"/><path d=\"M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244\"/><path d=\"M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05\"/>","Copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>","RefreshCw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","PhoneCall":"<path d=\"M13 2a9 9 0 0 1 9 9\"/><path d=\"M13 6a5 5 0 0 1 5 5\"/><path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","ListFilter":"<path d=\"M2 5h20\"/><path d=\"M6 12h12\"/><path d=\"M9 19h6\"/>","X":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","Check":"<path d=\"M20 6 9 17l-5-5\"/>","ShieldCheck":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","ClipboardList":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"M12 11h4\"/><path d=\"M12 16h4\"/><path d=\"M8 11h.01\"/><path d=\"M8 16h.01\"/>","Warehouse":"<path d=\"M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11\"/><path d=\"M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z\"/><path d=\"M6 13h12\"/><path d=\"M6 17h12\"/>","Info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","CircleAlert":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"/><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"/>","CalendarClock":"<path d=\"M16 14v2.2l1.6 1\"/><path d=\"M16 2v4\"/><path d=\"M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5\"/><path d=\"M3 10h5\"/><path d=\"M8 2v4\"/><circle cx=\"16\" cy=\"16\" r=\"6\"/>","BadgeCheck":"<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"/><path d=\"m9 12 2 2 4-4\"/>","TrendingUp":"<path d=\"M16 7h6v6\"/><path d=\"m22 7-8.5 8.5-5-5L2 17\"/>","Boxes":"<path d=\"M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z\"/><path d=\"m7 16.5-4.74-2.85\"/><path d=\"m7 16.5 5-3\"/><path d=\"M7 16.5v5.17\"/><path d=\"M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z\"/><path d=\"m17 16.5-5-3\"/><path d=\"m17 16.5 4.74-2.85\"/><path d=\"M17 16.5v5.17\"/><path d=\"M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z\"/><path d=\"M12 8 7.26 5.15\"/><path d=\"m12 8 4.74-2.85\"/><path d=\"M12 13.5V8\"/>","ShoppingBasket":"<path d=\"m15 11-1 9\"/><path d=\"m19 11-4-7\"/><path d=\"M2 11h20\"/><path d=\"m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4\"/><path d=\"M4.5 15.5h15\"/><path d=\"m5 11 4-7\"/><path d=\"m9 11 1 9\"/>","BookOpen":"<path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/>","MessageSquareQuote":"<path d=\"M14 14a2 2 0 0 0 2-2V8h-2\"/><path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\"/><path d=\"M8 14a2 2 0 0 0 2-2V8H8\"/>","CircleDollarSign":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"/><path d=\"M12 18V6\"/>","ArrowUpRight":"<path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/>","Snowflake":"<path d=\"m10 20-1.25-2.5L6 18\"/><path d=\"M10 4 8.75 6.5 6 6\"/><path d=\"m14 20 1.25-2.5L18 18\"/><path d=\"m14 4 1.25 2.5L18 6\"/><path d=\"m17 21-3-6h-4\"/><path d=\"m17 3-3 6 1.5 3\"/><path d=\"M2 12h6.5L10 9\"/><path d=\"m20 10-1.5 2 1.5 2\"/><path d=\"M22 12h-6.5L14 15\"/><path d=\"m4 10 1.5 2L4 14\"/><path d=\"m7 21 3-6-1.5-3\"/><path d=\"m7 3 3 6h4\"/>","SlidersHorizontal":"<path d=\"M10 5H3\"/><path d=\"M12 19H3\"/><path d=\"M14 3v4\"/><path d=\"M16 17v4\"/><path d=\"M21 12h-9\"/><path d=\"M21 19h-5\"/><path d=\"M21 5h-7\"/><path d=\"M8 10v4\"/><path d=\"M8 12H3\"/>","ChartNoAxesCombined":"<path d=\"M12 16v5\"/><path d=\"M16 14v7\"/><path d=\"M20 10v11\"/><path d=\"m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15\"/><path d=\"M4 18v3\"/><path d=\"M8 14v7\"/>","ListChecks":"<path d=\"M13 5h8\"/><path d=\"M13 12h8\"/><path d=\"M13 19h8\"/><path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/>","PhoneOff":"<path d=\"M10.1 13.9a14 14 0 0 0 3.732 2.668 1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2 18 18 0 0 1-12.728-5.272\"/><path d=\"M22 2 2 22\"/><path d=\"M4.76 13.582A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 .244.473\"/>","ContactRound":"<path d=\"M16 2v2\"/><path d=\"M17.915 22a6 6 0 0 0-12 0\"/><path d=\"M8 2v2\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/>","UserRound":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","Phone":"<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","Utensils":"<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7\"/>","ChartColumn":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","PackageOpen":"<path d=\"M12 22v-9\"/><path d=\"M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z\"/><path d=\"M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13\"/><path d=\"M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z\"/>","MousePointerClick":"<path d=\"M14 4.1 12 6\"/><path d=\"m5.1 8-2.9-.8\"/><path d=\"m6 12-1.9 2\"/><path d=\"M7.2 2.2 8 5.1\"/><path d=\"M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z\"/>","PackageCheck":"<path d=\"M12 22V12\"/><path d=\"m16 17 2 2 4-4\"/><path d=\"M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753\"/><path d=\"M3.29 7 12 12l8.71-5\"/><path d=\"m7.5 4.27 8.997 5.148\"/>","ClipboardPenLine":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\"/><path d=\"M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5\"/><path d=\"M16 4h2a2 2 0 0 1 1.73 1\"/><path d=\"M8 18h1\"/><path d=\"M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\"/>","MessageCircle":"<path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"/>","Mic":"<path d=\"M12 19v3\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><rect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/>","Bell":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\"/><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\"/>"},logo="data:image/jpeg;base64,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";
+const $=s=>document.querySelector(s),I=(n,w=18)=>'<svg width="'+w+'" height="'+w+'" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true">'+icons[n]+'</svg>', money=x=>'¥'+Math.round(x).toLocaleString('en-US'), D=$('dialog'), titles=['今日推荐','策略推演','收益测算','跟进计划'],signs=['LayoutDashboard','GitCompare','Calculator','CalendarClock'],status=['待跟进','已跟进','全部'],tags=['周期补货','行情机会','加购跟进','流失预警'],results=['有采购意向','暂不补货','已自行下单','价格不合适','未接通','不再联系'];
+let page=0,sel=0,filter=0,q='',done={},variant=0,mobile=false,scene=5,timer,inputs=[500,20,23,1400,8,2200];
 const btn=(act,label,cls='',icon='',title='')=>'<button type="button" data-act="'+act+'" class="'+cls+'" '+(title?'aria-label="'+title+'" title="'+title+'"':'')+'>'+(icon?I(icon):'')+label+'</button>';
 const tag=r=>'<span class="tag t'+tags.indexOf(r.tag)+'">'+r.tag+'</span>';
 function toast(s){$('#toast').textContent=s;$('#toast').className='on';clearTimeout(timer);timer=setTimeout(()=>$('#toast').className='',2400)}
 function render(){
-$('header').innerHTML='<div class="frame top"><div class="brand"><img alt="" src="'+logo+'">新冻网<span>智能销售</span></div><nav>'+titles.map((t,i)=>btn('page'+i,t,page===i?'current':'',signs[i])).join('')+'</nav><div class="tools"><span class="sample">概念原型</span>'+btn('guide','演示指南','light','CircleHelp')+btn('reset','','light','RotateCcw','重置演示')+'<b class="avatar">林</b></div></div>';
+$('header').innerHTML=topNav();
 $('main').className='frame'+(page===0&&mobile?' viewing':'');
-$('main').innerHTML=page===0?home():page===1?compare():calc();
+$('main').innerHTML=page===0?home():page===1?compare():page===3?planList():calc();
 if(page===0){list();detail()}
-if(page===2)compute();
+if(page===2)compute();if(page===3)replan();
 }
 function home(){
 const todo=data.filter((r,i)=>!done[i]),sum=todo.reduce((s,r)=>s+r.p*r.q,0);
@@ -400,34 +673,93 @@ $('#detail').dataset.tone=tags.indexOf(r.tag);
 const k=done[sel],line=r.surname+'老板，'+(variant?r.alt:r.line);
 $('#detail').innerHTML=btn('back','客户列表','back light','ChevronLeft')+'<div class="row customer"><div class="ident"><div class="shop">'+I('Store',26)+'</div><div><h2>'+r.name+tag(r)+'</h2><p>'+r.area+'　·　'+r.kind+'　·　'+r.surname+'老板</p></div></div><div class="pair">'+btn('profile','客户档案','outline','ClipboardList')+btn('feedback',k?'修改跟进':'记录跟进','primary','PhoneCall')+'</div></div>'+
 (k?'<div class="result">'+I('CircleCheck')+'<div><b>'+results[k-1]+'</b>　'+summary(logs[sel])+' · '+channels[logs[sel].channel]+'</div></div>':'')+
-'<div class="reason"><div class="row"><h3>'+I('Sparkles',20)+(k?'原推荐依据':'为什么今天联系')+'</h3>'+btn('evidence','查看证据','text','History')+'</div>'+
-reasons(r).map(([a,b,icon],j)=>'<div class="fact'+(j===0?' trigger':'')+'"><span>'+I(icon,16)+a+'</span><div>'+b+'</div></div>').join('')+'</div>'+
+'<div class="reason"><div class="row"><h3>'+I('Sparkles',20)+(k?'原推荐依据':'为什么今天联系')+'</h3>'+'<div class="explore">'+btn('rankHere','排序依据','text mobileRank','ListFilter')+btn('evidence','查看证据','text','BookOpen')+'</div>'+'</div>'+
+reasons(r).map(([a,b,icon],j)=>'<div class="fact'+(j===0?' trigger':'')+'"><span>'+I(icon,16)+a+'</span><div>'+b+'</div>'+btn('fact'+j,'','sourceMini','ChevronRight','查看'+a+'的依据')+'</div>').join('')+'</div>'+
 '<div class="product"><div class="productmain"><div class="box">'+I('Package',28)+'</div><div><b>'+r.item+'</b><small>'+r.spec+' / 箱</small></div></div><div class="price"><small>今日箱价</small><b>'+money(r.p)+'</b>'+(r.p<r.old?'<em>降 '+(r.old-r.p)+' 元</em>':'')+'</div><div class="last"><small>上次采购</small><b>'+r.q+' 箱</b></div><div><small>参考货值</small><b>'+money(r.p*r.q)+'</b></div></div>'+
 (k?'<div class="archived">本次已记录，原话术已收起。'+(Object.keys(done).length===8?'本轮跟进已完成。':btn('next','下一位待跟进','text'))+'</div>':
 '<div class="talk"><div class="row"><h3>'+I('MessageSquareQuote',20)+'建议开场白</h3><div class="pair">'+btn('switch','换一句','text','RefreshCw')+btn('copy','复制','text','Copy')+'</div></div><p id="quote">'+emphasize(r,line)+'</p></div>')+
-'<div class="rail"><span>'+I('ShieldCheck',16)+'报价与班次请在下单前复核</span>'+btn('scene',sel===0?'如果情况变了？':'推演火锅店案例','text','GitCompare')+'</div>'
+'<div class="rail"><span>'+I('ShieldCheck',16)+'报价与班次请在下单前复核</span>'+btn('knowledge','话术依据','text','BookOpen')+'</div>'
 }
-const scenes=[
-['正常补货','10 天没补货，常购规格有货','推荐联系','满 7 天，进入名单','优先确认 6 箱肥牛卷需求','平均 7 天补货，本次间隔 10 天，昨晚有浏览，菏泽仓可售 38 箱。','先问库存，核对箱价和班次。'],
-['昨天已下单','另一渠道出现同款新订单','暂缓联系','若仅看原渠道，仍进入名单','合并跨渠道订单，暂停催单','昨天商城已下单，同店同款仅间隔 1 天。再次推同一款会重复打扰。','更新采购时间，等下个补货窗口。'],
-['常购规格缺货','菏泽仓可售量变为 0','更换方案','满足天数，仍推荐原品','拦截原品，先确认能否换规格','备选为 2 kg × 5 袋，每箱净重相同。包装变化可能影响后厨使用。','确认替代意愿后再查价，未确认不代订。'],
-['班车已截单','模拟时间改为 10:45','改约班次','满足天数，仍正常推荐','不承诺今日送达','牡丹区线路 10:30 已截单，下一班时间需向调度确认。','若急用，转人工查可用线路。'],
-['还有三天库存','客户反馈暂时不用补货','预约复核','满足天数，次日再次命中','本轮结束，12 月 19 日再核实','销售确认了客户的库存反馈。这个新事实比历史采购节奏更有参考价值。','到期后先查新订单，再决定是否恢复。']];
-function heading(a,b){return '<div class="heading"><h1>'+a+'</h1><p>'+b+'</p></div>'}
+
+let capacity4=4,shift4='09:00',onlyDiff=false;
+const names4=['常规补货','已下单','原品缺货','已截单','暂不补货','综合演练'];
+const cases4=['沿用早班样本，无新增订单、缺货或延后需求。','老街坊昨天在商城下单，停止重复催单。','老街坊常购规格无货，先核实替代意愿。','牡丹区班车 10:30 已截单，转为确认下一班次。','老街坊反馈还够用三天，延至 12 月 19 日复核。','模拟老街坊已下单、炭火记缺货、齐鲁鲜汇暂不补货。'];
+function runStrategy(){
+ let used=0;
+ return data.map((r,k)=>{
+ const mode=scene===5?({0:1,3:2,6:4}[k]||0):k===0?scene:0;
+ const key=mode===1?1:mode===4?4:mode===2?2:shift4>=r.time?3:0;
+ const before=k<capacity4,after=!key&&used<capacity4;
+ if(after)used++;
+ const status=before?(after?'保留':'移出'):after?'递补':key?'暂缓':'候补';
+ const reason=key?['','商城已有新单','常购规格缺货','本班已截单','还有三天库存'][key]:after?(before?'符合联系条件':'顺位补足名额'):'超出本轮名额';
+ const action=key?['','核对新单，暂停催单','先询问能否更换规格','核实下个配送窗口','12 月 19 日复核库存'][key]:after?['确认补货数量','确认报价意向','确认规格与到店时间','了解用量变化'][tags.indexOf(r.tag)]:'留给下一轮';
+ return {r,k,key,before,after,status,reason,action,amount:r.q*r.p,rank:after?used:null};
+ });
+}
 function compare(){
-let s=scenes[scene];return heading('策略推演','同一家火锅店，换一个业务条件，看看今天这通电话还值不值得打。')+
-'<section class="panel"><div class="row"><h2>老街坊火锅店 · 精选肥牛卷</h2><span class="sample">预设场景</span></div><div class="scenario">'+scenes.map((r,i)=>btn('case'+i,r[0],i===scene?'selected':'',['CalendarDays','CircleCheck','Boxes','Truck','PhoneCall'][i])).join('')+'</div><div class="condition">'+I('SlidersHorizontal')+s[1]+'</div><div class="compare"><section><label>示例固定规则</label><h2>'+s[3]+'</h2><p>假定仅检查原渠道同款采购间隔，满 7 天就推荐。仅用于说明差异。</p></section><section><label>多信号策略　/　'+s[2]+'</label><h2>'+s[4]+'</h2><p>'+s[5]+'</p><b>'+s[6]+'</b></section></div><div class="rail"><span>仅推演本例，不更改工作台。</span>'+btn('logic','数据和 AI 如何分工','text','Sparkles')+'</div></section>'
+ const list=runStrategy(),chosen=list.filter(x=>x.after),removed=list.filter(x=>x.before&&!x.after),added=list.filter(x=>!x.before&&x.after),held=list.filter(x=>x.key);
+ const amount=sumOf(chosen,x=>x.amount),prev=sumOf(list.filter(x=>x.before&&!x.key),x=>x.amount),parts=(flag)=>list.filter(x=>x[flag]).map(x=>`<div class="lineStore ${x.key?'risky':!x.before?'new4':''}"><div><b>${x.r.name}</b><small>${x.r.time} 截单 · ${x.r.item}</small></div><div>${x.key?`<span class="flag4 warn">${x.reason}</span>`:`<b>${money(x.amount)}</b><small>${x.before?'可联系':'递补'}</small>`}</div></div>`).join('')||'<div class="empty4">当前条件下无可直接联系的门店</div>';
+ const total=chosen.length;
+ return `<div class="a4 manager4">${header4('策略推演','菏泽仓 · 8 家候选门店　｜　比较相同联系名额下，两种策略如何分配销售时间。',btn('logic','策略说明','outline','CircleHelp')+btn('exportStrategy','导出推演','primary','Download'))}
+ <section class="box4 modelControls"><div class="row4"><b>模拟情境</b><div class="seg4">${names4.map((n,k)=>btn('case'+k,n,scene===k?'sel4':'')).join('')}</div>
+ <div class="row4 params4"><label>推演时间 ${drop('shift4','推演时间',['09:00','10:15','10:45','11:30','13:30','15:00'],shift4)}</label><label>联系名额 ${drop('capacity4','联系名额',data.map((_,k)=>[k+1,k+1+' 家']),capacity4)}</label></div></div>
+ <div class="caseNote">${I('SlidersHorizontal',16)}<span>${cases4[scene]}${scene!==3&&shift4!=='09:00'?' 同时核对 '+shift4+' 的截单状态。':''}</span>${btn('restore4','恢复示例','text','RotateCcw')}</div></section>
+ <div class="metrics4">${stat4('PhoneCall','本轮可联系',`${total} / ${capacity4} 家`,`原名单可执行 ${capacity4-removed.length} 家`)}${stat4('ShieldCheck','建议暂缓',removed.length+' 家','原名单中需要移出的门店','orange4')}${stat4('Users','递补门店',added.length+' 家',capacity4-total?'还空缺 '+(capacity4-total)+' 个名额':'名额已用满')}${stat4('CircleDollarSign','可联系货值',money(amount),'递补增加 +'+money(amount-prev))}</div>
+ <div class="decision4">${I('Sparkles',21)}<div><b>${!total?'暂停本轮原品促单，先核实下个可配送班次':removed.length?'建议先移出 '+removed.length+' 家'+(added.length?'，再补入 '+added.length+' 家':'，剩余名额暂时空缺'):'本轮名单可沿用，按截单先后联系'}</b><p>${removed.length?'移出 '+removed.map(x=>titlesCRM[x.k]).join('、')+'。':''}${added.length?'由 '+added.map(x=>titlesCRM[x.k]).join('、')+' 递补。':''}${total?'优先联系'+chosen[0].r.name+'，请在 '+chosen[0].r.time+' 前核实。':'暂不安排递补。'} 货值按上次箱数和今日箱价估算，不计入实际增收。 </p></div></div>
+ <div class="split4"><section class="box4 roster4"><div class="blockTitle"><h2>${I('ListChecks')}原始名单</h2><span class="class4">固定顺序 · 前 ${capacity4} 家</span></div>${parts('before')}</section>
+ <section class="box4 roster4 selected4"><div class="blockTitle"><h2>${I('ShieldCheck')}核验后名单</h2><span class="class4 positive">全部 8 家中有 ${held.length} 家暂缓</span></div>${parts('after')}</section></div>
+ <section class="box4"><div class="blockTitle"><h2>门店处置明细</h2>${btn('diff4',onlyDiff?'查看全部门店':'只看变动 '+(added.length+removed.length)+' 家','text','ListFilter')}</div>
+ <div class="mgGrid4 rowHead4"><span>门店</span><span>名单变化</span><span>判断依据</span><span>下一步</span></div>
+ ${list.filter(x=>!onlyDiff||x.after!==x.before).map(x=>`<div class="mgGrid4"><b>${x.r.name}</b><span><span class="flag4 ${x.key?'warn':x.after?'positive':''}">${x.status}</span></span><span>${x.reason}</span><span>${x.action}</span></div>`).join('')||'<div class="empty4">本轮没有名单变动</div>'}</section>
+ <div class="foot4">独立模拟快照 · 已到截单时间的线路视为不可用 · 仅推演，不修改销售任务。</div></div>`;
 }
+function strategyExport(){
+ exportSheet('策略推演', [['情境','时间','名额','门店','商品','截单','原名单','新名单','变化','判断依据','处置建议','核验后参考货值'],...runStrategy().filter(x=>!onlyDiff||x.before!==x.after).map(x=>[names4[scene],shift4,capacity4,x.r.name,x.r.item,x.r.time,x.before?'是':'否',x.after?'是':'否',x.status,x.reason,x.action,x.after?x.amount:0])]);
+}
+const roiLabels=['每组客户数','对照组成交率','试点组成交率','每单净收入','贡献毛利率','月新增成本'],units4=['家','%','%','元','%','元'];
+const cash4=x=>(x<-.0049?'-':'')+'¥'+Math.abs(x).toLocaleString('en-US',{maximumFractionDigits:2}),decimal4=n=>Number(n.toFixed(2));
 function calc(){
-return heading('收益测算','相同销售人力下，多成交的订单能否覆盖新增成本？调整假设，查看月度变化。')+
-'<section class="panel calculator"><div><div class="row"><h2>试点假设</h2>'+btn('defaults','恢复示例','text','RotateCcw')+'</div>'+
-['每组可比客户数（家）','对照组成交率（%）','试点组成交率（%）','每单净收入（元）','贡献毛利率（%）','每月新增成本（元）'].map((a,i)=>'<label class="field">'+a+'<input id="v'+i+'" type="number" min="0" max="'+([1,2,4].includes(i)?100:10000000)+'" step="'+([1,2,4].includes(i)?0.1:1)+'" value="'+inputs[i]+'"></label>').join('')+'</div><div class="out" aria-live="polite"></div></section><div class="rail"><span>演示假设，不代表实际经营结果。每家最多归因一单。</span>'+btn('ab','如何验证增收','text','ChartNoAxesCombined')+'</div>'
+ return `<div class="a4 manager4">${header4('收益测算','模拟月度试点 · 每店最多计一单　｜　比较新增贡献毛利与运营成本，判断回本条件。',btn('ab','验证方法','outline','CircleHelp')+btn('exportROI','导出测算','primary','Download'))}
+ <div class="budget4"><div class="box4 assumptions4"><div class="blockTitle"><h2>${I('SlidersHorizontal')}试点参数</h2>${btn('defaults','恢复示例','text','RotateCcw')}</div>
+ ${roiLabels.map((l,k)=>`<label class="moneyField ${k===2?'mainField':''}"><span>${l}</span><div><input type="number" id="v${k}" aria-label="${l}" step="${units4[k]==='%'?'0.1':1}" min="${k===0?1:0}" max="${units4[k]==='%'?100:10000000}" value="${inputs[k]}"><span>${units4[k]}</span></div></label>`).join('')}
+ <div class="quick4"><b>快速切换试点成交率</b><div class="seg4">${[21,23,25].map((x,k)=>btn('preset'+k,['保守','基准','乐观'][k]+' '+x+'%')).join('')}</div></div>
+ <small>参考情境可随时调整。贡献毛利率已扣除商品和履约等变动成本，新增成本只计试点增加的开支。</small></div>
+ <div class="roiReport" aria-live="polite"></div></div>
+ <section class="box4 sensitivity4"></section><div class="foot4">所有输入为模拟假设。真实试点还需比较净成交额、退款、投诉和履约，核验自然复购与提前采购。</div></div>`;
 }
+let roiSheet=[];
 function compute(){
-let fields=inputs.map((_,i)=>$('#v'+i));inputs=fields.map(x=>x.value);
-let [n,a,b,p,m,c]=inputs.map(Number),d=n*(b-a)/100,w=d*p,g=w*m/100-c;
-$('.out').innerHTML=fields.some(x=>!x.validity.valid||x.value==='')?'<p>请填完整。百分比范围为 0 至 100，保留一位小数。其余为不超过千万的非负整数。</p>':'<label>月度增量贡献（扣除新增成本）</label><strong>'+money(g)+'</strong><div class="bars">'+[a,b].map((v,i)=>'<div>'+(i?'试点组':'对照组')+'<span><i style="width:'+v+'%"></i></span>'+v+'%</div>').join('')+'</div><div class="row">预期新增成交客户<b>'+Number(d.toFixed(2))+' 家</b></div><div class="row">月度增量净收入<b>'+money(w)+'</b></div><p>可比客户数 × 成交率差 × 每单净收入 × 贡献毛利率 − 新增成本。金额按元取整。</p>'
+ const fields=inputs.map((_,i)=>$('#v'+i));inputs=fields.map(x=>x.value);
+ const [n,a,b,p,m,c]=inputs.map(Number),bad=fields.some(x=>!x.validity.valid||x.value==='');
+ $('[data-act="exportROI"]').disabled=bad;
+ document.querySelectorAll('.quick4 button').forEach((x,j)=>x.classList.toggle('sel4',!bad&&b===[21,23,25][j]));
+ $('.sensitivity4').hidden=bad;
+ if(bad){$('.roiReport').innerHTML='<div class="box4 empty4 out4">'+I('CircleAlert',22)+'<h3>请检查输入</h3>客户数至少为 1。百分比范围为 0 至 100，保留一位小数。其他参数为不超过千万的非负整数。</div>';return}
+ const unit=p*m/100,profit=rate=>Math.round((n*(rate-a)*unit/100-c)*100)/100;
+ const d=n*(b-a)/100,w=d*p,margin=d*unit,g=profit(b),breakCount=unit?Math.ceil(c/unit-1e-10):c?Infinity:0;
+ const minRate=unit?a+100*c/(n*unit):c?Infinity:0,possible=minRate<=100+1e-8;
+ const required=possible?decimal4(minRate)+'%':'无法回本';
+ const gap=unit?Math.max(0,Math.ceil(c/unit-d-1e-9)):0;
+ const roi=c?decimal4(100*g/c)+'%':'不适用';
+ const tip=!unit?'单笔贡献为零，请核实客单净收入和毛利率。':!possible?'即使试点组成交率达到 100%，新增贡献仍不足以覆盖成本。':g<0?`按每单贡献 ${cash4(unit)} 测算，当前还需新增 ${gap} 家成交${margin>=0?'，或将月成本压至 '+cash4(margin)+' 以内':''}。`:g===0?'刚好覆盖新增成本，请留出退款与履约波动空间。':'按当前假设已覆盖新增成本。先核实贡献率和退款情况，再决定是否扩大试点。';
+ const pct=c?Math.max(0,margin/c*100):0;
+ $('.roiReport').innerHTML=`<div class="profit4 ${g<0?'loss4':''}"><div class="blockTitle"><h2>月度增量贡献</h2><span class="flag4">${g<0?'尚未回本':g===0?'收支平衡':'已覆盖成本'}</span></div>
+ <div class="result4"><strong>${cash4(g)}</strong><span>投入回报率　${roi}</span></div><p>${tip}</p></div>
+ <div class="roiStats">${stat4('TrendingUp','预期新增成交',decimal4(d)+' 家',`${a}% 至 ${b}%`)}${stat4('CircleDollarSign','增量净收入',cash4(w),'按单店一单计算')}${stat4('ChartNoAxesCombined','回本成交率',required,possible?`至少新增 ${breakCount} 家`:'请调整假设')}</div>
+ <section class="box4 coverage4"><div class="blockTitle"><h2>成本覆盖情况</h2><b>${c?decimal4(pct)+'%':'无额外成本'}</b></div>
+ ${[['新增贡献毛利',margin],['每月新增成本',c]].map(([l,v],i)=>`<div class="bar4"><span>${l}</span><div><i style="width:${Math.abs(v)/Math.max(1,Math.abs(margin),c)*100}%;background:${i?'#93a9b1':v<0?'#cf6643':'#00a871'}"></i></div><b>${cash4(v)}</b></div>`).join('')}
+ <small>增量净收入 × 贡献毛利率 − 月新增成本 = ${cash4(margin)} − ${cash4(c)} = ${cash4(g)}</small></section>`;
+ const start=Math.min(96,Math.max(0,Math.round(b)-2));
+ const rates=Array.from(new Set([start,start+1,start+2,start+3,start+4,b])).sort((x,y)=>x-y);
+ const max=Math.max(1,...rates.map(x=>Math.abs(profit(x))));
+ $('.sensitivity4').innerHTML=`<div class="blockTitle"><h2>成交率敏感性分析</h2><small>点击任一档应用 · 其余参数不变</small></div><div class="sensitivityGrid" style="--n:${rates.length}">${rates.map((v,j)=>{
+ const g=profit(v);return `<button data-act="rate4-${v}" class="${v===b?'useRate':''} ${g<0?'negative':''}"><span>${v}% 成交率</span><div class="miniBar"><i style="width:${Math.abs(g)*50/max}%"></i></div><b>${cash4(g)}</b></button>`}).join('')}</div>
+ <details><summary>计算口径与回本公式</summary><p>新增成交客户 = 每组客户数 ×（试点成交率 − 对照成交率）。回本成交率 = 对照成交率 + 新增成本 ÷（每组客户数 × 每单净收入 × 贡献毛利率）。理论临界值保留两位小数，所需客户数向上取整。投入回报率为扣除新增成本后的贡献除以新增成本；成本为零时不计算。金额以元展示。</p></details>`;
+ roiSheet=[['模拟测算项目','数值','单位'],...roiLabels.map((l,i)=>[l,inputs[i],units4[i]]),['预期新增成交',decimal4(d),'家'],['增量净收入',decimal4(w),'元'],['新增贡献毛利',decimal4(margin),'元'],['月度增量贡献',g,'元'],['投入回报率',roi],['回本成交率',required],['试点成交率 (%)','月度增量贡献 (元)'],...rates.map(v=>[v,profit(v)])];
 }
+
+
 const shopArt=name=>`<svg width="196" height="110" viewBox="0 0 196 110" fill="none">
 <path fill="#c8efdf" d="M0 108Q0 68 31 71Q13 41 47 34Q97 -7 150 26Q195 52 174 87Q196 85 195 108"/>
 <g stroke="#208165" stroke-width="1.6" stroke-linejoin="round">
@@ -720,7 +1052,290 @@ function saveFeedback(){
  $('#crmFields').scrollIntoView({block:'center'});return}
  if(warning(draft))return redrawPlan();
  const m=logs[sel]={...draft};
- done[sel]=m.type+1;D.close();toast('跟进已保存 · '+results[m.type]);jump();
+ done[sel]=m.type+1;D.close();toast('跟进已保存 · '+results[m.type]);if(page===3){filter=1;pf=newFilter();refresh();return}jump();
+}
+
+
+
+// Sales views and local evidence explorer. All examples use the 09:00 snapshot.
+const isManager=()=>page===1||page===2;
+
+function topNav(){
+ const manager=isManager();
+ const mode=(name,k,on)=>`<button data-act="mode${k}" class="${on?'chosenMode':''}" aria-pressed="${on}">${name}</button>`;
+ return `<div class="frame top"><div class="brand"><img alt="" src="${logo}">新冻网<span>${manager?'销售管理':'智能销售'}</span></div>
+ <nav>${(manager?[1,2]:[0,3]).map(k=>btn('page'+k,titles[k],page===k?'current':'',signs[k])).join('')}</nav>
+ <div class="tools"><span class="sample">概念原型</span>${btn('guide','<span>演示指南</span>','light guideBtn','CircleHelp','演示指南')}${btn('reset','','light','RotateCcw','重置演示')}<div class="rolePicker" role="group" aria-label="当前视角">${mode('销售视角',0,!manager)}${mode('管理视角',1,manager)}</div><b class="avatar">${manager?'管':'林'}</b></div></div>`;
+}
+function drop(id,name,options,value){
+ return `<select id="${id}" aria-label="${name}">${options.map(o=>{let [v,t]=Array.isArray(o)?o:[o,o];return `<option value="${v}"${String(v)===String(value)?' selected':''}>${t}</option>`}).join('')}</select>`;
+}
+const sumOf=(list,fn)=>list.reduce((a,r)=>a+fn(r),0);
+const header4=(name,desc,act)=>`<div class="hdr4"><div><h1>${name}</h1><div>${desc}</div></div><div class="act4">${act}</div></div>`;
+const stat4=(ic,label,num,note,tone='')=>`<div class="metric4 ${tone}"><div class="metricLabel">${I(ic,17)}${label}</div><strong>${num}</strong><small>${note}</small></div>`;
+function exportSheet(title,rows){
+ const csv=rows.map(row=>row.map(v=>{let s=String(v??'');if(typeof v==='string'&&/^\s*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}).join(',')).join('\r\n');
+ const url=URL.createObjectURL(new Blob(['\uFEFF',csv],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='新冻网_'+title+'_模拟.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000)
+}
+// Reference records are simulated. Only static fixtures are stored in IndexedDB.
+function fixtures(){
+ const customers=[],orders=[],supply=[],tasks=[],events=[];
+ data.forEach((r,k)=>{
+ const {cid,name,surname,area,kind,sku,item,spec,tag,stock,p,time}=r;
+ customers.push({id:cid,name,surname,area,kind,owner:'L01',sales:'林晓'});
+ r.dates.forEach((d,j)=>orders.push({id:cid+'-'+(j+1),cid,sku,date:d,qty:r.qty[j],unit:r.old,state:'已履约'}));
+ supply.push({id:sku,item,spec,stock,p,area,time,warehouse:'菏泽仓'});
+ events.push({id:'E-'+cid,cid,sku,text:r.event,tag});
+ tasks.push({id:'FP-1216-'+String(k+1).padStart(2,'0'),cid,sku,channel:[0,1,0,2,0,1,0,1][k],at:['09:05','09:15','09:40','10:00','10:30','11:15','13:00','14:00'][k],date:dayAfter(0),origin:'早班推荐',note:['确认剩余库存与本班补货量','核对目标价与当日采购计划','确认加购规格和到店时间','了解用量下降原因','核实白虾备货量','确认冷柜容量和采购数量','核对鸡腿肉报价','确认芝心鱼豆腐箱规'][k]});
+ tasks.push({id:'FP-1120-'+String(k+1).padStart(2,'0'),cid,sku,channel:0,at:'10:06',date:'2026-11-20',origin:'历史沟通',note:'询价时先确认箱规，报价前再核库存。',archived:true});
+ });
+ return {customers,orders,supply,tasks,events}
+}
+let db4=fixtures(),dbLabel='本地样本';
+async function loadReference(){
+ try{
+ const db=await new Promise((ok,no)=>{
+ const req=indexedDB.open('xdw-demo-crm-20261216-A4',1);
+ req.onupgradeneeded=()=>Object.keys(db4).forEach(k=>req.result.createObjectStore(k,{keyPath:'id'}));
+ req.onsuccess=()=>ok(req.result);req.onerror=req.onblocked=()=>no(Error('local fallback'));
+ });
+ const keys=Object.keys(db4),tables={};
+ await new Promise((ok,no)=>{
+ const tx=db.transaction(keys,'readwrite');tx.oncomplete=ok;tx.onabort=tx.onerror=no;
+ for(const k of keys){const store=tx.objectStore(k);store.clear();db4[k].forEach(row=>store.put(row));const req=store.getAll();req.onsuccess=()=>tables[k]=req.result}
+ });db.close();db4=tables;dbLabel='IndexedDB';
+ }catch{dbLabel='内存模式'}
+
+ if(page===3){const l=$('#dbLabel');if(l)l.textContent=dbLabel;replan()}
+}
+const newFilter=()=>({state:'active',query:'',channel:'',kind:'',from:'',until:'',sort:'asc'});
+let pf=newFilter(),browseRows=[];
+const planStates=[['active','当前计划'],['over','已逾期'],['today','今日未到期'],['future','未来回访'],['stopped','暂停触达'],['history','历史记录']];
+function joinedTasks(){
+ const recent=db4.tasks.filter(t=>!t.archived&&logs[data.findIndex(r=>r.cid===t.cid)]).map(t=>{
+ const m=logs[data.findIndex(r=>r.cid===t.cid)];
+ return {...t,id:'LOG-1216-'+t.cid,archived:true,recent:true,at:'09:18',origin:'销售反馈',channel:m.channel,note:m.note}
+ });
+ return [...db4.tasks,...recent].map(t=>{
+ const k=data.findIndex(r=>r.cid===t.cid),c=db4.customers.find(v=>v.id===t.cid),s=db4.supply.find(v=>v.id===t.sku),evt=db4.events.find(v=>v.cid===t.cid&&v.sku===t.sku);
+ const orders=db4.orders.filter(o=>o.cid===t.cid&&o.sku===t.sku&&o.date<=t.date).sort((a,b)=>b.date.localeCompare(a.date));
+ const m=t.archived?null:logs[k],paused=m&&!scheduled(m),date=paused?'':m?m.date:t.date,at=paused?'':m?m.time:t.at;
+ const state=t.archived?'history':paused?'stopped':date>dayAfter(0)?'future':at<'09:18'?'over':'today';
+ const channel=channels[m?m.channel:t.channel],note=m?m.note:t.note;
+ const text=t.recent?results[logs[k].type]:t.archived?'已沟通 · 询价':m?summary(m).replace(/^.*?\d{2}:\d{2} /,''):t.note;
+ const status=planStates.find(v=>v[0]===state)[1];
+ const search=[t.id,t.cid,c.name,c.surname+'老板',c.area,c.kind,c.sales,s.item,s.id,s.spec,s.warehouse,t.archived?"":evt.text,evt.tag,channel,note,text,m?results[m.type]:"",status,...orders.map(o=>o.id)].join(' ').toLowerCase();
+ return {...t,k,c,s,evt,orders,m,date,at,state,status,channel,note,text,search,origin:m?'销售反馈':t.origin};
+ })
+}
+function planList(){
+ return `<div class="a4">${header4('跟进计划','林晓 · 菏泽仓　｜　模拟时间 2026 年 12 月 16 日 09:18',btn('source4','关联数据','outline','Database')+btn('downloadPlan','导出筛选结果','primary','Download'))}
+ <div class="metrics4" id="planMetrics"></div>
+ <div class="box4 plans"><div class="planTop"><div id="states4"></div><div class="dbBadge">${I('Database',15)} 模拟业务库 · <span id="dbLabel">${dbLabel}</span></div></div>
+ <div class="filter4"><div class="lookup4">${I('Search',17)}<input aria-label="搜索跟进计划" id="planQuery" value="${safe(pf.query)}" placeholder="门店、商品、订单号、备注">${btn('clearPlanQuery','','micro','X','清空关键词')}</div>
+ ${drop('planKind','商机类型',[['','全部商机'],...tags],pf.kind)}${drop('planChannel','沟通渠道',[['','全部渠道'],...channels],pf.channel)}
+ <div class="range4"><label><input aria-label="起始日期" title="起始日期" type="date" id="since" value="${pf.from}"><span>起始日期</span></label><span>至</span><label><input aria-label="截止日期" title="截止日期" type="date" id="until" value="${pf.until}"><span>截止日期</span></label></div>${btn('resetPlan','重置','text','RotateCcw')}</div>
+ <div id="planMatches"></div><div id="planTable"></div></div></div>`;
+}
+function replan(){
+ document.querySelectorAll('.range4 input').forEach(e=>e.classList.toggle('blank4',!e.value));
+ const all=joinedTasks(),count=s=>all.filter(x=>s==='active'?!x.archived:x.state===s).length;
+ const n=count('over')+count('today');
+ $('#planMetrics').innerHTML=stat4('CalendarClock','今日待跟进',n+' 家','含逾期 · 本人负责')+stat4('CircleAlert','已逾期',count('over')+' 家','优先检查联系时间','orange4')+stat4('CalendarDays','未来回访',count('future')+' 家','来自已确认回访安排')+stat4('PhoneOff','暂停触达',count('stopped')+' 家','待核单或停止联系','slate4');
+ $('#states4').innerHTML=planStates.map(([key,name],i)=>btn('state4-'+i,name+' '+count(key),pf.state===key?'sel4':'')).join('');
+ const error=pf.from&&pf.until&&pf.from>pf.until;
+ const terms=pf.query.toLowerCase().trim().split(/\s+/);
+ browseRows=all.filter(x=>(pf.state==='active'?!x.archived:x.state===pf.state)&&(!pf.kind||x.evt.tag===pf.kind)&&(!pf.channel||x.channel===pf.channel)&&(!pf.from||x.date&&x.date>=pf.from)&&(!pf.until||x.date&&x.date<=pf.until)&&terms.every(t=>x.search.includes(t)));
+ browseRows.sort((a,b)=>!a.date-!b.date||((a.date+a.at).localeCompare(b.date+b.at)*(pf.sort==='asc'?1:-1)));
+ $('#planMatches').innerHTML=`<span role="status">${error?'起始日期不能晚于截止日期':`共 ${browseRows.length} 条 · ${pf.state==='history'?'历史沟通日期':'按回访日期筛选'}`}</span>${btn('orderPlan',pf.sort==='asc'?'时间从早到晚':'时间从晚到早','text','ArrowDownUp')}`;
+ $('[data-act="clearPlanQuery"]').hidden=!pf.query;
+ $('[data-act="downloadPlan"]').disabled=!browseRows.length;
+ $('#planTable').innerHTML=browseRows.length?`<div class="planCols headerRow"><span>回访时间 / 状态</span><span>门店 / 客户编号</span><span>跟进内容 / 商品</span><span>渠道 / 来源</span><span>关联订单</span><span>操作</span></div>`+browseRows.map(x=>{
+ const j=x.k+(x.recent?16:x.archived?8:0),last=x.orders.find(o=>terms.some(t=>t&&o.id.toLowerCase()===t))||x.orders[0];
+ return `<div class="planCols planItem">
+ <div><b>${x.date?(x.date.startsWith('2026')?formatDay(x.date):x.date)+'　'+x.at:'暂不安排'}</b><small class="statePill ${x.state}">${x.status}</small></div>
+ <div>${btn('record4-'+j,x.c.name,'name4')}<small>${x.cid} · ${x.c.area} · ${x.c.surname}老板</small></div>
+ <div><b>${x.text}</b><small>${tag(data[x.k])} ${x.s.item}</small>${x.m?`<small>${results[x.m.type]}${scheduled(x.m)?' · '+reminderSummary(x.m):''}</small>`:''}</div>
+ <div>${x.channel}<small>${x.origin}</small></div>
+ <div>${btn('record4-'+j,last?.id||'暂无订单','orderId4','ClipboardList')}<small>${last?formatDay(last.date)+' · '+last.qty+' 箱':'截至记录日'}</small></div>
+ <div class="planBtns">${btn('record4-'+j,'查看详情','text')}${x.archived?'':btn('act4-'+x.k,x.m?'修改跟进':'记录跟进','soft4')}</div></div>`;
+ }).join(''):`<div class="empty4">${I('Search',28)}<h3>${error?'请检查选择的日期':'没有符合条件的记录'}</h3>${btn('resetPlan','查看当前计划','text')}</div>`;
+}
+function planSources(){
+ proofPanel('关联数据','Database',`<div class="proofName"><h2>菏泽仓 · 销售 L01</h2><span>模拟业务库 · ${dbLabel}</span></div>
+ <div class="ruleView"><b>按门店和商品编号关联</b><p>以计划 FP-1216-01 为例，客户编号 C01 对应老街坊火锅店，商品编号 S01 对应精选肥牛卷。订单按这两个编号匹配，再读取仓库和配送线路。</p></div>
+ ${[['CRM 客户档案','customers','客户编号、区域、联系人、销售归属'],['OMS 订单明细','orders','订单号、门店、SKU、履约数量和价格'],['仓配与商品快照','supply','仓库、SKU、库存、箱价、线路截单'],['商城与跟进信号','events','门店、商品、商机类型、事件摘要'],['CRM 跟进记录','tasks','计划编号、沟通渠道、预约时间、历史备忘']].map(([a,k,b])=>`<div class="sourceRow dataLine4"><b>${a} · ${db4[k].length} 条</b><p>${b}</p></div>`).join('')}
+ <div class="traceHint">本机加载虚构样本。仓配快照取自演示日 09:00。新录入的反馈仅在本页叠加，每店保留本次最新一条，刷新恢复原样。</div>`,btn('close','知道了','primary'),'未连接新冻网内部系统。')
+}
+function planRecord(j){
+ const x=joinedTasks().find(t=>t.k+(t.recent?16:t.archived?8:0)===j),s=x.s;
+ const meta=x.archived?'历史记录 · '+x.date+' '+x.at:x.date?x.date+' '+x.at:x.status;
+ proofPanel('跟进详情','ClipboardList',`<div class="proofName"><h2>${x.c.name} ${tag(data[x.k])}</h2><span>${x.id} · ${x.cid}</span></div>
+ <div class="ruleView"><b>${meta}　${x.channel} · ${x.text}</b><p>${x.m?results[x.m.type]+' · ':''}${!x.m&&!x.archived?x.status+' · '+x.origin+' · 请在 '+s.time+' 截单前核对新订单和可售库存。':safe(x.note||'暂无补充备注')}</p>${x.m?`<p>${reminderSummary(x.m)}　${savedFacts(x.m)}</p>`:''}</div>
+ <div class="sourceRow dataLine4"><b>CRM · ${x.cid}</b><p>${x.c.surname}老板　${x.c.kind} · ${x.c.area}　负责人 ${x.c.sales} / ${x.c.owner}</p></div>
+ ${x.archived?'':`<div class="sourceRow dataLine4"><b>商机信号 · ${x.evt.id}</b><p>${x.evt.text}</p></div><div class="sourceRow dataLine4"><b>仓配 · ${s.id}</b><p>${s.item} · ${s.spec} · ${money(s.p)} / 箱<br>${s.warehouse}可售 ${s.stock} 箱 · ${s.area}线 ${s.time} 截单</p></div>`}
+ <div class="subhead"><b>OMS · 关联履约订单</b><small>${s.item} · 截至 ${formatDay(x.archived?x.date:dayAfter(0))} 共 ${x.orders.length} 笔</small></div>
+ <table><thead><tr><th>订单号</th><th>日期</th><th>箱数</th><th>箱价</th><th>金额</th></tr></thead><tbody>${x.orders.map(o=>`<tr class="${pf.query.toLowerCase().split(/\s+/).includes(o.id.toLowerCase())?'matched4':''}"><td>${o.id}</td><td>${formatDay(o.date)}</td><td>${o.qty}</td><td>${money(o.unit)}</td><td>${money(o.unit*o.qty)}</td></tr>`).join('')||'<tr><td colspan="5">截至沟通当日没有关联订单</td></tr>'}</tbody></table>`,
+ btn('review'+x.k,'返回推荐','outline','Store')+(x.archived?'':btn('act4-'+x.k,x.m?'修改跟进':'记录跟进','primary','PhoneCall')),'模拟记录 · 关联订单仅供参考，不代表跟进带来的成交。');
+}
+function planExport(){
+ if(!browseRows.length)return;
+ exportSheet('跟进计划',[['计划编号','门店编号','门店','商品编号','商品','状态','日期','时间','沟通渠道','跟进内容','备注','负责人','关联订单','商机类型','来源','跟进结果','提醒安排'],...browseRows.map(x=>[x.id,x.cid,x.c.name,x.sku,x.s.item,x.status,x.date,x.at,x.channel,x.text,x.note,x.c.sales,x.orders.map(o=>o.id).join(' '),x.evt.tag,x.origin,x.m?results[x.m.type]:x.archived?x.text:'',x.m?reminderSummary(x.m):''])])
+}
+
+
+const rankNo=k=>String(k+1).padStart(2,'0');
+const cleanText=s=>s.replace(/<[^>]+>/g,'');
+const firstSignal=r=>cleanText(reasons(r)[0][1]);
+let primary=0,other=1,proofIndex=0,proofTab=0,topic=0,fromRank=false,checkMode=0;
+function proofPanel(title,ic,body,foot,mode){
+ openPanel(crmTitle(title,ic,['关联数据','跟进详情'].includes(title)?'12 月 16 日 · 09:18 模拟':'12 月 16 日 · 09:00 快照')+`<div class="proofBody">${body}</div><div class="bottom between"><div class="simHint">${I('Info',16)}${mode}</div><div class="row">${foot}</div></div>`);
+ D.classList.add('proof');
+}
+function rankCard(k,isMain){
+ const r=data[k];
+ return `<div class="rankCard ${isMain?'focus':''}"><div class="between"><b><em>${rankNo(k)}</em>${r.name}</b>${tag(r)}</div>
+ <div class="figures"><div>班车截单<strong>${r.time}</strong></div><div>参考货值<strong>${money(r.p*r.q)}</strong></div></div>
+ <div class="whyShort">${firstSignal(r)}</div></div>`;
+}
+function comparator(k,side){
+ return `<select aria-label="${side==='base'?'查看客户':'对比客户'}" id="${side}">${data.map((r,j)=>`<option value="${j}" ${j===k?'selected':''} ${side==='peer'&&j===primary?'disabled':''}>${rankNo(j)}　${r.name}</option>`).join('')}</select>`;
+}
+function revealRank(k){
+ primary=k<0?0:k;
+ other=primary?primary-1:1;
+ checkMode=0;renderRank();
+}
+function renderRank(){
+ const a=data[primary],b=data[other],prior=a.time<b.time?a:b,later=prior===a?b:a;
+ const minutes=s=>+s.slice(0,2)*60+ +s.slice(3);
+ const delta=minutes(later.time)-minutes(prior.time);
+ const summaryText=`${prior.name}的班车先截单，比${later.name}早 ${delta} 分钟。${prior.q*prior.p<later.q*later.p?'另一家货值更高，但可以稍后确认。':'先确认临近截单的需求，避免错过本班配送。'}`;
+ const body=`<div class="rankToolbar"><div><b>优先级对比</b><div>样例名单按截单时间从早到晚排列，序号不代表成交概率。</div></div>
+ <div class="comparePicks">${comparator(primary,'base')}<span>对比</span>${comparator(other,'peer')}</div></div>
+ <div class="rankGrid">${rankCard(primary,true)}${rankCard(other,false)}</div>
+ <div class="conclude">${I('Sparkles',18)}<div><b>早班优先联系${prior.name}</b><p>${summaryText}</p></div></div>
+ <div class="flowBar"><h3>${I('ListChecks',20)}Agent 执行回放</h3><span class="mut">${a.name} · 模拟工具调用</span></div>
+ <div id="trace"></div>`;
+ proofPanel('排序依据','ListFilter',body,btn('close','关闭')+btn('rankEvidence','查看'+titlesCRM[primary]+'的证据','primary','BookOpen'),'名单为演示样本，回放使用本地数据，不会访问企业系统。');
+ trace();
+}
+function trace(){
+ const r=data[primary],m=logs[primary],sold=checkMode===1,short=checkMode===2;
+ const unavailable=sold||short;
+ const rows=[
+ ['读取采购记录','订单系统',`${r.sku} · 同款 ${r.dates.length} 笔履约订单，上次 ${formatDay(r.dates.at(-1))} 采购 ${r.q} 箱。`],
+ ['识别商机',r.tag,firstSignal(r)],
+ ['核对新单与供货','商城 / 菏泽仓',sold?'同店同款出现新订单，停止补货推荐。':short?'常购规格可售 0 箱，原品无法履约。':`未发现同款新单，可售 ${r.stock} 箱，${r.area}线 ${r.time} 截单。`],
+ ['给出行动建议',unavailable?'已调整':'推荐结果',sold?'撤下本轮催单，核验订单后重算下个采购周期。':short?'暂停推荐原品。先确认能否更换箱规，再查替代品库存。':`${r.time} 前${['确认剩余库存和补货量','复核价格并确认采购意愿','确认商品规格和到店时间','询问用量下降原因，避免直接催单'][tags.indexOf(r.tag)]}。`]
+ ];
+ $('#trace').innerHTML=`<div class="switchers">${['早班快照','发现新订单','常购规格缺货'].map((s,k)=>btn('trace'+k,s,k===checkMode?'on':'')).join('')}</div>
+ ${rows.map(([name,source,value],j)=>`<div class="traceRow ${j>=2&&unavailable?'alertRow':''}">${I(j>=2&&unavailable?'CircleAlert':'CircleCheck',18)}<b>${name}</b><small>${source}</small><div>${value}</div></div>`).join('')}
+ <div class="traceHint">${m?`本轮已记录「${results[m.type]}」，${summary(m)}。`:'切换条件仅演示拦截逻辑，不修改工作台。'}</div>`;
+}
+const guideDocs=[
+ ['K01','复购客户沟通要点','补货到期','同一门店同款商品超过常规采购间隔时，先确认店内余量和近期用量，再询问补货计划。不得直接断言库存耗尽。','先问余量，再问这周需要补几箱。'],
+ ['K02','询价回访规范','价格达标','客户给出目标价时，按原规格复核客户价是否满足条件，再确认本次采购意愿和数量。不得擅自承诺额外折扣。','先复核目标价和今日箱价，再确认采购量。'],
+ ['K03','加购客户沟通规范','加购未下单','加购只能作为需求线索。先确认规格和收货时间，不直接向客户复述浏览、加购等后台行为。','问常用规格和到店时间，避免透露加购记录。'],
+ ['K04','采购异常回访指引','采购量下降','采购量下降时，先询问用量、菜单或商品适配情况。未经客户确认，不推断已流失或已转购竞品。','用开放式问题了解用量变化，先不催单。'],
+ ['K05','客户报价管理办法','核价','报价应匹配门店、SKU 和箱规。比较上次与本次价格时须采用相同计价单位。提交前复核客户价及可售量。','先确认箱规一致，再核对客户当前可用的报价。'],
+ ['K06','冷链班次服务规范','配送','截单时间为接单截止时间，不能视为送达时间。发出承诺前须复核可售量及线路。错过班次时转调度核实。','只告知截单信息，具体到店时刻需调度确认。'],
+ ['K07','门店回访隐私规范','客户沟通','销售可据授权交易记录判断回访时机。不得在话术中泄露内部画像、评分、浏览轨迹或其他客户信息。','只谈客户自己的采购需求。'],
+ ['K08','旧版报价指引','核价','历史版本，仅用于测试失效过滤。','不可引用。']
+].map(([id,title,key,body,use],j)=>({id,title,key,body,use,version:j===7?'v1.0':'v2.1',valid:j!==7}));
+function lookup(r){
+ const keys=[[reasons(r)[0][0],'客户沟通'],['核价','客户沟通'],['配送','核价']][topic];
+ const words=[['补货','余量'],['目标价','回访'],['加购','收货'],['用量','下降']][tags.indexOf(r.tag)];
+ const query=[...keys,...(topic===0?words:topic===1?['箱规','报价']:['线路','截单'])];
+ const hits=guideDocs.filter(d=>d.valid).map(d=>({...d,points:query.reduce((n,x,i)=>n+(d.key===x?20-i:0)+Number((d.title+d.body).includes(x)),0)})).filter(d=>d.points>0).sort((a,b)=>b.points-a.points).slice(0,2);
+ return {hits,query};
+}
+function docView(r){
+ const {hits,query}=lookup(r);
+ const answer=[
+ `${r.surname}老板，${variant&&proofIndex===sel?r.alt:r.line}`,
+ `这款${r.item}的规格是 ${r.spec}，快照价每箱 ${r.p} 元。${r.old>r.p?'同款比上次低 '+(r.old-r.p)+' 元。':'与上次箱价一致。'}下单前先核实客户价。`,
+ `${r.area}这班车 ${r.time} 截单，菏泽仓可售 ${r.stock} 箱。需要先核实配送安排，不能保证具体到店时间。`
+ ][topic];
+ return `<div class="kb">
+ <div class="subhead"><b>知识库检索</b><small>本地关键词匹配 · 模板示例</small></div>
+ <div class="switchers">${['怎么开口','如何报价','能否承诺送达'].map((s,k)=>btn('topic'+k,s,k===topic?'on':'')).join('')}</div>
+ <div class="kbResult"><h3>${I('Sparkles',18)}${topic?'沟通要点':'建议开场白'}</h3>
+ <p>${answer}</p><div class="useFact">${hits[0]?.use||'暂无可用条款，需人工确认。'}</div><div class="cited">参考依据 ${hits.map((d,k)=>btn('cite'+k,'['+(k+1)+'] '+d.title,'cite')).join('')}</div></div>
+ <div class="subhead"><b>引用原文</b><small>${guideDocs.length} 篇示例文档 · 排除 1 篇失效版本</small></div>
+ <div class="terms">检索词　${query.map(x=>`<span>${x}</span>`).join('')}</div>
+ ${hits.map((d,k)=>`<details class="doc" ${k===0?'open':''}><summary><b>[${k+1}] ${d.title}</b><small>${d.id} · ${d.version}</small>${I('ChevronDown',16)}</summary><div class="docBody"><p>${d.body.replace(new RegExp(query.join('|'),'g'),s=>'<mark>'+s+'</mark>')}</p><div><b>用于本次建议</b>　${d.use}</div></div></details>`).join('')}
+ <div class="traceHint">文档为虚构业务样例。报价、箱规和库存另见${btn('src2','供货与价格','link','Warehouse')}。</div></div>`;
+}
+function tabFor(r,n){
+ if(n===2)return 2;
+ if(r.tag===tags[3])return 0;
+ return (r.tag===tags[1]||r.tag===tags[2])?1-n:n;
+}
+function orderView(r){
+ const gaps=r.dates.slice(1).map((d,j)=>(Date.parse(d)-Date.parse(r.dates[j]))/86400000);
+ const late=r.gap-r.cycle;
+ return `<div class="subhead"><b>同店同款 · 最近四笔履约订单</b><small>订单系统　${r.cid} / ${r.sku}</small></div>
+ <div class="ruleView"><b>${r.tag===tags[3]?'最近两单采购量下降 50%':'采购周期约 '+r.cycle+' 天'}</b><p>三次采购间隔为 ${gaps.join('、')} 天，距上次已 ${r.gap} 天。${late>0?'超出常规周期 '+late+' 天。':'距常规补货日还有 '+(-late)+' 天。'}${r.tag===tags[3]?'用量减少的原因还需客户确认。':''}</p></div>
+ <table><thead><tr><th>订单号</th><th>采购日期</th><th>数量</th><th>箱价</th><th>金额</th></tr></thead><tbody>${r.dates.map((d,j)=>`<tr><td>${r.cid}-${j+1}</td><td>${d}</td><td>${r.qty[j]} 箱</td><td>${money(r.old)}</td><td>${money(r.qty[j]*r.old)}</td></tr>`).join('')}</tbody></table>
+ <div class="traceHint">周期取相邻采购日间隔的中位数。超期只提示需要核实，不能直接认定缺货。</div>`;
+}
+function sourceView(){
+ const r=data[proofIndex],m=logs[proofIndex];
+ const records=proofTab===0?orderView(r):proofTab===1?
+ `<div class="subhead"><b>客户信号与沟通记录</b><small>门店 ${r.cid}</small></div><div class="ruleView"><b>${r.tag===tags[1]?'客户询价记录':r.tag===tags[3]?'订单数量变化':'商城行为摘要'}</b><p>${r.event}</p>${r.tag===tags[1]?'<p>上次 '+money(r.old)+' / 箱，今日 '+money(r.p)+' / 箱，符合客户的询价条件。</p>':''}</div>
+ <div class="sourceRow"><b>11 月 20 日 · 跟进备忘</b><p>询价时先确认箱规，报价前再核库存。</p></div>
+ ${m?`<div class="sourceRow"><b>今日 ${channels[m.channel]}反馈 · 09:18</b><p>${safe(m.note)}</p><p>${summary(m)}</p></div>`:''}
+ <div class="traceHint">浏览与加购仅作为需求线索。没有客户原话时，保留行为摘要。</div>`:proofTab===2?
+ `<div class="subhead"><b>${r.item} · ${r.sku}</b><small>菏泽仓 / 09:00 快照</small></div>
+ <div class="ruleView"><b>今日 ${money(r.p)} / 箱${r.old>r.p?'，比上次低 '+(r.old-r.p)+' 元':'，与上次持平'}</b><p>${r.spec} / 箱，参考货值 ${r.q} 箱 × ${money(r.p)} = ${money(r.q*r.p)}。</p></div>
+ ${[['商品档案',r.sku+' · '+r.item+' · '+r.spec+' / 箱'],['价格快照','上次履约价 '+money(r.old)+' / 箱，本次示例价 '+money(r.p)+' / 箱'],['库存快照','菏泽仓当前可售 '+r.stock+' 箱，上次采购 '+r.q+' 箱'],['线路时刻表',r.area+'线 '+r.time+' 截单，送达时刻需另行确认']].map(([l,t])=>`<div class="sourceRow"><b>${l}</b><p>${t}</p></div>`).join('')}`:docView(r);
+ return records;
+}
+function showProof(index,tab,rank=false){
+ proofIndex=index;proofTab=tab;fromRank=rank;topic=0;
+ const r=data[index],m=logs[index];
+ const body=`<div class="proofName"><h2>${r.name} ${tag(r)}</h2><span>${r.item} · ${r.spec} / 箱</span></div>
+ ${m?`<div class="proofDone">今日已跟进 · ${results[m.type]}，${summary(m)}。以下为早班推荐留档。</div>`:''}
+ <div class="proofTabs"></div><div id="proofContent"></div>`;
+ proofPanel('查看证据','BookOpen',body,btn('toRank',rank?'返回排序依据':'查看排序依据','outline','ListFilter')+btn('toDesk',index===sel?'返回客户详情':'打开客户详情','primary','Store'),'业务快照与知识原文均为模拟数据，未连接真实模型。');
+ paintSource();
+}
+function paintSource(){
+ $('.proofTabs').innerHTML=['采购记录','客户信号','供货与价格','知识引用 · RAG'].map((t,j)=>btn('src'+j,t,j===proofTab?'activeTab':'',['ClipboardList','MessageSquareQuote','Truck','BookOpen'][j])).join('');
+ $('#proofContent').innerHTML=sourceView();
+ D.scrollTop=0;
+}
+function seeCustomer(idx){
+ if(D.open)D.close();
+ page=0;sel=idx;filter=done[idx]?1:0;q='';mobile=matchMedia('(max-width:800px)').matches;variant=0;refresh();
+ if(!mobile)$('#list .active')?.scrollIntoView({block:'nearest'});
+}
+D.addEventListener('change',e=>{
+ if(!['base','peer'].includes(e.target.id))return;
+ const idx=+e.target.value;
+ if(e.target.id==='base'){if(idx===other)other=primary;primary=idx;checkMode=0}
+ else other=idx;
+ renderRank();
+});
+function proofAction(a,n){
+ if(a==='rankEvidence'){showProof(primary,tabFor(data[primary],0),true);return true}
+ if(a==='toDesk'){if(proofIndex===sel&&(!matchMedia('(max-width:800px)').matches||mobile))D.close();else seeCustomer(proofIndex);return true}
+ if(a==='toRank'){if(fromRank)renderRank();else revealRank(proofIndex);return true}
+ if(a==='rankHere'){revealRank(sel);return true}
+ if(a==='knowledge'){showProof(sel,3);return true}
+ if(/^review\d$/.test(a)){seeCustomer(n);return true}
+ if(/^fact\d$/.test(a)){showProof(sel,tabFor(data[sel],n));return true}
+ if(/^trace\d$/.test(a)){checkMode=n;trace();return true}
+ if(/^src\d$/.test(a)){proofTab=n;paintSource();return true}
+ if(/^topic\d$/.test(a)){topic=n;paintSource();return true}
+ if(/^cite\d$/.test(a)){
+  const doc=D.querySelectorAll('.doc')[n];doc.open=true;
+  D.querySelectorAll('.doc').forEach(d=>d.classList.toggle('citedDoc',d===doc));
+  doc.scrollIntoView({block:'center'});return true
+ }
+ return false;
 }
 
 
@@ -728,24 +1343,60 @@ function modal(t,b,foot=''){D.className='';D.removeAttribute('aria-labelledby');
 function info(a){
 let r=data[sel],para=rows=>rows.map(([a,b])=>'<div class="para"><b>'+a+'</b><p>'+b+'</p></div>').join('');
 switch(a){
-case'guide':return modal('三分钟体验',para([['1　决定今天先联系谁','选中一位客户，检查采购间隔、近期动向、线路和价格。点击「查看证据」核对订单。'],['2　演练一次客户反馈','从老街坊的「客户档案」进入「记录跟进」，确认暂不补货、库存可用 3 天。修改回访时间，保存后去已跟进查看计划。'],['3　换条件，看决策','在「策略推演」切换缺货或错过班车，再到「收益测算」改变试点成交率。'],['原型说明','使用虚构数据、预设推荐和话术。模拟语音只填入示例文字，字段用本地规则提取。不会调用麦克风、外呼或发送提醒，重置或刷新即可重新体验。']]),btn('close','开始体验','primary'));
+case'guide':return modal('三分钟体验',para([['1　决定今天先联系谁','点「排序依据」比较两家门店，切换新订单或缺货查看 Agent 模拟回放。点「查看证据」核对订单，在「知识引用」里查看建议和引用原文。'],['2　演练一次客户反馈','从老街坊的「客户档案」进入「记录跟进」，确认暂不补货、库存可用 3 天。修改回访时间，保存后去「跟进计划」搜索 C01，核对回访安排和关联订单。'],['3　换条件，看决策','从右上角切换「管理视角」，在「策略推演」中改变名额，查看递补门店。到「收益测算」切换乐观情境，检查回本门槛。'],['原型说明','使用虚构数据、预设推荐和话术。模拟语音只填入示例文字，字段用本地规则提取。不会调用麦克风、外呼或发送提醒，重置或刷新即可重新体验。']]),btn('close','开始体验','primary'));
 case'reset':return modal('重置演示？','<p>清空本次跟进、筛选和测算输入，恢复初始样本。</p>',btn('close','取消','outline')+btn('confirm','重置','primary'));
 case'value':return modal('待跟进货值','<p>待跟进门店上次采购箱数 × 对应商品今日箱价，逐店相加。仅用于估算本轮涉及的商品价值，不等于预期收入。</p>');
-case'sort':case'logic':return modal('推荐依据与 AI 分工',para([['找出商机','从每家门店每个商品的补货间隔、询价、加购和异常降频中筛选候选。'],['检查能不能卖','以库存、线路、触达意愿和最新订单为准。刚下单就不再催单，缺货就先确认替代需求。'],['决定先联系谁','先看可赶上的班次，再考虑需求证据和机会价值。本页为预设顺序，序号表示优先级，不代表成交概率。'],['为什么第一名不是货值最高的店？','老街坊的车先截单，补货逾期且主动浏览。鑫源货值更高，但仍需确认询价是否有效。排名是有待验证的业务判断。'],['AI 能做什么','提取跟进原话中的数量、时间和限制，引用订单与报价生成建议。价格、库存和联系权限由业务系统校验。此处使用预写示例。']]));
+case'sort':return revealRank(sel);
+case'logic':return modal('策略说明',para([['原始名单','按早班样本的截单时间排序，取前 N 家。N 为销售本轮可联系的门店数。'],['核验后名单','核对最新订单、库存、客户反馈和模拟时点。排除已下单、原品缺货、暂不补货或已截单门店，再按原顺序递补。'],['如何比较','风险联系只统计原始名单内被移出的门店。可联系货值为可执行门店的上次数量乘示例箱价之和。差额来自递补门店。'],['使用边界','这里独立回放虚构样本，不改动销售的真实安排。判断策略是否带来成交增量，请另行开展对照试点。']]));
 case'profile':return profile(r);
-case'evidence':return modal(('推荐证据')+' · '+r.name,'<p>'+r.kind+' · '+r.area+' · '+r.surname+'老板　'+r.cid+'</p><b>同款采购记录　/　'+r.item+'</b><table><thead><tr><th>履约订单</th><th>箱数</th><th>箱价</th><th>金额</th></tr></thead><tbody>'+r.dates.map((x,j)=>'<tr><td>'+x+'</td><td>'+r.qty[j]+'</td><td>'+money(r.old)+'</td><td>'+money(r.qty[j]*r.old)+'</td></tr>').join('')+'</tbody></table>'+para([['订单系统 · 过去 4 单','三个采购间隔均为 '+r.cycle+' 天。上次采购后已过 '+r.gap+' 天。'],['商城及跟进记录',r.event],['仓储与配送 · 09:00 快照',r.sku+' · 可售 '+r.stock+' 箱 · '+money(r.p)+'/箱 · '+r.time+' 截单'],...(done[sel]?[['今日反馈',results[done[sel]-1]+'，'+summary(logs[sel])+'。'+reminderSummary(logs[sel])]]:[])]));
+case'evidence':return showProof(sel,tabFor(r,0));
 case'feedback':return follow();
 case'ab':return modal('如何验证增收',para([['确定口径','固定每组入池资格、观察期和可用工时，按全部入组门店统计，保留自然下单和未触达门店。'],['比较两组','按销售团队或片区随机分组，平衡历史业绩与客群。对照组沿用现行策略，试点组使用新策略。'],['看增量和代价','比较每销售工作日净收入、贡献毛利与区间，同时跟踪投诉、退款和履约。模拟测算本身无法说明因果。']]));
 }}
+
+function resetModel(){scene=5;capacity4=4;shift4='09:00';onlyDiff=false}
+function action4(a){
+ if(/^mode[01]$/.test(a)){
+  if(isManager()!==(a==='mode1')){page=a==='mode1'?1:0;mobile=false;refresh()}
+ }else if(/^case[0-5]$/.test(a)){scene=+a.slice(-1);shift4=scene===3?'10:45':'09:00';render()}
+ else if(a==='diff4'){onlyDiff=!onlyDiff;render()}
+ else if(a==='restore4'){resetModel();render()}
+ else if(a==='exportStrategy')strategyExport();
+ else if(a==='exportROI')exportSheet('收益测算',roiSheet);
+ else if(a.startsWith('rate4-')||a.startsWith('preset')){$('#v2').value=a.startsWith('preset')?[21,23,25][+a.slice(-1)]:+a.slice(6);compute()}
+ else if(a==='source4')planSources();
+ else if(a==='downloadPlan')planExport();
+ else if(a==='clearPlanQuery'){pf.query=$('#planQuery').value='';replan();$('#planQuery').focus()}
+ else if(a==='orderPlan'){pf.sort=pf.sort==='asc'?'desc':'asc';replan()}
+ else if(a==='resetPlan'){pf=newFilter();render()}
+ else if(a.startsWith('state4-')){pf.state=planStates[+a.slice(-1)][0];replan()}
+ else if(a.startsWith('record4-'))planRecord(+a.slice(8));
+ else if(a.startsWith('act4-')){
+   sel=+a.slice(-1);variant=0;filter=done[sel]?1:0;q='';follow();
+   if(!logs[sel])D.querySelector('[data-act="channel'+db4.tasks.find(t=>!t.archived&&t.cid===data[sel].cid).channel+'"]').click()
+ }
+ else return false;
+ return true;
+}
+document.addEventListener('change',e=>{
+ const {id,value}=e.target,filterKey={planKind:'kind',planChannel:'channel',since:'from',until:'until'}[id];
+ if(id==='shift4'){shift4=value;if(scene===3&&shift4<'10:30')scene=0;render()}
+ else if(id==='capacity4'){capacity4=+value;render()}
+ else if(filterKey){pf[filterKey]=value;replan()}
+});
+document.addEventListener('input',e=>{if(e.target.id==='planQuery'){pf.query=e.target.value;replan()}});
+
+
 function refresh(){render();window.scrollTo(0,0)}
 function jump(){filter=0;q='';sel=available()[0]??-1;variant=0;mobile=false;if(sel<0)filter=1;refresh()}
 document.addEventListener('click',async e=>{
-let a=e.target.closest('button')?.dataset.act;if(!a)return;
+let a=e.target.closest('button')?.dataset.act||e.target.closest('.fact')?.querySelector('button')?.dataset.act;if(!a)return;
 let n=Number(a.slice(-1));
+if(action4(a)||proofAction(a,n))return;
 if(a.startsWith('page')){page=n;mobile=false;return refresh()}
 if(a.startsWith('filter')){filter=n;sel=-1;variant=0;list();return detail()}
 if(a.startsWith('pick')){sel=n;variant=0;list();detail();if(matchMedia('(max-width:800px)').matches){mobile=true;$('main').classList.add('viewing');window.scrollTo(0,0)}return}
-if(a.startsWith('case')){scene=n;return render()}
+
 if(a.startsWith('outcome'))return changeResult(n);
 if(a.startsWith('channel')){draft.channel=n;D.querySelectorAll('.options button').forEach((b,k)=>{b.classList.toggle('active',n===k);b.setAttribute('aria-pressed',String(n===k))});return}
 if(a==='expandHistory'){expanded=!expanded;D.querySelector('.recent').innerHTML=timeline(data[sel]);D.querySelector('.recent').scrollIntoView({block:'nearest'});return}
@@ -756,17 +1407,17 @@ case'all':filter=2;
 case'clear':q='';list();return detail();
 case'back':mobile=false;return refresh();
 case'close':return D.close();
-case'confirm':D.close();page=scene=0;done={};logs={};inputs=[500,20,23,1400,8,2200];jump();return toast('演示已重置');
+case'confirm':D.close();page=0;resetModel();pf=newFilter();done={};logs={};inputs=[500,20,23,1400,8,2200];jump();return toast('演示已重置');
 case'switch':variant=1-variant;return detail();
 case'copy':try{await navigator.clipboard.writeText($('#quote').textContent);toast('开场白已复制')}catch{const s=window.getSelection();s.selectAllChildren($('#quote'));toast('已选中话术，请手动复制')}return;
 case'save':return saveFeedback();
 case'next':if(Object.keys(done).length===8)return toast('本轮跟进已完成');return jump();
-case'scene':page=1;scene=0;mobile=false;return refresh();
+
 case'defaults':inputs=[500,20,23,1400,8,2200];return render();
 default:info(a)
 }})
 document.addEventListener('input',e=>{if(e.target.id==='query'){q=e.target.value;list();detail()}else if(page===2)compute()});
-render();
+render();loadReference();
 </script><!-- Logo reference https://xdwvip.com/_nuxt/img/logo.ae2980b.jpg  |  ISC License
 
 Copyright (c) 2026 Lucide Icons and Contributors
