@@ -1,0 +1,813 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>新冻网 · 智能销售工作台 | 交互原型</title><style>*{box-sizing:border-box}body{margin:0;--g:#008459;--ink:#172e30;--mut:#637477;--line:#e5ebea;--mint:#e4f7ef;color:var(--ink);background:#f3f6f6;font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}button,input{font:inherit;color:inherit}button{display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;white-space:nowrap;background:none;border:0;font-size:14px;padding:0;transition:.16s}button:hover{color:var(--g);background:#eff8f4}button:focus-visible,input:focus-visible{outline:2px solid #12ad83;outline-offset:1px}button[hidden]{display:none}svg{flex-shrink:0;vertical-align:middle}h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:-.7px}h2{font-size:19px}h3{font-size:17px;display:flex;gap:8px;align-items:center}h3 svg{color:#069c6a}b,strong,h1,h2,h3{font-weight:600}small,label{font-size:14px;color:var(--mut)}em{font-style:normal}.row,.top,.brand,.tools,nav,.pair,.ident,.rail,.greet,.stats,.fact,.product,.productmain,.result,.end,.condition,.field{display:flex;align-items:center}.row,.rail,.product,.field{justify-content:space-between;gap:8px}.frame{max-width:1328px;margin:auto;width:93%}header{background:white;border-bottom:1px solid var(--line)}.top{height:70px;gap:6%}.brand{font-size:23px;font-weight:800;letter-spacing:-.7px;white-space:nowrap}.brand img{width:36px;height:36px;margin-right:9px;border-radius:10px}.brand span{font-size:16px;color:#405357;letter-spacing:0;font-weight:500;border-left:1px solid #d3dddc;line-height:20px;padding-left:14px;margin-left:15px}nav{gap:32px;height:100%}nav button{height:100%;font-size:16px;color:#536368;font-weight:500;position:relative;gap:8px}nav .current{color:var(--g);font-weight:650}nav .current:after{content:"";border-bottom:3px solid #05a66d;position:absolute;bottom:0;left:0;right:0}nav button:hover{background:none}.tools{gap:14px;margin-left:auto}.sample{color:#597271;font-size:13px;border-radius:5px;padding:3px 8px;background:#f1f5f4;white-space:nowrap}.light,.micro,.text{color:#526768;padding:5px;border-radius:6px}.micro{padding:2px}.micro svg,.text svg{width:16px;height:16px}.avatar{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#d9f4e7;color:var(--g);font-size:15px}.hero{border-radius:18px;background:linear-gradient(110deg,#f2fdf5 0%,#e1f9ed 52%,#d7f7eb 100%);position:relative;margin:23px 0 20px;padding:20px 32px 22px;isolation:isolate;overflow:hidden;border:1px solid #d3eee0}.art{position:absolute;right:0;top:0;bottom:0;width:45%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 26%)}.art svg{width:100%;height:100%;object-fit:cover}.greet{gap:20px}.greet span,.rail span{display:flex;align-items:center;gap:5px;color:#536f68;font-size:14px}.stats{margin-top:17px}.stats>div{padding:0 clamp(25px,3.5vw,56px);position:relative}.stats>div+div:before{content:"";position:absolute;left:0;top:10px;height:37px;width:1px;background:#c6e2d6}.stats>div:first-child{padding-left:0}.stats label{display:flex;align-items:center;gap:4px;height:22px;color:#476259}.stats strong{display:inline-block;font-size:30px;letter-spacing:-.8px;line-height:1.2;margin-top:4px}.stats div:nth-child(3) strong{color:var(--g)}.stats small{margin-left:6px}.work{display:grid;grid-template-columns:31.6% minmax(0,1fr);gap:20px}aside,article,.panel{background:white;border-radius:16px;border:1px solid var(--line);box-shadow:0 3px 6px #293b3703}aside{padding:19px 0 10px;display:flex;flex-direction:column;height:100%;position:relative}aside>.row{padding:0 21px}aside>.row button{font-size:13px}.search{margin:13px 20px 10px;border:1px solid #e0e8e6;border-radius:8px;color:#778989;display:flex;align-items:center;padding:0 11px;gap:7px;background:#fafcfb}.search input{width:100%;min-width:0;height:36px;border:none;background:none;font-size:14px;outline:none}.search:focus-within{border-color:#00a371}#filters{margin:0 20px;display:flex;border-bottom:1px solid var(--line);gap:24px}#filters button{padding:5px 0 10px;color:#637578;border-bottom:2px solid transparent}#filters .on{color:var(--g);border-color:#049c6d;font-weight:600}#list{position:absolute;top:164px;bottom:9px;overflow:auto;width:100%;scrollbar-width:thin;padding:0 11px;scrollbar-color:#d9e4e0 transparent}.pick{width:100%;padding:15px 11px;gap:11px;text-align:left;border:1px solid transparent;border-radius:10px;white-space:normal}.pick+.pick{margin-top:3px}.pick>div{flex:1}.pick b{font-size:16px}.pick em{font-size:15px;align-self:flex-start;font-weight:600;color:#80908e;line-height:26px}.pick:nth-child(-n+3) em{color:#079d69}.pick.active{border-color:#68cda7;background:#eefbf5;color:var(--ink)}.sub{font-size:13px;color:#6c7d7e;margin-top:7px}.sub strong{font-size:14px;color:#405655}.tag{display:inline-flex;padding:2px 8px;font-size:12px;line-height:1.6;border-radius:5px;white-space:nowrap;font-weight:500;color:#008554;background:#d9f6e7;vertical-align:middle}.t1{background:#fff1db;color:#a85d09}.t2{background:#e9f1ff;color:#2e65aa}.t3{background:#ffebed;color:#b94d5c}.finished{color:#526768;background:#edf1f1}article{padding:23px 28px 13px;min-height:545px}.customer{padding-bottom:19px;border-bottom:1px solid var(--line)}.customer h2{font-size:22px}.customer p{font-size:14px;color:var(--mut);margin-top:3px}.customer .tag{margin-left:10px;font-size:13px}.shop,.box{display:grid;place-items:center;width:50px;height:50px;background:#e2f7ee;color:#009760;border-radius:14px;flex-shrink:0}.box{background:#e4f0f2;color:#467a81;border-radius:10px}.ident,.productmain{gap:13px}.pair,.end{gap:10px}.primary,.outline{border-radius:8px;font-weight:550;padding:10px 16px;min-height:40px;line-height:1.35}.primary{color:white;background:#009961;box-shadow:0 2px 4px #00945c14}.primary:hover{background:#007f52;color:white}.outline{border:1px solid #d7e1df;color:#364b4b}.reason{padding:17px 0 18px}.reason .text,.rail button,.talk .text,.panel .text{color:var(--g)}.fact{margin-top:11px;gap:16px;font-size:15px;color:#35484b}.fact span{display:inline-flex;align-items:center;gap:7px;width:118px;color:#5c7375;font-size:14px;flex-shrink:0}.fact svg{color:#779795}.product{padding:16px 19px;background:#f6f8f9;border:1px solid #eef1f2;border-radius:12px}.product small{display:block;margin-bottom:2px;font-size:13px}.productmain small{margin-top:3px;margin-bottom:0}.product em{font-size:12px;background:#e2f6eb;color:#008659;padding:2px 5px;border-radius:5px;margin-left:6px}.product>div:last-child b{font-size:19px}.talk,.archived{margin-top:18px;background:linear-gradient(105deg,#ebfaf3,#f4fbf8);padding:14px 19px 16px;border-radius:12px;border:1px solid #def2e9}.talk p{margin-top:6px;font-size:16px;line-height:1.8;color:#23433b}.rail{padding:12px 0 0}.rail span{font-size:13px;color:#667a78}.back{display:none}.result,.plan{background:#e9f8f1;color:#046948;padding:12px;border-radius:8px;font-size:14px;gap:8px;margin-top:12px}.empty{text-align:center;padding:65px 8px;color:#78908a}.empty button{display:block;margin:12px auto}footer{text-align:center;color:#687e7c;font-size:13px;margin:19px auto 24px;padding:0 16px}.heading{margin:30px 0 18px}.heading p,.panel p,dialog p{color:#586d6f;line-height:1.8;margin-top:7px}.panel{padding:30px}.scenario{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.scenario button,.choice{padding:12px 16px;border:1px solid var(--line);border-radius:9px;font-size:15px}.selected,.chosen{background:var(--mint);color:var(--g);border-color:#37bd87!important}.condition{padding:13px 16px;gap:10px;border-radius:8px;background:#f5f8f8}.compare,.calculator{display:grid;grid-template-columns:1fr 1fr;gap:22px}.compare{margin:20px 0}.compare section,.out{border:1px solid var(--line);padding:26px;border-radius:14px}.compare section:last-child,.out{background:#ebfaf2;border-color:#d1f0e1}.compare section:last-child label,.out strong{color:var(--g)}.compare h2{margin:14px 0}.compare b{display:block;margin-top:16px}.calculator{gap:6%}.field{font-size:16px;margin-top:16px}.field input{width:34%;padding:9px;border-radius:8px;border:1px solid #d5e2df;background:white;text-align:right;color:var(--ink)}.out strong{display:block;font-size:clamp(26px,3vw,40px);overflow-wrap:anywhere}.out .row{margin:12px 0}.out p{font-size:14px;margin-top:20px}.bars{margin:20px 0;padding:16px 0;border-block:1px solid #cfe7df}.bars div{display:flex;gap:12px;align-items:center;padding:7px 0;font-size:14px}.bars span{flex:1;background:#d6efe3;border-radius:6px;overflow:hidden}.bars i{background:#05ae74;height:10px;display:block;border-radius:6px}.bars div:first-child i{background:#85a69c}
+dialog{border:0;border-radius:16px;width:min(510px,93%);padding:24px;color:inherit;box-shadow:0 24px 90px #12362c26}dialog::backdrop{background:#0d292964;backdrop-filter:blur(3px)}dialog>.row{margin-bottom:15px}dialog p{font-size:15px;margin:6px 0 16px}.para{margin:17px 0 0}.para:last-child p{margin-bottom:0}.end{justify-content:flex-end;margin-top:18px}.choice{width:100%;margin:4px 0;justify-content:flex-start;gap:12px}.choice:not(.chosen) svg{opacity:.23}table{border-collapse:collapse;width:100%;margin-top:10px;text-align:left;font-size:14px}th,td{padding:8px 4px;border-bottom:1px solid var(--line)}th{background:#f5f8f8;font-weight:500}#toast{position:fixed;left:50%;bottom:32px;transform:translateX(-50%);padding:12px 18px;background:#183d36;color:white;opacity:0;pointer-events:none;border-radius:10px;transition:opacity .25s;font-size:14px;width:max-content;max-width:95%}#toast.on{opacity:1}
+@media(max-width:1150px){.frame{width:96%}.top{gap:3%}nav{gap:20px}.tools{gap:7px}.work{grid-template-columns:33% 1fr;gap:14px}.hero{margin:14px 0;padding:17px 24px}.stats>div{padding:0 23px}.art{width:41%}.art svg{height:auto;position:absolute;bottom:0}.pick{gap:6px;padding:14px 7px}.pick b{font-size:15px}.pick .sub{font-size:12px}.tag{padding-inline:5px}article{padding:20px 19px 13px}.product{padding:14px 11px}.shop,.box{width:43px;height:43px}.primary,.outline{padding:9px 11px}.customer h2{font-size:20px}}
+@media(min-width:801px) and (max-width:990px){.brand span,.shop,.box,.avatar,.tools .sample,.pick em,.outline svg{display:none}.stats>div{padding:0 16px}.art{width:37%}.customer .tag{display:none}.sub strong{font-size:12px}.pick{padding:13px 3px}#list{padding:0 6px}.product small{font-size:12px}.product em{display:block;margin:0}.product b{font-size:14px}.fact{gap:7px}.fact span{width:105px}.fact div{flex:1}.pair{gap:6px}.calculator{gap:15px}}
+@media(max-width:800px){.frame{width:94%}.top{flex-wrap:wrap;height:auto;padding-top:12px;gap:9px}.brand{font-size:20px}.brand img{width:30px;height:30px;margin-right:6px;border-radius:8px}.brand span{font-size:14px;padding-left:8px;margin-left:8px}.tools{gap:3px}.avatar{display:none}.tools .light{font-size:13px}.sample{font-size:12px;padding:2px 5px}nav{width:100%;height:40px;order:4;justify-content:space-around;gap:0}nav button{font-size:15px;gap:5px}nav svg{width:16px}.hero{padding:14px 16px 15px;margin:13px 0;border-radius:13px}.art{width:44%;height:70px;top:-1px;mask-image:linear-gradient(90deg,transparent,#000 26%)}.art svg{height:100%;width:100%}.greet{gap:3px 10px;flex-wrap:wrap;width:65%}h1{font-size:21px}.greet h1{width:100%}.greet span{font-size:12px;gap:2px}.greet svg{width:13px}.stats{margin-top:13px;justify-content:space-between}.stats>div{padding:0}.stats strong{font-size:21px}.stats small{font-size:12px;margin-left:2px}.stats label{font-size:12px;gap:0}.micro svg{width:14px}.stats>div+div:before{display:none}.work{display:block}aside{height:auto;padding:14px 0 7px}aside>.row{padding:0 16px}.search{margin:9px 14px}#filters{margin:0 15px}#list{position:static;padding:7px 8px}.pick{padding:13px;gap:12px}.pick b{font-size:16px}.pick .sub{font-size:13px}.pick .tag{padding-inline:8px}article{display:none}.viewing .hero,.viewing aside{display:none}.viewing article{margin-top:12px;display:block;padding:12px 15px}.back{display:flex;margin:0 0 12px -6px}.customer{align-items:flex-start;flex-direction:column;padding-bottom:13px}.customer .pair{width:100%;margin-top:6px}.customer .pair button{flex:1}.fact{align-items:flex-start;gap:10px;font-size:14px}.fact span{width:104px;gap:4px}.fact div{flex:1}.product{flex-wrap:wrap;gap:12px;padding:13px 14px}.productmain{width:100%}.product em{display:none}.talk{padding:12px}.talk .pair{gap:1px}.talk p{font-size:15px}.rail{flex-wrap:wrap}.rail button{padding-left:0}.reason{padding:13px 0 15px}.heading{margin:20px 0 13px}.panel{padding:16px}.panel h2{font-size:17px}.scenario{gap:7px;margin:13px 0}.scenario button{font-size:14px;padding:8px}.compare,.calculator{grid-template-columns:1fr;gap:14px}.compare section,.out{padding:16px}.panel p,.heading p,.field,.condition,.compare b{font-size:14px}.field input{width:32%}.condition{padding:10px}dialog{padding:18px}footer{font-size:12px}.calculator .row{font-size:14px}.tools .sample{display:none}}
+@media(max-width:370px){.brand span,.greet span:last-child,.stats small,.customer .tag,.talk button svg{display:none}.stats strong{font-size:18px}.hero{padding:11px 8px}.pick{padding:10px 6px;gap:6px}.greet{width:60%}.customer h2{font-size:18px}}
+.trend{display:flex;justify-content:space-around;align-items:end;margin:12px 0 21px;padding:16px 10px 10px;border-radius:10px;background:#f3faf7}.trend>div{font-size:14px;text-align:center}.trend i{display:block;margin:5px auto;width:30px;background:#91dcc0;border-radius:5px 5px 0 0}.trend div:last-child i{background:#06a871}.art svg{display:block}
+@media(max-width:800px){.tools .sample{display:block}.pick:after{content:"";flex-shrink:0;width:6px;height:6px;border-top:1.5px solid #859f97;border-right:1.5px solid #859f97;transform:rotate(45deg);margin-right:3px}.pick.active{color:var(--ink)}.pick{gap:9px}.art{top:0}.art svg{height:auto;top:0}.hero .art{mask-image:linear-gradient(to bottom,black 65%,transparent),linear-gradient(90deg,transparent,#000 32%);mask-composite:intersect}}
+@media(max-width:540px){.brand span{display:none}.art svg{height:auto;top:auto;bottom:0}}@media(max-width:360px){.tools .sample{font-size:12px}.tools .light svg{display:none}.tools .light:last-of-type svg{display:inline-block}.pick .tag{padding-inline:4px}}
+@media(max-width:390px){.stats label{font-size:12px}.hero{padding-inline:10px}.stats{gap:4px}.stats label{letter-spacing:-.4px}}
+/* Match the customer's trigger, supporting figures and sales question. */
+.t0,[data-tone="0"]{--tone:#00794e;--tint:#dcf6e9}
+.t1,[data-tone="1"]{--tone:#a46400;--tint:#fff1cc}
+.t2,[data-tone="2"]{--tone:#245fab;--tint:#e6f0ff}
+.t3,[data-tone="3"]{--tone:#be3548;--tint:#ffeaed}
+.tag:not(.finished){color:var(--tone);background:var(--tint)}
+#detail .signal,.fact.trigger>span,.fact.trigger svg,.reason h3 svg,.talk h3 svg{color:var(--tone);font-weight:600}
+#detail .signal{font-weight:650}
+.talk{background:color-mix(in srgb,var(--tint) 44%,white);border-color:color-mix(in srgb,var(--tone) 14%,white)}
+.product em{color:#546769;background:#e8edee}
+[data-tone="1"] .product em{color:var(--tone);background:var(--tint);font-weight:600}
+[data-tone="1"] .product .price b,[data-tone="2"] .productmain b,[data-tone="3"] .product .last b{color:var(--tone)}
+@media(max-width:800px){[data-tone="1"] .product em{display:block;margin:2px 0 0;width:max-content}.product{align-items:flex-start}.productmain{align-items:center}}
+dialog.crm{font:16px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#172f31;--gr:#00825a;--edge:#e2eae8;--mut:#647a79;font-variant-numeric:tabular-nums}
+dialog.crm *{box-sizing:border-box}
+dialog.crm .bg{position:fixed;inset:0;display:grid;place-items:center;background:#11332f52;backdrop-filter:blur(4px);z-index:999999}
+dialog.crm .modal{border-radius:19px;background:white;box-shadow:0 24px 76px #092c2740;overflow:hidden;width:944px}
+dialog.crm svg{flex-shrink:0}
+dialog.crm h1,dialog.crm h2,dialog.crm h3{margin:0;font-weight:650}
+dialog.crm h1,dialog.crm h2,dialog.crm h3,dialog.crm .row,dialog.crm .between,dialog.crm .link,dialog.crm .options,dialog.crm .option,dialog.crm .options span,dialog.crm button,dialog.crm .date{display:flex;align-items:center;gap:9px}
+dialog.crm h1{font-size:25px;gap:12px}
+dialog.crm h2{font-size:20px}
+dialog.crm h3{font-size:17px;gap:7px}
+dialog.crm b{font-weight:600}
+dialog.crm .title{height:65px;padding:0 29px;border-bottom:1px solid var(--edge)}
+dialog.crm .title>svg{color:var(--mut)}
+dialog.crm h2 svg,dialog.crm h3 svg,dialog.crm .green,dialog.crm .link{color:var(--gr)}
+dialog.crm .between{justify-content:space-between}
+dialog.crm .store{position:relative;display:flex;justify-content:space-between;align-items:center;padding:0 30px;height:111px;background:linear-gradient(105deg,#effbf6,#e8f9f0 58%,#d6f5e8)}
+dialog.crm .store>svg{margin-top:8px}
+dialog.crm .meta{font-size:14px;color:#45635d;gap:6px;margin-top:9px}
+dialog.crm .split{height:13px;width:1px;background:#c6d7d1;margin:0 8px}
+dialog.crm .id{color:#6b817e;font-size:14px;font-weight:400}
+dialog.crm .pill{display:inline-block;vertical-align:middle;font-size:13px;font-weight:550;padding:3px 9px;border-radius:6px;background:#d4f4e4;color:#00774e}
+dialog.crm .inside{padding:0 29px 22px}
+dialog.crm .kpis{display:grid;grid-template-columns:1fr .95fr 1fr 1fr;padding:22px 0}
+dialog.crm .kpis>div{padding:0 0 0 30px;border-left:1px solid var(--edge);line-height:1.22}
+dialog.crm .kpis>div:first-child{padding-left:3px;border:none}
+dialog.crm .kpis .mut{margin-bottom:6px}
+dialog.crm .kpis strong{font-size:27px;font-weight:630;letter-spacing:-.6px}
+dialog.crm .kpis .pill{margin-left:10px;vertical-align:4px}
+dialog.crm .mut,dialog.crm .muted{color:var(--mut);font-size:14px}
+dialog.crm .twocol{display:grid;grid-template-columns:1.36fr 1fr;gap:16px}
+dialog.crm section{padding:18px 20px;border:1px solid var(--edge);border-radius:13px}
+dialog.crm .chart{display:block;margin-top:4px}
+dialog.crm .chartnote{display:flex;align-items:center;gap:8px;background:#eefaf4;padding:9px 13px;font-size:14px;margin-top:7px;border-radius:7px;color:#295344}
+dialog.crm .chartnote svg,dialog.crm .chartnote .green{color:#00855d;font-weight:600}
+dialog.crm .facts{display:grid;gap:13px;margin-top:18px}
+dialog.crm .facts>div{display:grid;grid-template-columns:100px auto;align-items:center;font-size:15px}
+dialog.crm .facts b{font-weight:500}
+dialog.crm .facts .green{margin-left:9px;font-size:14px}
+dialog.crm .recent{margin-top:16px;padding-bottom:15px}
+dialog.crm .link{font-size:14px;gap:4px;font-weight:500}
+dialog.crm .event{display:grid;grid-template-columns:123px 32px 87px 1fr;align-items:center;min-height:35px;font-size:15px;color:#415757}
+dialog.crm .event b{color:#283f40;font-size:14px}
+dialog.crm .recent .between{margin-bottom:10px}
+dialog.crm .ev{display:grid;width:24px;height:24px;place-items:center;color:#2774b7;background:#eaf4ff;border-radius:8px}
+dialog.crm .e1{background:#e0f7ee;color:#00875c}
+dialog.crm .e2{background:#f0f2f5;color:#53676e}
+dialog.crm .bottom{padding:17px 29px;border-top:1px solid var(--edge);background:#fafcfb}
+dialog.crm .bottom .row{gap:12px}
+dialog.crm .sq{height:38px;width:38px;display:grid;place-items:center;background:#e1f7ec;border-radius:10px;color:var(--gr)}
+dialog.crm .bottom b{font-size:15px}
+dialog.crm .bottom .mut{font-size:13px;margin-top:1px}
+dialog.crm .bottom svg{color:var(--gr)}
+dialog.crm button{height:43px;padding:0 23px;background:white;border:1px solid #d5e0de;border-radius:8px;font:inherit;font-size:15px;font-weight:600;color:#405656}
+dialog.crm button.primary{background:#009967;color:white;border-color:#009967}
+dialog.crm button.primary svg{color:white}
+dialog.crm .brief{height:101px}
+dialog.crm .brief h1{font-size:23px}
+dialog.crm .brief .meta{margin-top:8px}
+dialog.crm .smallproduct{border-left:1px solid #c2e2d5;padding:0 12px 0 24px;font-size:15px}
+dialog.crm .smallproduct div{font-size:14px;color:#59746d;margin-top:3px}
+dialog.crm .channel{padding:18px 0;border-bottom:1px solid var(--edge);font-size:15px}
+dialog.crm .channel>.row:first-child{gap:17px}
+dialog.crm .options{padding:3px;background:#f0f4f4;border-radius:8px;gap:2px}
+dialog.crm .options span{padding:6px 15px;font-size:14px;gap:6px;color:#586968}
+dialog.crm .options .active{background:#fff;color:var(--gr);font-weight:600;border-radius:6px;box-shadow:0 1px 5px #20443d1c}
+dialog.crm .cols{display:grid;align-items:start;grid-template-columns:1.27fr 1fr;gap:26px;margin-top:21px}
+dialog.crm .control{padding-top:2px}
+dialog.crm sup{color:#d1494c}
+dialog.crm .result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+dialog.crm .option{height:43px;padding-left:13px;border:1px solid #dae5e2;border-radius:8px;font-size:15px;gap:8px}
+dialog.crm .radio{width:16px;height:16px;border-radius:50%;border:1.5px solid #bcceca}
+dialog.crm .selected{background:#e9faf1;border-color:#0bad78;color:#007c51;font-weight:600}
+dialog.crm .note-title{margin:21px 0 11px}
+dialog.crm .input{border:1px solid #ccdad6;border-radius:10px;padding:12px 14px 10px;font-size:16px;line-height:1.88}
+dialog.crm .input .between{margin-top:19px}
+dialog.crm .input .mut{font-size:13px}
+dialog.crm mark{color:#007c53;background:#ddf7ec;margin:0 1px;border-radius:3px}
+dialog.crm .fields{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+dialog.crm .fields .f,dialog.crm .date{font-size:15px;border:1px solid #d8e3df;border-radius:8px;padding:9px 12px;background:white;line-height:22px}
+dialog.crm .fields svg,dialog.crm .date>svg{color:#61807a}
+dialog.crm .fields .mut{margin-bottom:5px}
+dialog.crm .next{background:linear-gradient(135deg,#f1faf6,#f8fbfa);border:1px solid #d6ebe1;padding:18px 19px 17px}
+dialog.crm .caption{font-size:14px;color:#38564f;font-weight:550;margin:16px 0 7px}
+dialog.crm .next>.row .date:first-child{flex:1}
+dialog.crm .date{gap:8px}
+dialog.crm .helper{margin:8px 0 0;color:#59756d;font-size:13px}
+dialog.crm .tasks{border-top:1px solid #dbeae4;margin-top:17px;padding-top:14px;font-size:15px}
+dialog.crm .task{font-size:14px;position:relative;margin:10px 0 0;padding-left:21px;line-height:1.48}
+dialog.crm .task b{font-weight:570;color:#126547}
+dialog.crm .task div{color:#4f6762;margin-top:2px}
+dialog.crm .task:before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;background:#13a573;border-radius:50%;border:2px solid #c4ecdb;box-sizing:border-box}
+dialog.crm .task:not(:last-child):after{content:"";width:1px;background:#b8e6ce;position:absolute;left:4px;top:17px;bottom:-14px}
+
+body:has(dialog[open]){overflow:hidden}
+dialog.crm{max-width:none;width:min(944px,96vw);padding:0;max-height:95vh;max-height:95dvh;overscroll-behavior:contain;scrollbar-width:thin;border-radius:18px;box-shadow:0 24px 76px #092c2740}
+dialog.crm::backdrop{background:#11332f52;backdrop-filter:blur(4px)}
+dialog.crm .title{position:sticky;top:0;background:white;z-index:2}
+dialog.crm .bottom{position:sticky;bottom:0;z-index:2;flex-wrap:wrap}
+dialog.crm .row{justify-content:flex-start}
+dialog.crm button:hover{background:#ebf7f0;color:#00754f}
+dialog.crm .primary:hover{background:#007d55;color:#fff}
+dialog.crm .link,dialog.crm .closeX,dialog.crm .options button{padding:4px;background:transparent;border:none;height:auto;font-size:14px}
+dialog.crm .link{color:#00825a;font-weight:500;gap:5px}
+dialog.crm .closeX{padding:8px;margin-right:-8px}
+dialog.crm .closeX svg{width:21px;height:21px}
+dialog.crm .timestamp{padding-right:14px;border-right:1px solid #dae5e0}
+dialog.crm .meta{flex-wrap:wrap;gap:5px 0}
+dialog.crm .meta span{display:flex;align-items:center;gap:6px}
+dialog.crm .meta span+span{margin-left:13px;border-left:1px solid #ceddd7;padding-left:13px}
+dialog.crm .event>span:last-child{overflow-wrap:anywhere}
+dialog.crm .saved{margin-top:15px;border-radius:8px;padding:12px 18px;background:#ebf9f1;color:#0c734e;font-size:14px;display:flex;gap:8px}
+dialog.crm .saved svg{margin-top:2px}
+dialog.crm .muted{font-size:14px}
+dialog.crm .fields select,dialog.crm .date,dialog.crm textarea{display:block;width:100%;min-width:0;font-family:inherit;color:inherit;max-width:100%}
+dialog.crm select{appearance:none;cursor:pointer;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23507068' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 9px center}
+dialog.crm .fields label{min-width:0;color:#203936}
+dialog.crm .fields .mut{display:block}
+dialog.crm .fields .f{padding-right:23px}
+dialog.crm .options button{font-weight:500;padding:6px 15px;gap:6px;color:#586968}
+dialog.crm .options button.active{background:#fff;color:var(--gr);font-weight:600;border-radius:6px;box-shadow:0 1px 5px #20443d1c}
+dialog.crm button.option{padding:0 10px 0 13px;justify-content:flex-start;font-weight:450}
+dialog.crm button.option.selected{font-weight:600;color:#007c51;background:#e9faf1;border-color:#0bad78}
+dialog.crm .radio{flex-shrink:0}
+dialog.crm #highlight{cursor:text;min-height:61px;white-space:pre-wrap;overflow-wrap:anywhere}
+dialog.crm [hidden]{display:none!important}
+dialog.crm textarea{font-size:16px;resize:vertical;line-height:1.6;padding:4px;border-radius:5px;border:1px solid #98cdb8}
+dialog.crm .input .between{margin-top:12px}
+dialog.crm .reminders{position:relative}
+dialog.crm .reminders svg{position:absolute;left:12px;top:13px;pointer-events:none}
+dialog.crm .reminders select{padding-left:36px}
+dialog.crm .datepair{display:grid;grid-template-columns:57% 1fr}
+dialog.crm .date{padding:8px 9px;height:43px;font-size:14px}
+dialog.crm .none{display:grid;justify-items:center;margin:20px 0;padding:24px 8px;gap:7px;color:#41675c;font-size:14px}
+dialog.crm .none b{font-size:18px}
+dialog.crm #crmError{color:#b03831;font-size:14px;flex-basis:100%}
+dialog.crm button:disabled{opacity:.5;cursor:not-allowed}
+dialog.crm :is(button,input,select,textarea,#highlight):focus-visible{outline:2px solid #1cab80;outline-offset:1px}
+dialog.crm .closeX:focus{outline:none}
+dialog.crm .fact,dialog.crm .control,dialog.crm section{min-width:0}
+dialog.crm .date::-webkit-calendar-picker-indicator{margin:0;padding:0;cursor:pointer}
+@media(max-height:825px) and (min-width:901px){
+dialog.crm .title{height:51px}
+dialog.crm .store{height:84px}
+dialog.crm .store>svg{height:82px;margin-top:1px}
+dialog.crm .bottom{padding:11px 24px}
+dialog.crm .kpis{padding:14px 0}
+dialog.crm .twocol section,dialog.crm .recent{padding:12px 16px}
+dialog.crm .chart{height:129px}
+dialog.crm .recent{margin-top:11px}
+dialog.crm .event{min-height:30px}
+dialog.crm .inside{padding-bottom:14px}
+dialog.crm .channel{padding:10px 0}
+dialog.crm .cols{margin-top:13px}
+dialog.crm .note-title{margin:14px 0 9px}
+dialog.crm .caption{margin:10px 0 5px}
+dialog.crm .tasks{margin-top:13px;padding-top:10px}
+dialog.crm .task{margin-top:8px}
+}
+@media(max-width:900px){
+dialog.crm .inside{padding:0 18px 16px}
+dialog.crm .cols{grid-template-columns:1fr;gap:18px}
+dialog.crm .twocol{grid-template-columns:1.2fr 1fr}
+dialog.crm .facts>div{grid-template-columns:82px auto}
+dialog.crm .store{padding:0 18px}
+dialog.crm .store>svg{width:132px;height:auto;align-self:flex-end}
+dialog.crm .bottom{padding:13px 18px}
+dialog.crm .bottom .muted{max-width:52%}
+dialog.crm .kpis>div{padding-left:16px}
+dialog.crm .channel{flex-wrap:wrap}
+dialog.crm .title{height:57px;padding-inline:18px}
+dialog.crm .brief{padding-block:14px;height:auto;flex-wrap:wrap;gap:8px}
+}
+@media(max-width:740px){
+dialog.crm{width:100%;max-height:100dvh;height:100dvh;max-width:none;border-radius:0}
+dialog.crm .timestamp{font-size:12px;padding-right:5px;border:0}
+dialog.crm .title{padding:0 15px;height:52px}
+dialog.crm h2{font-size:18px}
+dialog.crm h1,dialog.crm .brief h1{font-size:20px;gap:7px;flex-wrap:wrap}
+dialog.crm .store{min-height:110px;height:auto;padding:15px}
+dialog.crm .meta{display:grid;grid-template-columns:auto 1fr;gap:7px 12px;font-size:13px}
+dialog.crm .meta span+span{padding:0;margin:0;border:none}
+dialog.crm .store>svg{display:none}
+dialog.crm .brief .meta{display:flex;gap:5px 12px}
+dialog.crm .brief .meta span:nth-child(3){display:none}
+dialog.crm .smallproduct{display:flex;align-items:center;gap:10px;padding:0;border:0;font-size:14px}
+dialog.crm .smallproduct div{margin:0;font-size:13px}
+dialog.crm .twocol{grid-template-columns:1fr;gap:13px}
+dialog.crm .inside{padding:0 13px 14px}
+dialog.crm .kpis{grid-template-columns:1fr 1fr;gap:16px 0;padding:18px 0 18px 8px}
+dialog.crm .kpis>div:nth-child(odd){padding:0;border:0}
+dialog.crm .kpis strong{font-size:23px}
+dialog.crm .kpis .pill{vertical-align:3px;font-size:12px;padding:3px 5px;margin-left:5px}
+dialog.crm .chart{height:auto;min-height:105px}
+dialog.crm .chart text{font-size:16px}
+dialog.crm .chartnote{padding:8px;font-size:13px}
+dialog.crm h3{font-size:16px}
+dialog.crm section{padding:14px}
+dialog.crm .facts{gap:9px;margin-top:12px}
+dialog.crm .facts>div{grid-template-columns:100px auto}
+dialog.crm .event{grid-template-columns:31px auto 1fr;row-gap:3px;padding:8px 0;min-height:auto}
+dialog.crm .event .mut{grid-column:3;grid-row:1;justify-self:end;font-size:13px}
+dialog.crm .event>span:last-child{grid-column:2/4;font-size:14px}
+dialog.crm .recent{margin-top:12px}
+dialog.crm .bottom{gap:10px;padding:10px 15px calc(10px + env(safe-area-inset-bottom));margin-top:auto}
+dialog.crm .bottom .row{gap:8px}
+dialog.crm .bottom .row:last-of-type,dialog.crm .bottom .row:nth-child(2){width:100%}
+dialog.crm .bottom button{flex:1}
+dialog.crm .bottom .primary{flex:1.6}
+dialog.crm .bottom .sq{display:none}
+dialog.crm .bottom .muted{max-width:none;font-size:12px}
+dialog.crm .bottom .mut{font-size:12px}
+dialog.crm .bottom b{font-size:14px}
+dialog.crm .channel{padding:12px 0;gap:10px}
+dialog.crm .channel .row:first-child{gap:10px}
+dialog.crm .options button{padding:6px 9px;gap:3px}
+dialog.crm .channel .mut{font-size:13px}
+dialog.crm .cols{margin-top:13px}
+dialog.crm .result-grid{grid-template-columns:1fr 1fr;gap:8px;margin-top:9px}
+dialog.crm .note-title{margin:16px 0 8px}
+dialog.crm .input{padding:10px 12px}
+dialog.crm .fields{gap:7px}
+dialog.crm .fields .f{padding-left:6px;font-size:14px;padding-right:17px;background-position:right 3px center}
+dialog.crm .control .mut{font-size:12px}
+dialog.crm .next{padding:15px}
+dialog.crm .date{font-size:14px;padding-inline:6px}
+dialog.crm .task{margin-top:13px}
+dialog.crm .entry{padding-bottom:22px}
+dialog.crm .helper{font-size:13px}
+}
+@media(max-width:370px){
+dialog.crm .options button{padding-inline:6px}
+dialog.crm .channel .row:first-child{gap:5px}
+dialog.crm .store{padding-inline:12px}
+dialog.crm .next{padding:11px}
+dialog.crm .fields .f{font-size:13px}
+dialog.crm .meta span{gap:3px}
+dialog.crm .meta{font-size:12px}
+dialog.crm .control .mut{font-size:12px}
+dialog.crm .datepair{gap:4px}
+dialog.crm .date{font-size:13px;padding-inline:2px}
+dialog.crm .kpis>div{padding-left:10px}
+}
+@media(max-height:580px){dialog.crm .title,dialog.crm .bottom{position:static}}
+dialog.crm .fields select.f,dialog.crm .reminders select.date{background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23507068' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 8px center}
+dialog.crm .dateControl{position:relative;min-width:0;display:block}
+dialog.crm .dateControl span{display:flex;align-items:center;gap:8px;padding:0 12px;height:43px;border:1px solid #d8e3df;border-radius:8px;background:#fff;color:#193334;font-size:15px}
+dialog.crm .dateControl input{position:absolute;inset:0;opacity:0;cursor:pointer}
+dialog.crm .dateControl:focus-within{outline:2px solid #1cab80;border-radius:8px}
+dialog.crm .dateControl input:focus-visible{opacity:1;background:white}
+dialog.crm .datepair{grid-template-columns:1.55fr 1fr}
+dialog.crm .closeX{margin:0}
+dialog.crm .primary:disabled{background:#648d7c;color:white}
+dialog.crm .title{margin-bottom:0}
+dialog.crm .dateControl svg{color:#587672}
+dialog.crm .note-title .link{font-size:14px}
+dialog.crm .bottom .row:first-child{min-width:0}
+dialog.crm .fields select,dialog.crm #highlight,dialog.crm .result-grid,dialog.crm .recent,dialog.crm textarea,dialog.crm .dateControl,dialog.crm .reminders,dialog.crm .link,dialog.crm .option{scroll-margin:72px 0 120px}
+@media(max-height:780px) and (min-width:901px){
+dialog.crm .tasks{margin-top:10px;padding-top:7px}
+dialog.crm .next{padding-block:12px}
+dialog.crm .task{margin-top:6px}
+}
+@media(max-width:420px){
+dialog.crm .fields select.f{background-position:right 2px center}
+dialog.crm .dateControl span{font-size:14px;padding-inline:8px;gap:5px}
+dialog.crm .option{scroll-margin:68px 0 115px}
+}
+@media(max-width:352px){
+dialog.crm .dateControl span{font-size:13px;padding-inline:5px;gap:4px}
+dialog.crm .dateControl svg{width:14px}
+dialog.crm .control .fields{grid-template-columns:1fr 1fr}
+dialog.crm .fields label:last-child{grid-column:1/-1}
+dialog.crm .title .timestamp{font-size:11px}
+}
+
+@media(max-height:780px) and (min-width:901px){dialog.crm .inside{padding-bottom:10px}}
+</style><body><header></header><main></main><footer>非官方概念原型　·　全部业务数据及 AI 输出均为模拟　·　仅在本次页面内有效</footer><dialog></dialog><div id="toast" role="status"></div><template><svg preserveAspectRatio="xMaxYMax meet" viewBox="0 0 540 180" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
+<defs>
+<linearGradient id="side" x2="0.35" y2="1"><stop stop-color="#feffff"/><stop offset="1" stop-color="#b2e5d7"/></linearGradient>
+<linearGradient id="cab" x2=".3" y2="1"><stop stop-color="#19cd8d"/><stop offset="1" stop-color="#008258"/></linearGradient>
+<linearGradient id="glass" x2=".7" y2="1"><stop stop-color="#4b8c87"/><stop offset="1" stop-color="#133f44"/></linearGradient>
+<g id="wheel"><ellipse cx="1" cy="0" rx="10" ry="13" fill="#173841"/><ellipse cx="5" cy="-1" rx="8.5" ry="12" fill="#285357"/><ellipse cx="6" cy="-1" rx="5.5" ry="8" fill="#bbded9"/><ellipse cx="6" cy="-1" rx="3.2" ry="5" fill="#658f8a"/></g>
+<g id="tree"><path d="M0 0Q-16 0 -4 -34Q0 -47 5 -33Q17 0 0 0" fill="#68c6a0"/><path stroke="#379d7d" stroke-width="1.7" d="M0 6V-24m0 16l5 -7"/></g>
+</defs>
+<circle cx="391" cy="64" r="94" fill="#c0efd9"/><circle cx="415" cy="51" r="32" fill="#faffd8"/>
+<path fill="#fff" opacity=".85" d="M63 55q4-7 17-6q10-22 24-7q19-4 22 9l15 4M433 32q6-8 19-6q12-19 25-2q16-4 25 8"/>
+<path fill="#b2e8d6" d="M8 128L124 67l38 16 54-42 67 53 84-32 56 27 95-47 55 38v95H75"/>
+<path fill="#80d4b6" opacity=".7" d="M30 142l148-63 46 20 61-34 89 48L488 68l62 22v67z"/>
+<path stroke="white" stroke-width="1.8" stroke-dasharray="4 5" d="M10 125Q37 72 131 86T292 48T458 81"/>
+<g transform="translate(135 74)"><path fill="#04ae72" stroke="white" stroke-width="2.5" d="M0 12Q-26 -15 0 -18Q26 -15 0 12Z"/><circle cy="-7" r="5" fill="#fff"/></g>
+<g transform="translate(405 69)"><path fill="#fdfffe" d="M0 22L63 0l100 13v72L0 61Z"/><path fill="#9dd8cb" d="M63 0l100 13v72L63 68Z"/><path stroke="#36ae85" stroke-width="5" d="M-3 22L63 0l104 13M63 15v48"/><path fill="#60bd9d" d="M10 31l42-13v34L10 56Z"/><path stroke="#d1f5e5" stroke-width="2" d="M10 36l42-12M10 41l42-10M10 47l42-9M10 52l42-7"/><path fill="#348d7e" d="M76 18l74 9v10l-74-9zM76 39l22 3v30l-22-2zm29 4l22 3v30l-22-3z"/></g>
+<path fill="#8ddcb4" d="M30 149Q135 99 262 124T540 136V180H60"/>
+<use href="#tree" x="164" y="129"/><use href="#tree" transform="translate(145 133) scale(.7)"/><use href="#tree" x="510" y="146"/><use href="#tree" transform="translate(493 150) scale(.75)"/>
+<path d="M-8 184L411 121L563 149L547 201H39" fill="#bde5da"/><path d="M0 180L411 121L558 147M440 180L533 155" stroke="#f8fffa" stroke-width="4"/><path d="M78 191L490 133" stroke="white" stroke-width="3" stroke-dasharray="22 16"/>
+<g transform="translate(16 -2)">
+<path fill="#427e72" opacity=".28" d="M141 159l187-34 92 19-197 35z"/>
+<path fill="#24464d" d="M211 123l175-28v32l-174 38z"/><use href="#wheel" x="206" y="153"/><use href="#wheel" x="355" y="135"/><use href="#wheel" x="265" y="153"/>
+<path fill="white" d="M215 54L316 34L386 45 281 68z"/><path fill="#effffc" d="M215 54L281 68v70l-66-13Z"/>
+<path fill="url(#side)" d="M281 68L386 45v77l-105 21Z"/>
+<path stroke="#65bfa7" d="M281 68L386 45v77l-105 21Z"/><path fill="#00a66f" d="M281 131l105-22v10l-105 21Z"/>
+<g transform="matrix(1 -.214 0 1 296 98)" fill="#00865b"><path stroke="#08b678" stroke-width="2" d="M0 -10V9M-8 -5L8 5M-8 5L8 -5" transform="translate(6 -5)"/><text x="18" font-size="17" font-family="PingFang SC,sans-serif" font-weight="800">新冻网</text></g>
+<path fill="url(#cab)" d="M176 121l13-33q2-5 11-6l22-6 55 10v54l-3 1q-16-2-20 18l-22 5-56-12Z"/>
+<path fill="#ecfff7" d="M187 88q8-19 29-19l44 8 14 8-32 11z"/><path fill="#8dd3ba" d="M242 96q7-15 18-19l14 8z"/>
+<path fill="url(#glass)" d="M181 119l10-26 46 7-7 27zM245 99l24-6v24l-31 9z"/>
+<path fill="#a1d5d3" opacity=".3" d="M203 95l-16 25 11 2 18-25zM255 97l-12 27 8-3 12-26z"/>
+<path d="M238 132l34-9v12l-22 17-12 3z" stroke="#006747"/><path stroke="#183f3b" stroke-width="3" d="M259 129l7-2m-29-9l-7-9v-6"/>
+<path fill="#ecfff5" d="M176 142l56 10v10l-56-10Z"/><path fill="#173c3d" d="M188 130l31 6-4 11-24-4z"/><path fill="#fff9bc" d="M177 132l8 2 2 8-10-2zm45 7 9 2v8l-10-2z"/>
+<path stroke="#94b9ae" d="M191 134l24 5m-23-2 22 5"/>
+</g></svg>
+</template><script>const data=[{"name": "老街坊火锅店", "kind": "火锅餐饮", "area": "牡丹区", "item": "精选肥牛卷", "spec": "2.5 kg × 4 袋", "old": 480, "p": 460, "q": 6, "stock": 38, "cycle": 7, "gap": 10, "tag": "周期补货", "event": "昨晚 20:15 两次查看常购规格", "time": "10:30", "surname": "张", "line": "您常拿的四袋装肥牛卷，今天每箱比上次低 20 元。店里还够周末用吗？需要的话我先帮您核一下今天的车。", "alt": "这周肥牛卷用量跟平常差不多吗？今天常拿的规格有货，我可以先按上次的 6 箱给您算个价。", "cid": "C01", "sku": "S01", "dates": ["2026-11-15", "2026-11-22", "2026-11-29", "2026-12-06"], "qty": [7, 6, 6, 6]}, {"name": "鑫源冻品批发部", "kind": "冻品批发", "area": "定陶区", "item": "单冻鸡翅中", "spec": "1 kg × 10 袋", "old": 320, "p": 298, "q": 12, "stock": 62, "cycle": 12, "gap": 8, "tag": "行情机会", "event": "昨天询价，记录为「低于 300 再联系」", "time": "10:45", "surname": "陈", "line": "上回您说翅中每箱低于 300 元可以再聊，今天同规格 298 元。这批您想先看货，还是按上次的量核个总价？", "alt": "您上回关注的十袋装翅中今天价格下来了，您近期还在备这款吗？", "cid": "C02", "sku": "S02", "dates": ["2026-11-02", "2026-11-14", "2026-11-26", "2026-12-08"], "qty": [13, 12, 12, 12]}, {"name": "禾味生鲜超市", "kind": "社区零售", "area": "开发区", "item": "手工牛肉丸", "spec": "500 g × 20 袋", "old": 360, "p": 360, "q": 5, "stock": 25, "cycle": 9, "gap": 7, "tag": "加购跟进", "event": "今早 08:12 加购 5 箱，尚未提交订单", "time": "11:00", "surname": "刘", "line": "上次的每袋一斤装牛肉丸，这周还要补吗？我可以先跟您确认一下到店时间。", "alt": "上次这款牛肉丸卖得怎么样？这次还是需要每袋一斤的规格吗？", "cid": "C03", "sku": "S03", "dates": ["2026-11-12", "2026-11-21", "2026-11-30", "2026-12-09"], "qty": [6, 5, 5, 5]}, {"name": "炭火记烧烤", "kind": "烧烤餐饮", "area": "曹县", "item": "草原羊肉卷", "spec": "2 kg × 5 袋", "old": 520, "p": 520, "q": 4, "stock": 20, "cycle": 7, "gap": 19, "tag": "流失预警", "event": "近两单从 8 箱减到 4 箱，原因待确认", "time": "13:00", "surname": "郭", "line": "最近店里羊肉的用量有变化吗？上次那批的肥瘦和出成率合适吗？", "alt": "这阵子菜单有调整吗？如果上次羊肉卷规格不合适，我先记下您想要的。", "cid": "C04", "sku": "S04", "dates": ["2026-11-06", "2026-11-13", "2026-11-20", "2026-11-27"], "qty": [5, 4, 8, 4]}, {"name": "福满楼家常菜", "kind": "中式餐饮", "area": "郓城", "item": "南美白虾", "spec": "1 kg × 8 盒", "old": 410, "p": 405, "q": 5, "stock": 15, "cycle": 6, "gap": 8, "tag": "周期补货", "event": "昨天 16:20 查看常购的盒装规格", "time": "13:20", "surname": "王", "line": "上次那批盒装白虾用得怎么样？今天每箱 405 元，要不要一起看看这两天的备货量？", "alt": "这两天宴席多吗？常用的白虾今天有货，想先跟您确认下规格。", "cid": "C05", "sku": "S05", "dates": ["2026-11-20", "2026-11-26", "2026-12-02", "2026-12-08"], "qty": [6, 5, 5, 5]}, {"name": "佳乐便利超市", "kind": "社区零售", "area": "鄄城", "item": "玉米猪肉水饺", "spec": "1 kg × 10 袋", "old": 156, "p": 150, "q": 10, "stock": 35, "cycle": 14, "gap": 11, "tag": "加购跟进", "event": "昨日加购 10 箱，尚未提交订单", "time": "14:00", "surname": "杨", "line": "您上回拿的玉米水饺，现在一箱 150 元。这周冰柜还有位置吗？", "alt": "这周还要补一公斤装水饺吗？如果量有变化，我先帮您核一下。", "cid": "C06", "sku": "S06", "dates": ["2026-10-24", "2026-11-07", "2026-11-21", "2026-12-05"], "qty": [11, 10, 10, 10]}, {"name": "齐鲁鲜汇商行", "kind": "冻品批发", "area": "单县", "item": "原切鸡腿肉", "spec": "2 kg × 5 袋", "old": 198, "p": 185, "q": 15, "stock": 68, "cycle": 10, "gap": 6, "tag": "行情机会", "event": "上次跟进备注「鸡腿肉降价再问」", "time": "14:30", "surname": "孙", "line": "上次聊的鸡腿肉今天每箱降了 13 元，这个价格符合您的计划吗？", "alt": "您现在还在看五袋装鸡腿肉吗？今天这款是 185 元一箱。", "cid": "C07", "sku": "S07", "dates": ["2026-11-10", "2026-11-20", "2026-11-30", "2026-12-10"], "qty": [16, 15, 15, 15]}, {"name": "一品鲜麻辣烫", "kind": "快餐小吃", "area": "巨野", "item": "芝心鱼豆腐", "spec": "2.5 kg × 4 袋", "old": 192, "p": 192, "q": 3, "stock": 18, "cycle": 5, "gap": 6, "tag": "周期补货", "event": "今早搜索鱼豆腐，优先核对夹心口味", "time": "15:00", "surname": "李", "line": "上次那款芝心鱼豆腐还够用吗？这周口味和规格还是按原来的吗？", "alt": "这两天有没有补火锅料的计划？您常用的芝心鱼豆腐目前有货。", "cid": "C08", "sku": "S08", "dates": ["2026-11-25", "2026-11-30", "2026-12-05", "2026-12-10"], "qty": [4, 3, 3, 3]}],icons={"LayoutDashboard":"<rect width=\"7\" height=\"9\" x=\"3\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"14\" y=\"3\" rx=\"1\"/><rect width=\"7\" height=\"9\" x=\"14\" y=\"12\" rx=\"1\"/><rect width=\"7\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"/>","GitCompare":"<circle cx=\"18\" cy=\"18\" r=\"3\"/><circle cx=\"6\" cy=\"6\" r=\"3\"/><path d=\"M13 6h3a2 2 0 0 1 2 2v7\"/><path d=\"M11 18H8a2 2 0 0 1-2-2V9\"/>","Calculator":"<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\"/><line x1=\"8\" x2=\"16\" y1=\"6\" y2=\"6\"/><line x1=\"16\" x2=\"16\" y1=\"14\" y2=\"18\"/><path d=\"M16 10h.01\"/><path d=\"M12 10h.01\"/><path d=\"M8 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M8 14h.01\"/><path d=\"M12 18h.01\"/><path d=\"M8 18h.01\"/>","RotateCcw":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","CircleHelp":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><path d=\"M12 17h.01\"/>","CalendarDays":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"M8 14h.01\"/><path d=\"M12 14h.01\"/><path d=\"M16 14h.01\"/><path d=\"M8 18h.01\"/><path d=\"M12 18h.01\"/><path d=\"M16 18h.01\"/>","MapPin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","Clock3":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6h4\"/>","Users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>","Timer":"<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\"/><line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\"/><circle cx=\"12\" cy=\"14\" r=\"8\"/>","CircleCheck":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","Search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","ChevronRight":"<path d=\"m9 18 6-6-6-6\"/>","ChevronLeft":"<path d=\"m15 18-6-6 6-6\"/>","ChevronDown":"<path d=\"m6 9 6 6 6-6\"/>","Sparkles":"<path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\"/><path d=\"M20 2v4\"/><path d=\"M22 4h-4\"/><circle cx=\"4\" cy=\"20\" r=\"2\"/>","History":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/><path d=\"M12 7v5l4 2\"/>","ShoppingCart":"<circle cx=\"8\" cy=\"21\" r=\"1\"/><circle cx=\"19\" cy=\"21\" r=\"1\"/><path d=\"M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12\"/>","Truck":"<path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"/><path d=\"M15 18H9\"/><path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/>","Package":"<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"/><path d=\"M12 22V12\"/><polyline points=\"3.29 7 12 12 20.71 7\"/><path d=\"m7.5 4.27 9 5.15\"/>","Store":"<path d=\"M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5\"/><path d=\"M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244\"/><path d=\"M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05\"/>","Copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>","RefreshCw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","PhoneCall":"<path d=\"M13 2a9 9 0 0 1 9 9\"/><path d=\"M13 6a5 5 0 0 1 5 5\"/><path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","ListFilter":"<path d=\"M2 5h20\"/><path d=\"M6 12h12\"/><path d=\"M9 19h6\"/>","X":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","Check":"<path d=\"M20 6 9 17l-5-5\"/>","ShieldCheck":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","ClipboardList":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"M12 11h4\"/><path d=\"M12 16h4\"/><path d=\"M8 11h.01\"/><path d=\"M8 16h.01\"/>","Warehouse":"<path d=\"M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11\"/><path d=\"M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z\"/><path d=\"M6 13h12\"/><path d=\"M6 17h12\"/>","Info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","CircleAlert":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\"/><line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\"/>","CalendarClock":"<path d=\"M16 14v2.2l1.6 1\"/><path d=\"M16 2v4\"/><path d=\"M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5\"/><path d=\"M3 10h5\"/><path d=\"M8 2v4\"/><circle cx=\"16\" cy=\"16\" r=\"6\"/>","BadgeCheck":"<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"/><path d=\"m9 12 2 2 4-4\"/>","TrendingUp":"<path d=\"M16 7h6v6\"/><path d=\"m22 7-8.5 8.5-5-5L2 17\"/>","Boxes":"<path d=\"M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z\"/><path d=\"m7 16.5-4.74-2.85\"/><path d=\"m7 16.5 5-3\"/><path d=\"M7 16.5v5.17\"/><path d=\"M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z\"/><path d=\"m17 16.5-5-3\"/><path d=\"m17 16.5 4.74-2.85\"/><path d=\"M17 16.5v5.17\"/><path d=\"M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z\"/><path d=\"M12 8 7.26 5.15\"/><path d=\"m12 8 4.74-2.85\"/><path d=\"M12 13.5V8\"/>","ShoppingBasket":"<path d=\"m15 11-1 9\"/><path d=\"m19 11-4-7\"/><path d=\"M2 11h20\"/><path d=\"m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4\"/><path d=\"M4.5 15.5h15\"/><path d=\"m5 11 4-7\"/><path d=\"m9 11 1 9\"/>","BookOpen":"<path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/>","MessageSquareQuote":"<path d=\"M14 14a2 2 0 0 0 2-2V8h-2\"/><path d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\"/><path d=\"M8 14a2 2 0 0 0 2-2V8H8\"/>","CircleDollarSign":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"/><path d=\"M12 18V6\"/>","ArrowUpRight":"<path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/>","Snowflake":"<path d=\"m10 20-1.25-2.5L6 18\"/><path d=\"M10 4 8.75 6.5 6 6\"/><path d=\"m14 20 1.25-2.5L18 18\"/><path d=\"m14 4 1.25 2.5L18 6\"/><path d=\"m17 21-3-6h-4\"/><path d=\"m17 3-3 6 1.5 3\"/><path d=\"M2 12h6.5L10 9\"/><path d=\"m20 10-1.5 2 1.5 2\"/><path d=\"M22 12h-6.5L14 15\"/><path d=\"m4 10 1.5 2L4 14\"/><path d=\"m7 21 3-6-1.5-3\"/><path d=\"m7 3 3 6h4\"/>","SlidersHorizontal":"<path d=\"M10 5H3\"/><path d=\"M12 19H3\"/><path d=\"M14 3v4\"/><path d=\"M16 17v4\"/><path d=\"M21 12h-9\"/><path d=\"M21 19h-5\"/><path d=\"M21 5h-7\"/><path d=\"M8 10v4\"/><path d=\"M8 12H3\"/>","ChartNoAxesCombined":"<path d=\"M12 16v5\"/><path d=\"M16 14v7\"/><path d=\"M20 10v11\"/><path d=\"m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15\"/><path d=\"M4 18v3\"/><path d=\"M8 14v7\"/>","ListChecks":"<path d=\"M13 5h8\"/><path d=\"M13 12h8\"/><path d=\"M13 19h8\"/><path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/>","PhoneOff":"<path d=\"M10.1 13.9a14 14 0 0 0 3.732 2.668 1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2 18 18 0 0 1-12.728-5.272\"/><path d=\"M22 2 2 22\"/><path d=\"M4.76 13.582A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 .244.473\"/>","ContactRound":"<path d=\"M16 2v2\"/><path d=\"M17.915 22a6 6 0 0 0-12 0\"/><path d=\"M8 2v2\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/>","UserRound":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","Phone":"<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","Utensils":"<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7\"/>","ChartColumn":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","PackageOpen":"<path d=\"M12 22v-9\"/><path d=\"M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z\"/><path d=\"M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13\"/><path d=\"M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z\"/>","MousePointerClick":"<path d=\"M14 4.1 12 6\"/><path d=\"m5.1 8-2.9-.8\"/><path d=\"m6 12-1.9 2\"/><path d=\"M7.2 2.2 8 5.1\"/><path d=\"M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z\"/>","PackageCheck":"<path d=\"M12 22V12\"/><path d=\"m16 17 2 2 4-4\"/><path d=\"M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753\"/><path d=\"M3.29 7 12 12l8.71-5\"/><path d=\"m7.5 4.27 8.997 5.148\"/>","ClipboardPenLine":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\"/><path d=\"M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5\"/><path d=\"M16 4h2a2 2 0 0 1 1.73 1\"/><path d=\"M8 18h1\"/><path d=\"M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\"/>","MessageCircle":"<path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"/>","Mic":"<path d=\"M12 19v3\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><rect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/>","Bell":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\"/><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\"/>"},logo="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCABQAFADASIAAhEBAxEB/8QAGwAAAgMBAQEAAAAAAAAAAAAAAAcFBggBAwT/xAA5EAABAgUDAQYEAwYHAAAAAAABAgMABAUGEQcSITEIEyJBUWEUcYGhFTJCFxgjJTNScnORoqOx8P/EABwBAAIDAQADAAAAAAAAAAAAAAQFAgMGAQAHCP/EADURAAEDAgQEAwYEBwAAAAAAAAECAxEABAUSITETQVFhFDKhInFygZHwBhax0SMzQ1JTweH/2gAMAwEAAhEDEQA/AIyCCCPW9fDVEEXXTDSK4NWao7K0ZltuXlwFTM9MqKWGAem44OScHAAJ+mTDLHZVkaoXJO39SrerVcQCTTkLSkkjqAUrUf8Ab88QSi2dcTmSnT72609tMDxG+aDzDUpO2oE/DJBV8prP8ESdyW3U7RrU1SavJuSNQllbXGXByPQg9CCOQRwRHxSko/UJpmWlmVzEy8sNttNJKlLUTgAAdSTA5BBg70mU2tCy2oEKBiOc9I614wQ8pfsuvUyUlzdl629aVQmEBbdPnZlJdAP93iAH0yPeKNqbo9X9K5mW/E0MzVOmxmVqckvvJd4YzgKwMHHOD9MjmCF27racyk6fe/Sm9zgmIWjRfeZISN9pE7ZgDKfmBVGiKe/rL/xGJWIhR3KJ9TmIN86VtbmpeCCGb2edPZTUPUVhiqJBolPZXPz+4kJLSMYST6FRTn2zEW0F1YQnc1bZ2jl9cN2zXmWQB+57Dc1er3qL9jdluyabR1GXauJ16YqUw1wp0g57tRHkcpHybx0zGfZWaekZlqYl3VsTDSgtt1pRSpCgcggjkEHzjR+nmoVk6is1LTa5JQ0y2piouzFvzKXNqpIqWopb3KztPiOCcjxFJ8oh7x0KsKwbkcp1xX1U6NjxttPURbheb8lIdbUUkfQEHqBDF5pTwS42RlAA3iCPf13ra4nh7uJIavbNxJaQlKNVhIQpIgj2iNFEFQO5nrU3RK1SO1PbTVArzzFL1Hp7RFPqahtRPoAzsXjz8yPLlSf1Jjwk6ZSuyrQk1GqIlqtqdPNH4SSyHGqY2eN6iOp9/PoONyj8Mrqvpxo9Kufs8o0zXbjUgoTXq2kANZHVCOD68AJ68k9IRdcrc/clWmqnU5pydn5pZcefdOVKJ/6HkAOABgR1x5LYCtFOdRt/096tvcUYtEIeJS7egRnTqkDkTyU4BoFDQbkkgUVutz9x1aaqdTmnJ2fmVlx1905Uon/3A6AcRpHsuy37RNPrwtG5nC7bDfcCVdeIHwr7ilAd2o9Du2kDpny8RykNL9L6xqvcrdJpLe1CcLmZxY/hyzeeVK9/QdSfqQx9YtQqFaVsMaaWE4VUuUfS9UqslXinJhJB4UOoCkg5HGUpA4TzVbS3Nw5tqPi7fvS/AyqxK8YvNWoUmD/VUoEFPcayo7COtJ+/LVnbCuWrUKoDE3IuloqAwFj9Kx7KBCh7GKhGge1UpNx03T29kpCXq9SQmaKRgF9rbuP/ACY+SRGfo4tsNLKRty93KlWJWaLC8cZbMomU/CoBSfQipiHvoko0TQ/VytN8TC5RiQSsdUpXuSrHz7wf6QiIfGgyDcGkWrNut+KaXINT7LY6r7vepQH1SgfWK7T+b3g/oat/Dut/A82RyPfw1RSHjRWmeoFK1ot6W03v5xRnshuh13G51pzoltR888AZ/MODzgxnWLjo2oI1bswqIA/GJTk/5qYjbuFDgHI6EdRQ+C3jlrdpQNUOEJUk7KSTsR6g7g6iom9rTm7Fuup0CeW25NSDxaWto5SrzBHzBBjtkWq/fF20mgyzyJd6oPpYS64CUoz1JA64GeIt/aSQpvXC7AoFJ+JQcH0LSCPtHh2eUKc1qtEJSVH40HA9Akk/aPOGnxHD5THrXTZNDGfBR7HFyd4zx+lMLVzUOm6VUOY0wsMLlkNEt1qrkbX5p3GFIB9PIn08I4znPC1hCSo9BF51xUF6w3iUkEfij449lmKRS6VN3VXqfRac3303Ovol2kD9S1EAZ9uesSeKnnSnkNAOgqzFn3r7EFMx7KCUISNgAYAA+yTqacesai12cdH2n+JhwTrqQeuzeCPspMIOHl2sKvJsXZQrNprgdkLTpjVP3Dze2grPzwGwfcGEbBVxHEIHKB9BFG48Ui/U0kzwwhHzQkJPqDUxDC0I1DRppqTTqpMn+WPZk54YyO4XgEkee0hKsee2F7BCxCy2oLTuKzNpcuWVwi5ZMKQQR8qYmummTmmV8zMswnfRJ7M1TJhJyhbKjkJB8ynOD9D5iKDJzj1Pm2JqWcUzMMOJdbcT1SpJyCPkRDt011PoF3Wi3p5qMpSaWg/yqtj+pT19AlR/s8gegHB4wU1jUjs/3Rp4VTaZf8coCxvZq9OHeNKQeQpQGSjjHXj0Jgp1rN/FZ8vqPvka0F9hwfBxHDBLR1KR5mz0I3yz5VbEd6ZNYndPe0jKydUqtwsWJezTKWZxU2kfCzW0cKBUUj5eIEDgggAwUN7Trs3tTNZkbjl78vRTSmpJMmkfDSxUMFRKVKHsTuyRwAMkxmhbiWxlRwI+J+bU74UZCfuYtTclRz5Bm6/7jaaIT+IFKc8V4dHiP8msz/dlnLm5zG+sVKvVJNwXElyqT6pdM9N752oFsuFsLXlxzaOVYyTgdekaBpHZvFNtepv0Spio14VJj8JuOUX3TMuE94VAqD3gXlKUqCklSVFIAOchRW/pteNu0dN+vWql+g0t1t5YrDQDL4KgAC0ohTiCSAcccw0P3pSuyZWZnm2qnXl1BXxNEWjbJFgMhKV7SggZV48JVu3gqzg7YJt0Ntg8Ua0zwZmxtQtWKpKVESkkEEg6SCd9doBMgkHSkRe1Leo12VSTmKsxXJlt897UZZ1TqH1nlStygCTknJPmDEJEjcNRlatXZ+dkpEUyUmH1utSaXVOhlJOQnerlWPUxHQGqJMVkHikuqKNpMb9e+v1161MRwrSnqoD5mInMcgfhd6B4XepJc20j9W4+0XGw9eby01w3Qas41JZyZKZAdYPrhB/Ln1Tg+8LyCLUAtnMkwaMtnXbNwPW6ylQ5gwfStAr7U9KrZ725tKrWrU4fzTDbQaUr6qQs/eOJ7VklQv4lq6YWtQJsflmSwHVp9wUpQfvGf4IL8S719BWg/MWJ78QT1yon65Z9aumoOsd36nug3DWnpqXSrciTbw3LoPlhtOAT7nJ94pcEEDqUpZlRk0ifuHblwuvrKlHmTJ9aIIIIjVFf/9k=";
+const $=s=>document.querySelector(s),I=(n,w=18)=>'<svg width="'+w+'" height="'+w+'" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true">'+icons[n]+'</svg>', money=x=>'¥'+Math.round(x).toLocaleString('en-US'), D=$('dialog'), titles=['今日推荐','策略推演','收益测算'],signs=['LayoutDashboard','GitCompare','Calculator'],status=['待跟进','已跟进','全部'],tags=['周期补货','行情机会','加购跟进','流失预警'],results=['有采购意向','暂不补货','已自行下单','价格不合适','未接通','不再联系'];
+let page=0,sel=0,filter=0,q='',done={},variant=0,mobile=false,scene=0,timer,inputs=[500,20,23,1400,8,2200];
+const btn=(act,label,cls='',icon='',title='')=>'<button type="button" data-act="'+act+'" class="'+cls+'" '+(title?'aria-label="'+title+'" title="'+title+'"':'')+'>'+(icon?I(icon):'')+label+'</button>';
+const tag=r=>'<span class="tag t'+tags.indexOf(r.tag)+'">'+r.tag+'</span>';
+function toast(s){$('#toast').textContent=s;$('#toast').className='on';clearTimeout(timer);timer=setTimeout(()=>$('#toast').className='',2400)}
+function render(){
+$('header').innerHTML='<div class="frame top"><div class="brand"><img alt="" src="'+logo+'">新冻网<span>智能销售</span></div><nav>'+titles.map((t,i)=>btn('page'+i,t,page===i?'current':'',signs[i])).join('')+'</nav><div class="tools"><span class="sample">概念原型</span>'+btn('guide','演示指南','light','CircleHelp')+btn('reset','','light','RotateCcw','重置演示')+'<b class="avatar">林</b></div></div>';
+$('main').className='frame'+(page===0&&mobile?' viewing':'');
+$('main').innerHTML=page===0?home():page===1?compare():calc();
+if(page===0){list();detail()}
+if(page===2)compute();
+}
+function home(){
+const todo=data.filter((r,i)=>!done[i]),sum=todo.reduce((s,r)=>s+r.p*r.q,0);
+return '<section class="hero"><div class="art">'+$('template').innerHTML+'</div><div class="greet"><h1>上午好，林晓</h1><span>'+I('CalendarDays',16)+'12 月 16 日 · 周三</span><span>'+I('MapPin',16)+'菏泽仓</span></div><div class="stats">'+[
+['待跟进客户',todo.length,'家'],['最迟 11 点截单',todo.filter(r=>r.time<='11:00').length,'家'],['待跟进货值',money(sum),''],['已跟进',8-todo.length,'/ 8 家']].map(([a,b,c],i)=>'<div><label>'+a+(i==2?btn('value','','micro','Info','货值怎么算'):'')+'</label><strong>'+b+'</strong><small>'+c+'</small></div>').join('')+'</div></section><div class="work"><aside><div class="row"><h2>客户优先级</h2>'+btn('sort','排序依据','text','ListFilter')+'</div><div class="search">'+I('Search',17)+'<input id="query" placeholder="搜索客户、商品或商机" aria-label="搜索客户、商品或商机">'+btn('clear','','micro','X','清空搜索')+'</div><div id="filters"></div><div id="list"></div></aside><article id="detail"></article></div>'
+}
+function available(){return data.map((r,i)=>i).filter(i=>(filter===2||Boolean(done[i])===Boolean(filter))&&[data[i].name,data[i].area,data[i].item,data[i].tag].join(' ').includes(q.trim()))}
+function list(){
+if($('#query').value!==q)$('#query').value=q;$('.search button').hidden=!q;
+$('#filters').innerHTML=status.map((t,i)=>btn('filter'+i,t+(i===2?'':' '+(i?Object.keys(done).length:8-Object.keys(done).length)),i===filter?'on':'')).join('');
+const ids=available();if(!ids.includes(sel)){sel=ids[0]??-1;variant=0}
+$('#list').innerHTML=ids.map(i=>{let r=data[i];return btn('pick'+i,'<em>'+String(i+1).padStart(2,0)+'</em><div><div class="row"><b>'+r.name+'</b>'+(done[i]?'<span class="tag finished">已跟进</span>':tag(r))+'</div><div class="row sub"><span>'+(done[i]?results[done[i]-1]:r.item+' · '+r.time+' 截单')+'</span><strong>'+money(r.p*r.q)+'</strong></div></div>',sel===i?'pick active':'pick')}).join('')||'<div class="empty">'+(q?'未找到匹配项':filter?'还没有跟进记录':'今日跟进已完成')+btn('all','查看全部','text')+'</div>';
+}
+const keyText=s=>'<strong class="signal">'+s+'</strong>';
+function reasons(r){
+ const [cycle,market,cart,risk]=tags,late=r.gap-r.cycle;
+ const gap='距上次已 '+r.gap+' 天'+(late>0?'，超出 '+late+' 天':'');
+ const timing=['采购节奏','通常每 '+r.cycle+' 天采购，'+gap,'CalendarClock'];
+ const event=['近期动向',r.event,'ShoppingCart'];
+ const supply=['供货条件','菏泽仓可售 '+r.stock+' 箱，'+r.area+'线路 '+r.time+' 截单','Truck'];
+ let rows;
+ if(r.tag===cycle){
+   rows=[['补货到期','通常每 '+keyText(r.cycle+' 天')+' 采购，'+keyText(gap),'CalendarClock'],event];
+ }else if(r.tag===market){
+   const rule=r.event.split('「')[1].split('」')[0];
+   const condition=rule.replace(/低于 (\d+) 再联系/,'低于 $1 元/箱再联系');
+   rows=[['价格达标','客户要求「'+keyText(condition)+'」，今日 '+keyText(r.p+' 元/箱'),'TrendingUp'],timing];
+ }else if(r.tag===cart){
+   const pos=r.event.indexOf('加购');
+   rows=[['加购未下单',r.event.slice(0,pos)+keyText(r.event.slice(pos)),'ShoppingCart'],timing];
+ }else{
+   const before=r.qty.at(-2),now=r.qty.at(-1);
+   rows=[['采购量下降','近两单从 '+keyText(before+' 箱减至 '+now+' 箱')+'，'+keyText('下降 '+Math.round(100*(before-now)/before)+'%')+'，原因待确认','CircleAlert'],
+   ['采购节奏','通常每 '+r.cycle+' 天采购，距上次已 '+r.gap+' 天，'+keyText('超出 '+late+' 天'),'CalendarClock']];
+ }
+ return [...rows,supply];
+}
+// Only emphasize the part of each prepared sentence that addresses the opportunity.
+const prompts={
+ C01:[['还够周末用吗'],['用量跟平常差不多吗']],
+ C02:[['每箱低于 300 元','今天同规格 298 元'],['今天价格下来了']],
+ C03:[['这周还要补吗'],['这次还是需要每袋一斤的规格吗']],
+ C04:[['用量有变化吗'],['菜单有调整吗','羊肉卷规格不合适']],
+ C05:[['这两天的备货量'],['这两天宴席多吗']],
+ C06:[['这周冰柜还有位置吗'],['这周还要补一公斤装水饺吗']],
+ C07:[['每箱降了 13 元'],['185 元一箱']],
+ C08:[['还够用吗'],['补火锅料的计划']]
+};
+function emphasize(r,line){
+ return prompts[r.cid][variant].reduce((s,part)=>s.replace(part,keyText(part)),line);
+}
+function detail(){
+const r=data[sel];
+if(!r){$('#detail').innerHTML='<div class="empty">请选择其他分组或客户</div>';return}
+$('#detail').dataset.tone=tags.indexOf(r.tag);
+const k=done[sel],line=r.surname+'老板，'+(variant?r.alt:r.line);
+$('#detail').innerHTML=btn('back','客户列表','back light','ChevronLeft')+'<div class="row customer"><div class="ident"><div class="shop">'+I('Store',26)+'</div><div><h2>'+r.name+tag(r)+'</h2><p>'+r.area+'　·　'+r.kind+'　·　'+r.surname+'老板</p></div></div><div class="pair">'+btn('profile','客户档案','outline','ClipboardList')+btn('feedback',k?'修改跟进':'记录跟进','primary','PhoneCall')+'</div></div>'+
+(k?'<div class="result">'+I('CircleCheck')+'<div><b>'+results[k-1]+'</b>　'+summary(logs[sel])+' · '+channels[logs[sel].channel]+'</div></div>':'')+
+'<div class="reason"><div class="row"><h3>'+I('Sparkles',20)+(k?'原推荐依据':'为什么今天联系')+'</h3>'+btn('evidence','查看证据','text','History')+'</div>'+
+reasons(r).map(([a,b,icon],j)=>'<div class="fact'+(j===0?' trigger':'')+'"><span>'+I(icon,16)+a+'</span><div>'+b+'</div></div>').join('')+'</div>'+
+'<div class="product"><div class="productmain"><div class="box">'+I('Package',28)+'</div><div><b>'+r.item+'</b><small>'+r.spec+' / 箱</small></div></div><div class="price"><small>今日箱价</small><b>'+money(r.p)+'</b>'+(r.p<r.old?'<em>降 '+(r.old-r.p)+' 元</em>':'')+'</div><div class="last"><small>上次采购</small><b>'+r.q+' 箱</b></div><div><small>参考货值</small><b>'+money(r.p*r.q)+'</b></div></div>'+
+(k?'<div class="archived">本次已记录，原话术已收起。'+(Object.keys(done).length===8?'本轮跟进已完成。':btn('next','下一位待跟进','text'))+'</div>':
+'<div class="talk"><div class="row"><h3>'+I('MessageSquareQuote',20)+'建议开场白</h3><div class="pair">'+btn('switch','换一句','text','RefreshCw')+btn('copy','复制','text','Copy')+'</div></div><p id="quote">'+emphasize(r,line)+'</p></div>')+
+'<div class="rail"><span>'+I('ShieldCheck',16)+'报价与班次请在下单前复核</span>'+btn('scene',sel===0?'如果情况变了？':'推演火锅店案例','text','GitCompare')+'</div>'
+}
+const scenes=[
+['正常补货','10 天没补货，常购规格有货','推荐联系','满 7 天，进入名单','优先确认 6 箱肥牛卷需求','平均 7 天补货，本次间隔 10 天，昨晚有浏览，菏泽仓可售 38 箱。','先问库存，核对箱价和班次。'],
+['昨天已下单','另一渠道出现同款新订单','暂缓联系','若仅看原渠道，仍进入名单','合并跨渠道订单，暂停催单','昨天商城已下单，同店同款仅间隔 1 天。再次推同一款会重复打扰。','更新采购时间，等下个补货窗口。'],
+['常购规格缺货','菏泽仓可售量变为 0','更换方案','满足天数，仍推荐原品','拦截原品，先确认能否换规格','备选为 2 kg × 5 袋，每箱净重相同。包装变化可能影响后厨使用。','确认替代意愿后再查价，未确认不代订。'],
+['班车已截单','模拟时间改为 10:45','改约班次','满足天数，仍正常推荐','不承诺今日送达','牡丹区线路 10:30 已截单，下一班时间需向调度确认。','若急用，转人工查可用线路。'],
+['还有三天库存','客户反馈暂时不用补货','预约复核','满足天数，次日再次命中','本轮结束，12 月 19 日再核实','销售确认了客户的库存反馈。这个新事实比历史采购节奏更有参考价值。','到期后先查新订单，再决定是否恢复。']];
+function heading(a,b){return '<div class="heading"><h1>'+a+'</h1><p>'+b+'</p></div>'}
+function compare(){
+let s=scenes[scene];return heading('策略推演','同一家火锅店，换一个业务条件，看看今天这通电话还值不值得打。')+
+'<section class="panel"><div class="row"><h2>老街坊火锅店 · 精选肥牛卷</h2><span class="sample">预设场景</span></div><div class="scenario">'+scenes.map((r,i)=>btn('case'+i,r[0],i===scene?'selected':'',['CalendarDays','CircleCheck','Boxes','Truck','PhoneCall'][i])).join('')+'</div><div class="condition">'+I('SlidersHorizontal')+s[1]+'</div><div class="compare"><section><label>示例固定规则</label><h2>'+s[3]+'</h2><p>假定仅检查原渠道同款采购间隔，满 7 天就推荐。仅用于说明差异。</p></section><section><label>多信号策略　/　'+s[2]+'</label><h2>'+s[4]+'</h2><p>'+s[5]+'</p><b>'+s[6]+'</b></section></div><div class="rail"><span>仅推演本例，不更改工作台。</span>'+btn('logic','数据和 AI 如何分工','text','Sparkles')+'</div></section>'
+}
+function calc(){
+return heading('收益测算','相同销售人力下，多成交的订单能否覆盖新增成本？调整假设，查看月度变化。')+
+'<section class="panel calculator"><div><div class="row"><h2>试点假设</h2>'+btn('defaults','恢复示例','text','RotateCcw')+'</div>'+
+['每组可比客户数（家）','对照组成交率（%）','试点组成交率（%）','每单净收入（元）','贡献毛利率（%）','每月新增成本（元）'].map((a,i)=>'<label class="field">'+a+'<input id="v'+i+'" type="number" min="0" max="'+([1,2,4].includes(i)?100:10000000)+'" step="'+([1,2,4].includes(i)?0.1:1)+'" value="'+inputs[i]+'"></label>').join('')+'</div><div class="out" aria-live="polite"></div></section><div class="rail"><span>演示假设，不代表实际经营结果。每家最多归因一单。</span>'+btn('ab','如何验证增收','text','ChartNoAxesCombined')+'</div>'
+}
+function compute(){
+let fields=inputs.map((_,i)=>$('#v'+i));inputs=fields.map(x=>x.value);
+let [n,a,b,p,m,c]=inputs.map(Number),d=n*(b-a)/100,w=d*p,g=w*m/100-c;
+$('.out').innerHTML=fields.some(x=>!x.validity.valid||x.value==='')?'<p>请填完整。百分比范围为 0 至 100，保留一位小数。其余为不超过千万的非负整数。</p>':'<label>月度增量贡献（扣除新增成本）</label><strong>'+money(g)+'</strong><div class="bars">'+[a,b].map((v,i)=>'<div>'+(i?'试点组':'对照组')+'<span><i style="width:'+v+'%"></i></span>'+v+'%</div>').join('')+'</div><div class="row">预期新增成交客户<b>'+Number(d.toFixed(2))+' 家</b></div><div class="row">月度增量净收入<b>'+money(w)+'</b></div><p>可比客户数 × 成交率差 × 每单净收入 × 贡献毛利率 − 新增成本。金额按元取整。</p>'
+}
+const shopArt=name=>`<svg width="196" height="110" viewBox="0 0 196 110" fill="none">
+<path fill="#c8efdf" d="M0 108Q0 68 31 71Q13 41 47 34Q97 -7 150 26Q195 52 174 87Q196 85 195 108"/>
+<g stroke="#208165" stroke-width="1.6" stroke-linejoin="round">
+<path d="M35 41h125v64H35z" fill="#fcfff9"/>
+<path d="M30 41l12-29h111l12 29z" fill="#47bc89"/>
+<path d="M26 39h143v5H26z" fill="#13865e"/>
+<path d="M38 36l8-20m5 20 6-20m7 20 5-20m87 20-8-20m-6 20-6-20m-7 20-5-20" stroke="#94dcaf"/>
+<rect x="66" y="13" width="63" height="25" rx="3" fill="#fffae8"/>
+<text x="97" y="30" fill="#09684c" stroke="none" font-size="${name.length>3?11:14}" font-weight="700" text-anchor="middle" letter-spacing="2">${name}</text>
+<path d="M43 64h30v30H43zM121 64h30v30h-30z" fill="#b4ead6"/><path d="M43 86h30M121 86h30M58 64v30m78-30v30"/>
+<path d="M46 81l8-10m9 11 5-7m58 6 7-10m8 11 5-7" stroke="#fff"/>
+<path d="M81 64h32v41H81z" fill="#29956e"/><path d="M85 68h24v31H85z" fill="#9bddbe"/><path d="M97 68v32M94 85v5m6-5v5"/>
+${Array.from({length:11},(_,k)=>'<path d="M'+(26+13*k)+' 44h13v9q-6 10-13 0z" fill="'+(k%2?'#faffec':'#08a16b')+'"/>').join('')}
+<path d="M77 101h40v5H77z" fill="#fffdee"/>
+<path d="M6 106h185"/><path d="M18 93Q0 90 14 66Q17 54 24 69Q35 92 18 93zM176 92Q163 91 172 72Q177 61 182 76Q190 91 176 92z" fill="#63cd9c"/>
+<path d="M18 78v21m158-19v18"/><path d="M10 96h16l-3 10H13zM169 96h15l-3 10h-10z" fill="#fff5cf"/>
+</g></svg>`;
+function trendChart(r,due){const max=Math.ceil(Math.max(...r.qty)/2)*2,scale=92/max;return `<svg class="chart" viewBox="0 0 460 151" width="100%" height="151">
+<g fill="#748582" font-size="12">${[0,max/2,max].map(v=>'<text x="4" y="'+(125-v*scale)+'">'+v+'</text><path stroke="#deebe7" stroke-dasharray="'+(v?'4 4':'none')+'" d="M26 '+(121-v*scale)+'h420"/>').join('')}</g>
+${r.qty.map((v,k)=>`<rect x="${45+k*86}" y="${121-v*scale}" width="34" height="${v*scale}" rx="4" fill="${k===3?'#04a46b':'#8bdbc0'}"/><text text-anchor="middle" x="${62+k*86}" y="${113-v*scale}" font-size="14" font-weight="600" fill="#12483c">${v} 箱</text><text text-anchor="middle" x="${62+k*86}" y="143" font-size="13" fill="#506462">${formatDay(r.dates[k])}</text>`).join('')}
+<rect x="374" width="66" y="21" height="99" rx="6" fill="#eff9f3"/><path stroke="#1e9e6c" stroke-width="1.5" stroke-dasharray="4 3" d="M407 47V120"/><circle cx="407" cy="120" r="4" fill="#059b63"/><g font-size="13" text-anchor="middle" fill="#00835a" font-weight="600"><text x="407" y="40">预计补货</text><text x="407" y="143">${due}</text></g></svg>`;
+}
+
+const formatDay=d=>d.slice(5).replace('-','/');
+const dayAfter=n=>new Date(Date.UTC(2026,11,16+n)).toISOString().slice(0,10);
+const dayLabel=d=>+d.slice(5,7)+' 月 '+ +d.slice(8)+' 日';
+const weekday=d=>'周'+'日一二三四五六'[new Date(d).getUTCDay()];
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const channels=['电话','微信','到店'],chIcons=['Phone','MessageCircle','Store'];
+const titlesCRM=['老街坊','鑫源','禾味','炭火记','福满楼','佳乐','齐鲁鲜汇','一品鲜'];
+const specs=['四袋装','十袋装','二十袋装','五袋装','八盒装','十袋装','五袋装','四袋装'];
+const modes=[1,3,0,1,1,0,3,1];
+const phones=['3612','2186','7803','6521','9635','4706','7352','1067'];
+let logs={},draft,expanded=false;
+function openPanel(content){
+ D.className='crm';
+ D.innerHTML=content;
+ D.setAttribute('aria-labelledby','crm-title');
+ if(!D.open)D.showModal();
+ D.scrollTop=0;
+ D.querySelector('.closeX').focus({preventScroll:true});
+}
+const crmTitle=(title,ic,stamp='')=>`<div class="between title"><h2 id="crm-title">${I(ic,21)}${title}</h2><div class="row mut">${stamp?`<span class="timestamp">${stamp}</span>`:''}${btn('close','','closeX','X','关闭')}</div></div>`;
+const head=(label,ic,meta='')=>`<div class="between"><h3>${I(ic,19)}${label}</h3>${meta}</div>`;
+function customerHead(r,brief){
+ const contact=(ic,label)=>`<span>${I(ic,15)}${label}</span>`;
+ return `<div class="store ${brief?'brief':''}"><div><h1>${r.name} ${tag(r)}<span class="id">${r.cid}</span></h1>
+ <div class="row meta">${contact('UserRound',r.surname+'老板 · 采购负责人')}${contact('Phone','138 **** '+phones[sel])}${contact('MapPin','菏泽 · '+r.area)}${brief?'':contact('Utensils',r.kind)}</div></div>
+ ${brief?`<div class="smallproduct"><b>${r.item}</b><div>${r.spec} / 箱</div></div>`:shopArt(titlesCRM[sel])}</div>`;
+}
+function timeline(r){
+ const events=r.dates.map((d,j)=>[d,'09:24','PackageCheck','订单履约',r.item+' '+r.qty[j]+' 箱 · '+money(r.qty[j]*r.old),1]);
+ const [offset,clock,label,text]=[
+ [-1,'20:15','商城浏览','两次查看精选肥牛卷，尚未下单'],
+ [-1,'15:20','客户询价','翅中每箱低于 300 元再联系'],
+ [0,'08:12','商城加购','手工牛肉丸 5 箱，尚未提交订单'],
+ [-1,'16:10','采购变化','最近两单从 8 箱减至 4 箱，原因待确认'],
+ [-1,'16:20','商城浏览','查看常购的盒装南美白虾'],
+ [-1,'18:25','商城加购','玉米猪肉水饺 10 箱，尚未提交订单'],
+ [-1,'10:08','电话跟进','鸡腿肉降价后再询问备货计划'],
+ [0,'08:36','商城搜索','搜索鱼豆腐，需确认夹心口味']
+ ][sel];
+ events.push([dayAfter(offset),clock,'MousePointerClick',label,text,0],['2026-11-20','10:06','Phone','电话跟进',r.surname+'老板常用'+specs[sel]+'，报价前需核库存',2]);
+ const m=logs[sel];
+ if(m)events.push([dayAfter(0),'09:18',chIcons[m.channel],channels[m.channel]+'跟进',results[m.type]+(m.note?' · '+safe(m.note):''),2]);
+ events.sort((a,b)=>(b[0]+b[1]).localeCompare(a[0]+a[1]));
+ const shown=expanded?events:[...(m?[events[0]]:[]),events.find(x=>x[5]===0),events.find(x=>x[5]===1),events.find(x=>x[0]==='2026-11-20'&&x[5]===2)].sort((a,b)=>(b[0]+b[1]).localeCompare(a[0]+a[1]));
+ return head('近期动态','History',btn('expandHistory',expanded?'收起记录':'全部记录','link','ChevronDown'))+
+ shown.map(([d,t,ic,label,content,n])=>`<div class="event"><span class="mut">${formatDay(d)}　${t}</span><div class="ev e${n}">${I(ic,15)}</div><b>${label}</b><span>${content}</span></div>`).join('');
+}
+function profile(r){
+ expanded=false;
+ const m=logs[sel],qty=r.qty.reduce((a,b)=>a+b),late=r.gap-r.cycle;
+ const due=late>0?'超期 '+late+' 天':late<0?'还差 '+(-late)+' 天':'今日到期';
+ const chart=trendChart(r,formatDay(dayAfter(-late)));
+ const facts=[['常购商品',r.item],['常用箱规',r.spec+' / 箱'],['上次箱价',money(r.old)+`<span class="green">今日 ${money(r.p)}</span>`],['配送班线','菏泽仓 · '+r.area+'线'],['沟通偏好',m&&m.request!=='未提及'?m.request:'先核箱规，再报价格']];
+ const plan=m?summary(m):`建议在 ${r.time} 截单前确认${['余量','目标价','采购计划','用量变化'][tags.indexOf(r.tag)]}`;
+ const info=m?reminderSummary(m):'菏泽仓可售 '+r.stock+' 箱，'+['先确认是否需要补货。','核清箱价后再沟通。','先核对商品规格。','先了解采购量下降原因。'][tags.indexOf(r.tag)];
+ openPanel(crmTitle('客户档案','ContactRound','更新于 12 月 16 日 '+(m?'09:18':'09:00'))+
+ customerHead(r,false)+`<div class="inside">
+ <div class="kpis">${[['近四单采购额',money(qty*r.old),''],['近四单采购量',qty,'箱'],['常规补货周期',r.cycle,'天'],['距上次采购',r.gap,'天']].map(([l,v,u],k)=>`<div><div class="mut">${l}</div><strong>${v}</strong> ${u}${k===3?`<span class="pill">${due}</span>`:''}</div>`).join('')}</div>
+ <div class="twocol"><section>${head('采购趋势','ChartColumn','<div class="mut">'+r.item+' · 近四单</div>')}${chart}
+ <div class="chartnote">${I('Sparkles',16)}<span>近四单均相隔 ${r.cycle} 天，${late>0?'本轮已比平时':'距预计补货日'}<b class="green">${late>0?'晚了 '+late+' 天':late<0?'还有 '+(-late)+' 天':'已到期'}</b>。</span></div></section>
+ <section>${head('采购与配送偏好','PackageOpen')}<div class="facts">${facts.map(([a,b])=>`<div><span class="mut">${a}</span><b>${b}</b></div>`).join('')}</div></section></div>
+ ${m?`<div class="saved">${I('CircleCheck',17)}<div><b>本次跟进 · ${channels[m.channel]} · ${results[m.type]}</b><div>${savedFacts(m)}</div></div></div>`:''}
+ <section class="recent">${timeline(r)}</section></div>
+ <div class="bottom between"><div class="row"><div class="sq">${I('Clock3',20)}</div><div><b>${plan}</b><div class="mut">${info}</div></div></div><div class="row">${btn('close','关闭')}${btn('feedback',m?'修改跟进':'记录跟进','primary','PhoneCall')}</div></div>`);
+}
+const scheduled=m=>![2,5].includes(m.type);
+function summary(m){
+ return scheduled(m)?`${dayLabel(m.date)} ${m.time} ${m.type===4?'重试联系':m.type===3?'复核价格':m.type===1?'复核库存':'确认采购计划'}`:
+ m.type===2?'暂停催单，待核验同款订单':'停止营销触达，不安排回访';
+}
+function reminderSummary(m){
+ if(!scheduled(m))return m.type===2?'核对履约状态后再更新补货周期。':'已标记禁联，后续不再安排营销提醒。';
+ if(m.lead==='off')return '仅保留计划，不设置提醒';
+ const at=alarm(m);
+ return '工作台提醒 · '+dayLabel(at.slice(0,10))+' '+at.slice(11,16)+'（模拟）';
+}
+function savedFacts(m){
+ return [m.days?'库存还够 '+m.days+' 天':'',m.pack,m.request].filter(t=>t&&t!=='未提及').join(' · ')||'未补充采购偏好';
+}
+function alarm(m){
+ const at=Date.parse(m.date+'T'+m.time+':00Z');
+ return Number.isFinite(at)?new Date(at-Number(m.lead||0)*60000).toISOString():'';
+}
+const numerals=['零','一','二','三','四','五','六','七','八','九','十'];
+function asNumber(x){
+ if(/^\d+$/.test(x))return Number(x);
+ if(x==='两')return 2;
+ if(x.includes('十')){const [a,b]=x.split('十');return (a?numerals.indexOf(a):1)*10+(b?numerals.indexOf(b):0)}
+ return numerals.indexOf(x);
+}
+const dayRe=/(?:还够用?|还能用|可用|够用?|剩|库存还?有?|库存剩余|可以用|还有|能用)\s*([一二两三四五六七八九十\d]+)\s*天/;
+const packRe=/[一二两三四五六七八九十\d]+[袋盒]装/;
+const returnRe=/(?:周[一二三四五六日天]|明天|后天|今天(?=上午|下午|早上|中午|再联系|再问|回访))(?:上午|下午|早上|中午)?(?:再联系|再问|回访)?/;
+const reqRe=/先报个?价|先核库存|确认箱规|先发报价单|先核班次/;
+const stopRe=/别再联系|不要再联系|不再联系|不想再接|不要联系|停止联系|不要再打|别再打/;
+function parseNote(note){
+ const value=asNumber(note.match(dayRe)?.[1]||'');
+ const days=value>0&&value<=90?value:'';
+ const pack=note.match(packRe)?.[0]||'未提及';
+ const request=note.match(reqRe)?.[0]?.replace('报个价','报价')||'未提及';
+ const dates=note.match(new RegExp(returnRe.source,'g'))||[];
+ const call=dates.find(d=>/再联系|再问|回访/.test(d))||dates.at(-1)||'';
+ let offset=days||null;
+ if(call.startsWith('周'))offset=('日一二三四五六'.indexOf(call[1].replace('天','日'))+4)%7||7;
+ else if(call)offset=call.startsWith('今天')?0:call.startsWith('明天')?1:2;
+ const hour=note.match(/([01]?\d|2[0-3])[:：]([0-5]\d)/);
+ const time=hour?String(Number(hour[1])+(note.includes('下午')&&Number(hour[1])<12?12:0)).padStart(2,'0')+':'+hour[2]:call.includes('下午')?'14:00':call.includes('中午')?'12:00':'09:00';
+ return {days,pack,request,date:offset===null?'':dayAfter(offset),time,call};
+}
+function sample(type,r){
+ const item=sel===0?'肥牛卷':r.item;
+ return [
+ `${item}准备补一批，今天下午再联系。先核库存，确认一下${specs[sel]}的价格。`,
+ `${item}还够用三天，周六上午再联系。还是要上次的${specs[sel]}，到时先报个价。`,
+ `客户说已自行在商城下单，需核对${item}订单。`,
+ `${item}今天的价格还是偏高，明天上午先报价，再确认采购量。`,
+ '本次未接通，稍后再试。',
+ '客户明确要求不再联系。'
+ ][type];
+}
+function initial(type){
+ const note=sample(type,data[sel]),parsed=parseNote(note);
+ return {...parsed,note,type,channel:0,date:parsed.date||dayAfter(0),time:type===4?'16:00':parsed.time,lead:'15',manual:false};
+}
+function markedNote(note){
+ const rule=new RegExp([dayRe,returnRe,packRe,reqRe,stopRe].map(r=>r.source).join('|'),'g');
+ return safe(note).replace(rule,s=>'<mark>'+s+'</mark>');
+}
+
+
+const field=(id,label,options,value)=>`<label><span class="mut">${label}</span><select id="${id}" aria-label="${label}" class="f">${options.map(([v,t])=>`<option value="${v}" ${String(v)===String(value)?'selected':''}>${t}</option>`).join('')}</select></label>`;
+const opt=arr=>[...new Set(arr)].map(v=>[v,v]);
+function fields(){
+ const {days,pack,request}=draft;
+ return field('days','库存可用',[['','未提及'],...Array.from({length:90},(_,n)=>[n+1,n+1+' 天'])],days)+
+ field('pack','箱规偏好',opt(['未提及',...specs,'六袋装','八袋装','十二袋装',pack]),pack)+
+ field('request','沟通要求',opt(['未提及','先报价','先核库存','确认箱规','先发报价单','先核班次']),request);
+}
+function nextTasks(m){
+ let steps;
+ if(m.type===5)steps=[['今天','标记客户不再接受营销联系，停用回访计划。'],['后续处理','不再生成营销提醒，保留沟通记录。']];
+ else if(m.type===2)steps=[['今天','暂停同款补货提醒，保留客户自述。'],['核验订单','确认门店、商品和订单状态。客户自述不计为已成交。'],['确认后','以实际履约信息更新采购周期。']];
+ else{
+ const t=m.lead==='off'?m.date+'T'+m.time:alarm(m);
+ const item=m.pack==='未提及'?'常购规格':m.pack;
+ const finalAction={'先报价':'先报当日箱价','先核库存':'先核可售库存','确认箱规':'先确认箱规','先发报价单':'先复核并准备报价单','先核班次':'先核实班次','未提及':'复核价格与班次'}[m.request];
+ steps=[['今天',['记录采购意向，暂不计为成交。','结束本次跟进，回访前暂停补货提醒。','','保留价格异议，回访前重新核价。','记录未接通，保留一次重试计划。'][m.type]],
+ [t&&m.date&&m.time?dayLabel(t.slice(0,10))+' '+t.slice(11,16):'待选择时间','先查同款新订单。若已下单，取消本次催单。'],
+ ['无新订单时',m.type===4?'先检查联系时段和次数，再尝试联系。':m.type===1&&m.request==='先报价'?`核实${item}库存和当日箱价，再联系${data[sel].surname}老板。`:`核对${item}，${finalAction}，再确认采购需求。`]];
+ }
+ return '<b>保存后将执行</b>'+steps.map(([a,b])=>`<div class="task"><b>${a}</b><div>${b}</div></div>`).join('');
+}
+function planHTML(m){
+ const headText=head(scheduled(m)?'下次跟进计划':'后续处理','CalendarClock','<span class="pill">待确认</span>');
+ if(!scheduled(m))return headText+`<div class="none">${I(m.type===5?'PhoneOff':'PackageCheck',26)}<b>${m.type===5?'停止营销触达':'等待订单核验'}</b><div>本次不安排回访提醒</div></div><div class="tasks">${nextTasks(m)}</div>`;
+ return headText+`<div class="caption">回访日期与时间</div>
+ <div class="row datepair"><label class="dateControl"><span id="visitLabel"></span><input class="date" type="date" id="visit" aria-label="回访日期" value="${m.date}" min="2026-12-16" max="2027-12-31"></label><label class="dateControl"><span id="clockLabel"></span><input class="date" type="time" aria-label="回访时间" id="clock" value="${m.time}" required></label></div>
+ <div class="helper" id="timing"></div>
+ <div class="caption">提醒方式</div>
+ <div class="reminders">${I('Bell',16)}<select id="lead" aria-label="提醒方式" class="date">${[['15','工作台提醒 · 提前 15 分钟'],['30','工作台提醒 · 提前 30 分钟'],['60','工作台提醒 · 提前 1 小时'],['0','工作台提醒 · 准点'],['off','仅记录，不提醒']].map(([v,l])=>`<option value="${v}" ${v===m.lead?'selected':''}>${l}</option>`).join('')}</select></div>
+ <div class="tasks">${nextTasks(m)}</div>`;
+}
+function warning(m){
+ if(m.type!==5&&stopRe.test(m.note)&&!m.dirty)return '反馈中有拒绝联系的表述，请先核实并选择「不再联系」。';
+ if(!scheduled(m)||m.dirty)return '';
+ if(!m.date||!m.time||m.date>'2027-12-31'||m.date+'T'+m.time<='2026-12-16T09:18')return '请设置晚于本次沟通的回访时间。';
+ if(m.lead!=='off'&&alarm(m)<='2026-12-16T09:18:00.000Z')return '提醒时间已过，请调整提前量或回访时间。';
+ return '';
+}
+function redrawPlan(){
+ const m=draft,invalid=warning(m);
+ const err=$('#crmError');
+ err.textContent=invalid;
+ err.hidden=!invalid;
+ const save=D.querySelector('[data-act="save"]');
+ save.disabled=!!invalid;
+ save.innerHTML=I(m.dirty?'Sparkles':'Check')+(m.dirty?'提取并核对':'保存并继续');
+ if(!scheduled(m))return;
+ $('#visitLabel').innerHTML=I('CalendarDays',16)+(m.date?dayLabel(m.date)+' '+weekday(m.date):'选择日期');
+ $('#clockLabel').innerHTML=I('Clock3',16)+(m.time||'时间');
+ const text=m.manual?'已按手动选择调整，请确认时间。':m.call?`${m.call.replace(/再联系|回访|再问/g,'')}回访，${m.time} 为建议时间。`:'请核对建议的回访时间。';
+ $('#timing').textContent=m.date?text:'请补充日期';
+ D.querySelector('.tasks').innerHTML=nextTasks(m);
+}
+function renderDraft(){
+ const m=draft;
+ D.querySelectorAll('.channel button').forEach((el,j)=>{el.classList.toggle('active',m.channel===j);el.setAttribute('aria-pressed',String(j===m.channel))});
+ D.querySelector('[data-act="voice"]').disabled=false;
+ $('#noteHint').textContent='点击原话可编辑';
+ D.querySelector('.result-grid').innerHTML=results.map((s,j)=>`<button class="option${j===m.type?' selected':''}" aria-pressed="${j===m.type}" data-act="outcome${j}">${j===m.type?I('CircleCheck',17):'<span class="radio"></span>'}${s}</button>`).join('');
+ $('#comment').value=m.note;
+ $('#highlight').innerHTML=markedNote(m.note)||'<span class="mut">点击输入客户反馈</span>';
+ $('#comment').hidden=true;$('#highlight').hidden=false;
+ $('#crmFields').innerHTML=fields();
+ D.querySelector('.next').innerHTML=planHTML(m);
+ redrawPlan();
+}
+function follow(){
+ draft=logs[sel]?{...logs[sel]}:initial(modes[sel]);
+ openPanel(crmTitle(logs[sel]?'修改跟进':'记录跟进','ClipboardPenLine')+customerHead(data[sel],true)+
+ `<div class="inside entry"><div class="channel between"><div class="row"><b>沟通方式</b><div class="options">${channels.map((c,j)=>btn('channel'+j,c,'',chIcons[j])).join('')}</div></div><div class="mut row">${I('CalendarDays',16)} 12 月 16 日 09:18 <span class="split"></span>跟进人　林晓</div></div>
+ <div class="cols"><div class="control">
+ <h3>沟通结果 <sup>*</sup></h3>
+ <div class="result-grid"></div>
+ <div class="between note-title"><h3>客户反馈</h3>${btn('voice','模拟语音输入','link','Mic')}</div>
+ <div class="input"><div id="highlight" aria-label="编辑客户反馈" tabindex="0" role="button"></div><textarea id="comment" rows="3" maxlength="300" placeholder="输入客户原话，点击重新提取" aria-label="客户反馈" hidden></textarea>
+ <div class="between"><span class="mut" id="noteHint">点击原话可编辑</span>${btn('extract','重新提取','link','Sparkles')}</div></div>
+ <div class="between note-title"><h3>${I('Sparkles')}AI 提取结果</h3><span class="mut">本地规则模拟 · 可修正</span></div>
+ <div class="fields" id="crmFields"></div>
+ </div><section class="next"></section></div></div>
+ <div class="bottom between"><div class="row muted">${I('ShieldCheck',18)} <span>仅本页模拟更新档案与提醒，不会自动联系客户</span></div><div class="row">${btn('close','取消')}${btn('save','保存并继续','primary','Check')}</div><div id="crmError" role="alert" hidden></div></div>`);
+ renderDraft();
+}
+function extractNote(){
+ const m=draft,parsed=parseNote(m.note);
+ if(stopRe.test(m.note))m.type=5;
+ else if(/已自行下单|已下单|已经下单/.test(m.note))m.type=2;
+ else if(parsed.days)m.type=1;
+ Object.assign(m,{days:parsed.days,pack:parsed.pack,request:parsed.request,call:parsed.call});
+ if(parsed.date){m.date=parsed.date;m.time=parsed.time;m.manual=false}
+ else if(!m.manual&&scheduled(m)&&m.type!==4){m.date='';m.time=parsed.time}
+ m.dirty=false;
+ renderDraft();
+ $('#noteHint').textContent='已重新提取，请核对';
+}
+function changeResult(n){
+ if(n===draft.type)return;
+ const old=draft,changed=old.note!==sample(old.type,data[sel]);
+ draft=initial(n);draft.channel=old.channel;
+ if(changed){
+  draft.note=old.note;
+  Object.assign(draft,{days:old.days,pack:old.pack,request:old.request,dirty:old.dirty});
+ }
+ renderDraft();
+ $('#noteHint').textContent=changed?'已保留原话，请核对':'已切换示例，可编辑';
+}
+function editNote(){
+ $('#highlight').hidden=true;$('#comment').hidden=false;$('#comment').focus();
+}
+D.addEventListener('keydown',e=>{if(e.target.id==='highlight'&&['Enter',' '].includes(e.key)){e.preventDefault();editNote()}});
+D.addEventListener('click',e=>{if(e.target.closest('#highlight'))editNote();
+ if(e.target.matches('.dateControl input')&&e.target.showPicker){
+  try{e.target.showPicker()}catch{}
+ }});
+D.addEventListener('input',e=>{
+ if(!D.classList.contains('crm')||!D.querySelector('#comment'))return;
+ const {id,value}=e.target,m=draft;
+ if(id==='comment'){m.note=value;m.dirty=true;$('#noteHint').textContent='原话已改，请重新提取'}
+ if(id==='visit'||id==='clock'){m[id==='visit'?'date':'time']=value;m.manual=true}
+ if(['lead','pack','request'].includes(id))m[id]=value;
+ if(id==='days'){
+  m.days=Number(value)||'';
+  if(m.days&&scheduled(m)&&(!m.manual||!m.date)){
+    m.date=dayAfter(m.days);m.call='';$('#visit').value=m.date;
+  }
+ }
+ redrawPlan();
+});
+function voiceSample(){
+ const m=draft;
+ if(m.note!==sample(m.type,data[sel])&&m.note.trim()&&!confirm('使用示例转写替换当前反馈？不会调用麦克风。'))return;
+ m.note=['这批货我想订，明天下午再联系，先核库存。','店里还够用两天，周五上午再联系，先报价。','我已经下单了，请核对订单。','价格偏高，后天上午再问，先发报价单。','暂未接通，今天下午再试。','请不要再联系我。'][m.type];
+ extractNote();$('#noteHint').textContent='已填入模拟转写';
+}
+function saveFeedback(){
+ if(draft.dirty){extractNote();$('#noteHint').textContent='已更新字段，确认后再保存';
+ $('#crmFields').scrollIntoView({block:'center'});return}
+ if(warning(draft))return redrawPlan();
+ const m=logs[sel]={...draft};
+ done[sel]=m.type+1;D.close();toast('跟进已保存 · '+results[m.type]);jump();
+}
+
+
+function modal(t,b,foot=''){D.className='';D.removeAttribute('aria-labelledby');D.innerHTML='<div class="row"><h2>'+t+'</h2>'+btn('close','','light','X','关闭')+'</div>'+b+(foot?'<div class="end">'+foot+'</div>':'');D.showModal();D.scrollTop=0}
+function info(a){
+let r=data[sel],para=rows=>rows.map(([a,b])=>'<div class="para"><b>'+a+'</b><p>'+b+'</p></div>').join('');
+switch(a){
+case'guide':return modal('三分钟体验',para([['1　决定今天先联系谁','选中一位客户，检查采购间隔、近期动向、线路和价格。点击「查看证据」核对订单。'],['2　演练一次客户反馈','从老街坊的「客户档案」进入「记录跟进」，确认暂不补货、库存可用 3 天。修改回访时间，保存后去已跟进查看计划。'],['3　换条件，看决策','在「策略推演」切换缺货或错过班车，再到「收益测算」改变试点成交率。'],['原型说明','使用虚构数据、预设推荐和话术。模拟语音只填入示例文字，字段用本地规则提取。不会调用麦克风、外呼或发送提醒，重置或刷新即可重新体验。']]),btn('close','开始体验','primary'));
+case'reset':return modal('重置演示？','<p>清空本次跟进、筛选和测算输入，恢复初始样本。</p>',btn('close','取消','outline')+btn('confirm','重置','primary'));
+case'value':return modal('待跟进货值','<p>待跟进门店上次采购箱数 × 对应商品今日箱价，逐店相加。仅用于估算本轮涉及的商品价值，不等于预期收入。</p>');
+case'sort':case'logic':return modal('推荐依据与 AI 分工',para([['找出商机','从每家门店每个商品的补货间隔、询价、加购和异常降频中筛选候选。'],['检查能不能卖','以库存、线路、触达意愿和最新订单为准。刚下单就不再催单，缺货就先确认替代需求。'],['决定先联系谁','先看可赶上的班次，再考虑需求证据和机会价值。本页为预设顺序，序号表示优先级，不代表成交概率。'],['为什么第一名不是货值最高的店？','老街坊的车先截单，补货逾期且主动浏览。鑫源货值更高，但仍需确认询价是否有效。排名是有待验证的业务判断。'],['AI 能做什么','提取跟进原话中的数量、时间和限制，引用订单与报价生成建议。价格、库存和联系权限由业务系统校验。此处使用预写示例。']]));
+case'profile':return profile(r);
+case'evidence':return modal(('推荐证据')+' · '+r.name,'<p>'+r.kind+' · '+r.area+' · '+r.surname+'老板　'+r.cid+'</p><b>同款采购记录　/　'+r.item+'</b><table><thead><tr><th>履约订单</th><th>箱数</th><th>箱价</th><th>金额</th></tr></thead><tbody>'+r.dates.map((x,j)=>'<tr><td>'+x+'</td><td>'+r.qty[j]+'</td><td>'+money(r.old)+'</td><td>'+money(r.qty[j]*r.old)+'</td></tr>').join('')+'</tbody></table>'+para([['订单系统 · 过去 4 单','三个采购间隔均为 '+r.cycle+' 天。上次采购后已过 '+r.gap+' 天。'],['商城及跟进记录',r.event],['仓储与配送 · 09:00 快照',r.sku+' · 可售 '+r.stock+' 箱 · '+money(r.p)+'/箱 · '+r.time+' 截单'],...(done[sel]?[['今日反馈',results[done[sel]-1]+'，'+summary(logs[sel])+'。'+reminderSummary(logs[sel])]]:[])]));
+case'feedback':return follow();
+case'ab':return modal('如何验证增收',para([['确定口径','固定每组入池资格、观察期和可用工时，按全部入组门店统计，保留自然下单和未触达门店。'],['比较两组','按销售团队或片区随机分组，平衡历史业绩与客群。对照组沿用现行策略，试点组使用新策略。'],['看增量和代价','比较每销售工作日净收入、贡献毛利与区间，同时跟踪投诉、退款和履约。模拟测算本身无法说明因果。']]));
+}}
+function refresh(){render();window.scrollTo(0,0)}
+function jump(){filter=0;q='';sel=available()[0]??-1;variant=0;mobile=false;if(sel<0)filter=1;refresh()}
+document.addEventListener('click',async e=>{
+let a=e.target.closest('button')?.dataset.act;if(!a)return;
+let n=Number(a.slice(-1));
+if(a.startsWith('page')){page=n;mobile=false;return refresh()}
+if(a.startsWith('filter')){filter=n;sel=-1;variant=0;list();return detail()}
+if(a.startsWith('pick')){sel=n;variant=0;list();detail();if(matchMedia('(max-width:800px)').matches){mobile=true;$('main').classList.add('viewing');window.scrollTo(0,0)}return}
+if(a.startsWith('case')){scene=n;return render()}
+if(a.startsWith('outcome'))return changeResult(n);
+if(a.startsWith('channel')){draft.channel=n;D.querySelectorAll('.options button').forEach((b,k)=>{b.classList.toggle('active',n===k);b.setAttribute('aria-pressed',String(n===k))});return}
+if(a==='expandHistory'){expanded=!expanded;D.querySelector('.recent').innerHTML=timeline(data[sel]);D.querySelector('.recent').scrollIntoView({block:'nearest'});return}
+if(a==='voice')return voiceSample();
+if(a==='extract')return extractNote();
+switch(a){
+case'all':filter=2;
+case'clear':q='';list();return detail();
+case'back':mobile=false;return refresh();
+case'close':return D.close();
+case'confirm':D.close();page=scene=0;done={};logs={};inputs=[500,20,23,1400,8,2200];jump();return toast('演示已重置');
+case'switch':variant=1-variant;return detail();
+case'copy':try{await navigator.clipboard.writeText($('#quote').textContent);toast('开场白已复制')}catch{const s=window.getSelection();s.selectAllChildren($('#quote'));toast('已选中话术，请手动复制')}return;
+case'save':return saveFeedback();
+case'next':if(Object.keys(done).length===8)return toast('本轮跟进已完成');return jump();
+case'scene':page=1;scene=0;mobile=false;return refresh();
+case'defaults':inputs=[500,20,23,1400,8,2200];return render();
+default:info(a)
+}})
+document.addEventListener('input',e=>{if(e.target.id==='query'){q=e.target.value;list();detail()}else if(page===2)compute()});
+render();
+</script><!-- Logo reference https://xdwvip.com/_nuxt/img/logo.ae2980b.jpg  |  ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+ --></body></html>

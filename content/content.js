@@ -350,6 +350,15 @@ window.SITE_CONTENT = {
       code: "",
       tone: ["#D7E7EF", "#A9CFD7"],
     },
+    {
+      title: "新冻网 · 智能销售工作台",
+      desc: "冻品批发经销商的一线销售工作台：每天先把该联系谁排好，再把补货理由、参考货值和开场白递到业务员手上。",
+      tags: ["产品原型", "智能销售"],
+      href: "demos/xindongwang-sales.html",
+      cover: "demos/covers/xindongwang-sales.webp",
+      code: "",
+      tone: ["#D3EFDF", "#9AD4BC"],
+    },
   ],
 
   /* ---------- 关于 ---------- */

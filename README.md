@@ -15,6 +15,7 @@ articles/cheaper-models-harder-pm.html 带配图的文章示例（图存 article
 articles/img/<文章短名>/   正文配图，按 01、02 顺序命名
 articles/_模板.html        新文章从这里复制
 demos/weihao-yun-preaudit.html  Demo：危好运 · 运输预审工作台
+demos/xindongwang-sales.html    Demo：新冻网 · 智能销售工作台
 demos/covers/               Demo 封面截图（16:10 webp，卡片里显示成浏览器小窗，可选）
 demos/play.html             点 Demo 卡片时的加载幕布 + 模糊对焦播放页（通用，不需要改）
 demos/_模板.html           新 Demo 从这里复制
