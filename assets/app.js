@@ -209,7 +209,7 @@
         if (!/^demos\/[^/?#]+\.html?$/i.test(href)) return;
         ev.preventDefault();
         var slug = href.replace(/^demos\//, "").replace(/\.html?$/i, "");
-        location.href = "demos/play.html?d=" + encodeURIComponent(slug);
+        location.href = "demos/play.html?d=" + encodeURIComponent(slug) + "&v=20261218";
       });
       box.addEventListener("pointerover", function (ev) {
         if (box._prefetched) return;
@@ -219,7 +219,7 @@
         if (!/^demos\/[^/?#]+\.html?$/i.test(href)) return;
         box._prefetched = true;
         var slug = href.replace(/^demos\//, "").replace(/\.html?$/i, "");
-        ["demos/play.html?d=" + encodeURIComponent(slug), href].forEach(function (u) {
+        ["demos/play.html?d=" + encodeURIComponent(slug) + "&v=20261218", href].forEach(function (u) {
           var l = document.createElement("link");
           l.rel = "prefetch";
           l.href = u;
